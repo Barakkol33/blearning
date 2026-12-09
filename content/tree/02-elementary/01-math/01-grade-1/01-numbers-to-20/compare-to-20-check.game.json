@@ -1,0 +1,72 @@
+{
+  "title": "בדקו את עצמכם: מי גדול יותר?",
+  "lives": 0,
+  "questions": [
+    {
+      "type": "mcq",
+      "id": "c12-17",
+      "question": "איזה מספר גדול יותר?",
+      "options": [
+        "17",
+        "12"
+      ],
+      "answer": 0,
+      "explanation": "17 נמצא ימינה יותר על ציר המספרים."
+    },
+    {
+      "type": "mcq",
+      "id": "c-small",
+      "question": "איזה מספר הכי קטן?",
+      "options": [
+        "6",
+        "11",
+        "9",
+        "16"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "mcq",
+      "id": "c-sign",
+      "question": "איזה סימן מתאים? 15 __ 9",
+      "options": [
+        ">",
+        "<",
+        "="
+      ],
+      "answer": 0,
+      "explanation": "15 גדול מ־9, והפה של הסימן פתוח אל 15."
+    },
+    {
+      "type": "mcq",
+      "id": "c-eq",
+      "question": "איזה סימן מתאים? 7 __ 7",
+      "options": [
+        "=",
+        ">",
+        "<"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "truefalse",
+      "id": "t19-20",
+      "statement": "19 גדול מ־20.",
+      "answer": false,
+      "explanation": "20 בא אחרי 19, ולכן 20 גדול יותר."
+    },
+    {
+      "type": "truefalse",
+      "id": "t-right",
+      "statement": "על ציר המספרים, המספר שמימין גדול יותר.",
+      "answer": true
+    },
+    {
+      "type": "truefalse",
+      "id": "t-sign",
+      "statement": "`8 < 13`",
+      "answer": true,
+      "explanation": "8 קטן מ־13."
+    }
+  ]
+}

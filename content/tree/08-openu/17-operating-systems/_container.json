@@ -1,0 +1,9 @@
+{
+  "id": "operating-systems",
+  "title": "מערכות הפעלה",
+  "emoji": "📘",
+  "aliases": [
+    "openu-cs/operating-systems"
+  ],
+  "source": "blearning/openu-cs/operating-systems"
+}

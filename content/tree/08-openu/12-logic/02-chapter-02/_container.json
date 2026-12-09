@@ -1,0 +1,9 @@
+{
+  "id": "logic-chapter-02",
+  "title": "פרק 1 - לוגיקה ושפה פורמלית",
+  "emoji": "📑",
+  "aliases": [
+    "openu-cs/logic/chapter-02"
+  ],
+  "source": "blearning/openu-cs/logic/02-chapter-02"
+}

@@ -1,0 +1,10 @@
+{
+  "id": "encryption",
+  "title": "Encryption",
+  "emoji": "📑",
+  "lang": "en",
+  "aliases": [
+    "openu-cs/defensive-programming/encryption"
+  ],
+  "source": "blearning/openu-cs/defensive-programming/10-encryption"
+}

@@ -1,0 +1,7 @@
+{
+  "id": "java-printing",
+  "title": "הדפסות",
+  "emoji": "🖨️",
+  "description": "println, print, שרשור מחרוזות ו-printf",
+  "source": "quizplay/java-basics/printing"
+}

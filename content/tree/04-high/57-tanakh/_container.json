@@ -1,0 +1,15 @@
+{
+  "id": "tanakh",
+  "title": "תנ\"ך",
+  "emoji": "📜",
+  "aliases": [
+    "high-school/tanakh",
+    "high-school/tanakh/summaries",
+    "high-school/tanakh/syllabus",
+    "high-school/tanakh/allowed-aids",
+    "high-school/tanakh/tips",
+    "high-school/tanakh/glossary",
+    "high-school/tanakh/dates"
+  ],
+  "source": "blearning/high-school/tanakh"
+}

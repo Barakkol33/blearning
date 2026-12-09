@@ -1,0 +1,10 @@
+{
+  "id": "generic",
+  "title": "Generic",
+  "emoji": "📑",
+  "lang": "en",
+  "aliases": [
+    "openu-cs/advanced-java/generic"
+  ],
+  "source": "blearning/openu-cs/advanced-java/03-generic"
+}

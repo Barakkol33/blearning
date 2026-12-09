@@ -1,0 +1,9 @@
+{
+  "id": "java-basics",
+  "title": "יסודות Java",
+  "emoji": "📑",
+  "aliases": [
+    "tech/software-development/java/basics"
+  ],
+  "source": "blearning/tech/software-development/java/01-basics"
+}

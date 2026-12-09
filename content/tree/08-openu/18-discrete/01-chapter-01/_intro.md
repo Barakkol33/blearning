@@ -1,0 +1,46 @@
+---
+source: blearning/openu-cs/discrete/01-chapter-01/_index.md
+---
+- פסוק (משפט המביע טענה), אמת, שקר
+- לוח אמת, שלילה, וגם, או
+  - יצירת לוח אמת הכולל גם שלבי ביניים כדי להקל על החישוב.
+- קשר לוגי, אם-אז, אם ורק אם
+- הצרנה, פסוק פורמאלי, הצבה (ניתן להציב במקום כל משתנה ביטוי)
+- טאוטולוגיה - פסוק שהוא תמיד אמת, סתירה - פסוק שהוא תמיד שקר.
+  - שקילות טאוטולוגית - פסוקים שיש להם אותו לוח אמת (הערה - לבדוק עבור כל המשתנים שמופיעים לפחות באחד משני הפסוקים).
+  - הצבה בטאוטולוגיה נותנת טאוטולוגיה, הצבה בסתירה נותנת סתירה.
+  - טאוטולוגיות שימושיות: $p\rightarrow t,f\rightarrow p,p\vee\left(\neg p\right),p\leftrightarrow p,p\rightarrow p$
+  - שקילויות שימושיות:
+    - פילוג: $p\vee\left(q\wedge r\right)=\left(p\vee q\right)\wedge\left(p\vee r\right)$ (וכנ"ל ההפך)
+    - כללי דה מורגן
+      - $\neg\left(p\wedge q\right)\equiv\left(\neg p\right)\vee\left(\neg q\right)$
+      - $\neg\left(p\vee q\right)\equiv\left(\neg p\right)\wedge\left(\neg q\right)$
+    - עקרון הcontrapositive: $p\rightarrow q\equiv\left(\neg q\right)\rightarrow\left(\neg p\right)$
+    - שקילות לאם: $p\rightarrow q\equiv\neg\left(p\wedge\left(\neg q\right)\right)\equiv\left(\neg p\right)\vee q$
+    - שקילויות לאמ"מ: $p\leftrightarrow q\equiv q\leftrightarrow p\equiv\left(p\rightarrow q\right)\wedge\left(p\rightarrow q\right)\equiv\left(p\wedge q\right)\vee\left(\left(\neg p\right)\wedge\left(\neg q\right)\right)$
+    - $p\rightarrow\left(q\rightarrow r\right)\equiv\left(p\wedge q\right)\rightarrow r$
+  - פסוקים $p,q$ שקולים זה לזה אם $p\leftrightarrow q$ הוא טאוטולוגיה
+- גרירה / נביעה - כאשר הפסוק $q$ הוא אמת אז $p$ הוא אמת אז $q$ גורר $p$.
+  - שני פסוקים שקולים זה לזה אם ורק אם הם גוררים זה את זה
+  - ‏$p$ גורר $q$ אם $p\rightarrow q$ הוא טאוטולוגיה.
+  - נביעות וגרירות שימושיות
+    - מתוך $p\wedge q$ נובע $p,q$
+    - מתוך $p$ (או $q$) נובע $p\vee q$
+    - מתוך $\left(p\vee q\right)\wedge\left(\neg p\right)$ נובע $q$
+    - מתוך $p\wedge\left(p\rightarrow q\right)$ נובע $q$
+    - מתוך $\left(p\rightarrow q\right)\wedge\left(\neg q\right)$ נובע $\neg p$
+    - מתוך $\left(p\rightarrow q\right)\wedge\left(q\rightarrow r\right)$ נובע $p\rightarrow r$
+  - טענות על סתירות וטאוטולוגיות
+    - טאוטולוגיה נובעת מכל פסוק.
+    - פסוק הנובע מטאוטולוגיה הוא טאוטולוגיה.
+    - כל פסוק נובע מסתירה.
+    - פסוק שנובעת ממנו סתירה הוא סתירה.
+    - פסוק שנובעת ממנו סתירה - כל פסוק נובע ממנו.
+    - אם מ-$p\wedge\left(\neg q\right)$ נובעת סתירה, אז מ-$p$ נובע $q$. (הוכחה בשלילה).
+  - משתנים וכמתים
+    - לכל, קיים - לא מביעות תכונה של מספר ספציפי, אלא תכונה של הקבוצה שבה מדובר.
+      - דוגמאות: $\exists x\left(2x=6\right)$, $\forall x\left(x>2\rightarrow x^{2}>4\right)$
+    - תלוי בהקשר שבו מדובר! (מה הקבוצה ממנה לוקחים)
+    - כללי דה מורגן לכמתים:
+      - $\neg\exists x\left(p\right)\equiv\forall x\left(\neg p\right)$
+      - $\neg\forall x\left(p\right)\equiv\exists x\left(\neg p\right)$

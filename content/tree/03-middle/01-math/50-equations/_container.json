@@ -1,0 +1,9 @@
+{
+  "id": "equations",
+  "title": "משוואות",
+  "emoji": "📑",
+  "aliases": [
+    "middle-school/math/equations"
+  ],
+  "source": "blearning/middle-school/math/01-equations"
+}

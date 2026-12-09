@@ -1,0 +1,12 @@
+---
+source: blearning/openu-cs/infi-1/06-chapter-06/_index.md
+---
+- שאלה 4
+  - $a^{r-s}=\frac{a^{r}}{a^{r}},\left(\frac{a}{b}\right)^{r}=\frac{a^{r}}{b^{r}}$
+  - אם $1<a$ ו-$s<r$ אז $a^{s}<a^{r}$
+  - אם $b<a$ אז $b^{r}<a^{r}$
+- שאלה 5 - הפונקציה $x^{r}$ חח"ע ועל, רציפה ב-$\left(0,\infty\right)$, $\lim_{x\rightarrow\infty}f\left(x\right)=\infty$, $\lim_{x\rightarrow 0^{+}}f\left(x\right)=0$.
+- $a^{r}=e^{r\ln a}$.
+- שאלה 7 - $\lim_{x\rightarrow\infty}\frac{\ln x}{x}=0$ (הוכחה דרך חוק החזקה בלוגריתמים).
+- שאלה 8 - הפונקציות $\log_{x}a$, $\log_{a}x$ רציפות בתחום הגדרתן
+- טריק חזקת סדרות - $\lim_{n\rightarrow\infty}\left(\frac{n^{2}}{n^{2}-5n+1}\right)^{2n+3}=\lim_{n\rightarrow\infty}\left(1+\frac{5n-1}{n^{2}-5n+1}\right)^{\frac{1}{\frac{5n-1}{n^{2}-5n+1}}^{\frac{5n-1}{n^{2}-5n+1}\cdot 2n+3}}$

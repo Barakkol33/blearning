@@ -1,0 +1,8 @@
+{
+  "id": "tech",
+  "title": "טכנולוגיה",
+  "emoji": "💻",
+  "description": "מדריכים טכניים: פיתוח תוכנה ו-DevOps.",
+  "aliases": [],
+  "source": "blearning/tech"
+}

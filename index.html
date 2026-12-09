@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="he" dir="rtl" class="booting">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>לומדים</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Heebo:wght@400;500;600;700;800&family=Rubik:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+<!-- Until the first page is ready, nothing shows: then header and page appear together. -->
+<style>html.booting body { visibility: hidden; }</style>
+</head>
+<body>
+<header class="topbar">
+  <a href="#/" class="brand"><span class="logo">🎓</span>לומדים</a>
+  <span class="tag">קורסים · חומר · משחקים</span>
+  <a href="../" class="simple-link" id="simple-link" hidden title="רק הטקסט, עם חיפוש ותפריט צד">📄 <span>תצוגה פשוטה</span></a>
+  <a href="#/me" class="chip-game" id="game-chip"></a>
+</header>
+<main id="app"><p class="loading">טוען…</p></main>
+<footer class="foot">
+  כל התוכן כאן הוא קבצי טקסט פתוחים (Markdown ו־JSON) — אפשר לקרוא, להדפיס, להעתיק ולתקן.
+  ההתקדמות נשמרת רק בדפדפן הזה.
+</footer>
+<script type="module" src="js/app.js"></script>
+</body>
+</html>

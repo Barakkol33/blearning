@@ -1,0 +1,10 @@
+{
+  "id": "mitigations",
+  "title": "Mitigations",
+  "emoji": "📑",
+  "lang": "en",
+  "aliases": [
+    "openu-cs/defensive-programming/mitigations"
+  ],
+  "source": "blearning/openu-cs/defensive-programming/09-mitigations"
+}

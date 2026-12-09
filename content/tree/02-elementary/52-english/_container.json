@@ -1,0 +1,11 @@
+{
+  "id": "english",
+  "title": "אנגלית",
+  "emoji": "🔤",
+  "lang": "en",
+  "grade": "בבנייה",
+  "aliases": [
+    "elementary/english"
+  ],
+  "source": "blearning/elementary/english"
+}

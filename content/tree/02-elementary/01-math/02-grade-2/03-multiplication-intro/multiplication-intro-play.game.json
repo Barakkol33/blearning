@@ -1,0 +1,16 @@
+{
+  "title": "משחק הכפל",
+  "emoji": "✖️",
+  "description": "מחיבור חוזר לכפל, מערכים וטריקים.",
+  "lives": 3,
+  "questions": [
+    { "type": "match", "id": "match-repeat", "prompt": "התאימו כל חיבור חוזר לתרגיל הכפל שלו", "pairs": [["`2 + 2 + 2`", "`3 × 2`"], ["`5 + 5`", "`2 × 5`"], ["`4 + 4 + 4 + 4`", "`4 × 4`"], ["`3 + 3 + 3 + 3 + 3`", "`5 × 3`"]] },
+    { "type": "match", "id": "match-results", "prompt": "התאימו כל תרגיל לתוצאה שלו", "pairs": [["`3 × 5`", "15"], ["`2 × 6`", "12"], ["`4 × 10`", "40"], ["`7 × 0`", "0"]] },
+    { "type": "categorize", "id": "equal-groups", "prompt": "הקבוצות שוות?", "groups": [{ "name": "שוות: אפשר לכתוב ככפל", "items": ["🧦🧦 🧦🧦 🧦🧦", "🥚🥚🥚 🥚🥚🥚", "🍪🍪🍪🍪 🍪🍪🍪🍪"] }, { "name": "לא שוות", "items": ["🍎 🍎🍎 🍎🍎🍎", "⭐⭐ ⭐", "🚗🚗🚗 🚗🚗"] }] },
+    { "type": "typein", "id": "egg-tray", "question": "בתבנית ביצים יש 2 שורות של 6. כמה ביצים יש בה?", "answers": ["12"], "numeric": true, "explanation": "`2 × 6 = 6 + 6 = 12`." },
+    { "type": "typein", "id": "times-one", "question": "`9 × 1 = ?`", "answers": ["9"], "numeric": true },
+    { "type": "cloze", "id": "cloze-swap", "prompt": "השלימו", "text": "`3 × 5 = {{5}} × 3`, כי אפשר לספור מערך לפי שורות או לפי {{עמודות}}.", "extra": ["3", "צבעים"] },
+    { "type": "truefalse", "id": "times-zero", "statement": "`6 × 0 = 6`", "answer": false, "explanation": "כפול 0 תמיד נותן 0: אין בכלל קבוצות." },
+    { "type": "mcq", "id": "meaning", "question": "מה אומר המספר 4 בתרגיל `4 × 3`?", "options": ["כמה קבוצות יש", "כמה יש בכל קבוצה", "כמה יש בסך הכול"], "answer": 0 }
+  ]
+}

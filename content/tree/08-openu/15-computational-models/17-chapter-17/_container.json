@@ -1,0 +1,9 @@
+{
+  "id": "computational-models-chapter-17",
+  "title": "אריזה של קבוצות בגודל k (k-SET-PACKING) - NP-שלמה עבור k\\>=3",
+  "emoji": "📑",
+  "aliases": [
+    "openu-cs/computational-models/chapter-17"
+  ],
+  "source": "blearning/openu-cs/computational-models/17-chapter-17"
+}

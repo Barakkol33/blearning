@@ -1,0 +1,11 @@
+{
+  "id": "observability",
+  "title": "Observability",
+  "emoji": "📑",
+  "lang": "en",
+  "aliases": [
+    "tech/software-development/devops/observability",
+    "tech/software-development/devops-advanced/observability"
+  ],
+  "source": "blearning/tech/software-development/devops/09-observability"
+}

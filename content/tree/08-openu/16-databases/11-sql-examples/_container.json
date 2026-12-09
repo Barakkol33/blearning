@@ -1,0 +1,10 @@
+{
+  "id": "sql-examples",
+  "title": "SQL Examples",
+  "emoji": "📑",
+  "lang": "en",
+  "aliases": [
+    "openu-cs/databases/sql-examples"
+  ],
+  "source": "blearning/openu-cs/databases/11-sql-examples"
+}

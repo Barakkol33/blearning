@@ -1,0 +1,70 @@
+{
+  "title": "בדקו את עצמכם: המספרים 11 עד 20",
+  "lives": 0,
+  "questions": [
+    {
+      "type": "mcq",
+      "id": "t14",
+      "question": "כמה עשרות ויחידות יש במספר 14?",
+      "options": [
+        "עשרת אחת ו־4 יחידות",
+        "4 עשרות ויחידה אחת",
+        "14 עשרות"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "mcq",
+      "id": "t10p6",
+      "question": "עשרת אחת ועוד 6 יחידות. איזה מספר זה?",
+      "options": [
+        "16",
+        "61",
+        "7"
+      ],
+      "answer": 0,
+      "explanation": "`10 + 6 = 16`"
+    },
+    {
+      "type": "mcq",
+      "id": "t20",
+      "question": "כמה עשרות יש במספר 20?",
+      "options": [
+        "2",
+        "1",
+        "20"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "mcq",
+      "id": "t-after",
+      "question": "איזה מספר בא אחרי 19?",
+      "options": [
+        "20",
+        "18",
+        "10"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "truefalse",
+      "id": "rod",
+      "statement": "עשר קוביות הן עשרת אחת.",
+      "answer": true
+    },
+    {
+      "type": "truefalse",
+      "id": "t18",
+      "statement": "במספר 18 יש 8 עשרות.",
+      "answer": false,
+      "explanation": "ב־18 יש עשרת אחת ו־8 יחידות."
+    },
+    {
+      "type": "truefalse",
+      "id": "t12",
+      "statement": "`12 = 10 + 2`",
+      "answer": true
+    }
+  ]
+}

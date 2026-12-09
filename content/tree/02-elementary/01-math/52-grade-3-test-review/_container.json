@@ -1,0 +1,10 @@
+{
+  "id": "grade-3-test-review",
+  "title": "חזרה למבחן – כיתה ג'",
+  "emoji": "📑",
+  "description": "דף חזרה של כחצי שעה – מספרים עד 1,000, חיבור, חיסור, כפל וגאומטריה",
+  "aliases": [
+    "elementary/math/grade-3-test-review"
+  ],
+  "source": "blearning/elementary/math/03-grade-3-test-review"
+}

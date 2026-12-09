@@ -1,0 +1,13 @@
+{
+  "id": "elementary-math",
+  "title": "מתמטיקה",
+  "emoji": "➗",
+  "color": "#5b4bb7",
+  "description": "כיתות א׳ עד ו׳: קורסים עם שיעורים ומשחקים, וסיכומים.",
+  "aliases": [
+    "elementary/math"
+  ],
+  "wikiAliases": [
+    "elementary/math"
+  ]
+}

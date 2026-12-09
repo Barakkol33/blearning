@@ -1,0 +1,11 @@
+{
+  "id": "devops-cloud",
+  "title": "Cloud",
+  "emoji": "📑",
+  "lang": "en",
+  "aliases": [
+    "tech/software-development/devops/cloud",
+    "tech/software-development/devops-advanced/cloud"
+  ],
+  "source": "blearning/tech/software-development/devops/03-cloud"
+}

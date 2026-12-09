@@ -1,0 +1,10 @@
+{
+  "id": "elementary-science",
+  "title": "מדע וטכנולוגיה",
+  "emoji": "🔬",
+  "grade": "בבנייה",
+  "aliases": [
+    "elementary/science"
+  ],
+  "source": "blearning/elementary/science"
+}

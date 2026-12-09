@@ -1,0 +1,16 @@
+{
+  "title": "משחק החיבור והחיסור",
+  "emoji": "🧮",
+  "description": "זוגות לעשר, תרגילים ותשובות, וחיבור מול חיסור.",
+  "lives": 3,
+  "questions": [
+    { "type": "match", "id": "pairs-ten", "prompt": "התאימו זוגות שיחד הם 10", "pairs": [["1", "9"], ["3", "7"], ["4", "6"], ["2", "8"]] },
+    { "type": "match", "id": "add-results", "prompt": "התאימו כל תרגיל לתשובה שלו", "pairs": [["`8 + 5`", "13"], ["`9 + 2`", "11"], ["`7 + 7`", "14"], ["`6 + 4`", "10"]] },
+    { "type": "match", "id": "sub-results", "prompt": "התאימו כל תרגיל לתשובה שלו", "pairs": [["`15 - 7`", "8"], ["`12 - 3`", "9"], ["`18 - 8`", "10"], ["`13 - 6`", "7"]] },
+    { "type": "categorize", "id": "more-less-ten", "prompt": "התשובה גדולה מ־10, או לא?", "groups": [{ "name": "גדולה מ־10", "items": ["`7 + 6`", "`9 + 4`", "`8 + 8`"] }, { "name": "לא גדולה מ־10", "items": ["`3 + 5`", "`6 + 4`", "`2 + 7`"] }] },
+    { "type": "typein", "id": "make-ten-9", "question": "כמה חסר ל־9 כדי להגיע ל־10?", "answers": ["1"], "numeric": true },
+    { "type": "typein", "id": "seven-plus-five", "question": "`7 + 5 = ?`", "answers": ["12"], "numeric": true, "explanation": "7 ועוד 3 הם 10, ועוד 2 הם 12." },
+    { "type": "cloze", "id": "check-sub", "prompt": "השלימו את הבדיקה", "text": "אם `13 - 5 = 8`, אז `{{8}} + {{5}} = 13`.", "extra": ["13", "3"] },
+    { "type": "truefalse", "id": "order-add", "statement": "`4 + 9` ו־`9 + 4` יוצאים אותו דבר.", "answer": true, "explanation": "בחיבור הסדר לא משנה. לכן נוח להתחיל מהמספר הגדול." }
+  ]
+}

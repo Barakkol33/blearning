@@ -1,0 +1,14 @@
+{
+  "id": "physics",
+  "title": "פיזיקה",
+  "emoji": "⚛️",
+  "aliases": [
+    "high-school/physics",
+    "high-school/physics/summaries",
+    "high-school/physics/allowed-aids",
+    "high-school/physics/tips",
+    "high-school/physics/latex",
+    "high-school/physics/animations"
+  ],
+  "source": "blearning/high-school/physics"
+}

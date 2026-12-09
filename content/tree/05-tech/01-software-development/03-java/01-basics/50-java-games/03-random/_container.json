@@ -1,0 +1,7 @@
+{
+  "id": "java-random",
+  "title": "מספרים אקראיים",
+  "emoji": "🎲",
+  "description": "Math.random, המחלקה Random, טווחים ומלכודות",
+  "source": "quizplay/java-basics/random"
+}

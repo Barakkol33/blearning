@@ -1,0 +1,10 @@
+{
+  "id": "middle-school-science",
+  "title": "מדעים",
+  "emoji": "🔬",
+  "grade": "בבנייה",
+  "aliases": [
+    "middle-school/science"
+  ],
+  "source": "blearning/middle-school/science"
+}

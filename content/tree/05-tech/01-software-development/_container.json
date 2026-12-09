@@ -1,0 +1,10 @@
+{
+  "id": "software-development",
+  "title": "Software Development",
+  "emoji": "🛠️",
+  "lang": "en",
+  "aliases": [
+    "tech/software-development"
+  ],
+  "source": "blearning/tech/software-development"
+}

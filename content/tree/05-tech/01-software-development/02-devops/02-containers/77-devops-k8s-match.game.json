@@ -1,0 +1,54 @@
+{
+  "id": "devops-k8s-match",
+  "type": "match",
+  "title": "Components",
+  "lives": 0,
+  "lang": "en",
+  "source": "quizplay/devops/subjects/kubernetes/match.json",
+  "questions": [
+    {
+      "id": "control-plane",
+      "prompt": "Control plane: match each component to its job",
+      "pairs": [
+        [
+          "kube-apiserver",
+          "The front door: validates every request"
+        ],
+        [
+          "etcd",
+          "Key-value store of all cluster state"
+        ],
+        [
+          "kube-scheduler",
+          "Picks a node for each new Pod"
+        ],
+        [
+          "kube-controller-manager",
+          "Runs controllers that reconcile state"
+        ]
+      ]
+    },
+    {
+      "id": "node",
+      "prompt": "Nodes: match each component to its job",
+      "pairs": [
+        [
+          "kubelet",
+          "Node agent that keeps assigned pods running"
+        ],
+        [
+          "containerd",
+          "Actually runs the containers"
+        ],
+        [
+          "kube-proxy",
+          "Routes Service traffic to pods"
+        ],
+        [
+          "CNI plugin",
+          "Pod-to-pod networking"
+        ]
+      ]
+    }
+  ]
+}

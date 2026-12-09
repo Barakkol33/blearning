@@ -1,0 +1,10 @@
+{
+  "id": "sql",
+  "title": "SQL",
+  "emoji": "📑",
+  "lang": "en",
+  "aliases": [
+    "openu-cs/defensive-programming/sql"
+  ],
+  "source": "blearning/openu-cs/defensive-programming/06-sql"
+}

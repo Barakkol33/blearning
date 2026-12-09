@@ -1,0 +1,16 @@
+{
+  "title": "משחק הדפוסים",
+  "emoji": "🔁",
+  "description": "ממשיכים דפוסים, מוצאים חוקים ומשלימים מספרים חסרים.",
+  "lives": 3,
+  "questions": [
+    { "type": "mcq", "id": "next-color", "question": "מה בא אחרי: 🔴 🔵 🔵 🔴 🔵 🔵 🔴 ?", "options": ["🔵", "🔴", "🟢"], "answer": 0, "explanation": "החלק שחוזר הוא 🔴 🔵 🔵, ואחרי 🔴 בא 🔵." },
+    { "type": "order", "id": "order-fives", "prompt": "סדרו את הסדרה בקפיצות של 5", "items": ["5", "10", "15", "20", "25"] },
+    { "type": "order", "id": "order-down", "prompt": "סדרו את הסדרה שקטנה ב־3 כל פעם, מהגדול לקטן", "items": ["20", "17", "14", "11", "8"] },
+    { "type": "match", "id": "match-rule", "prompt": "התאימו כל סדרה לחוק שלה", "pairs": [["`2, 4, 6, 8`", "מוסיפים 2"], ["`10, 20, 30`", "מוסיפים 10"], ["`15, 12, 9`", "מורידים 3"], ["`5, 10, 15`", "מוסיפים 5"]] },
+    { "type": "categorize", "id": "even-odd", "prompt": "בקפיצות של 2 מ־0, נוחתים על המספר הזה?", "groups": [{ "name": "נוחתים (זוגי)", "items": ["4", "8", "12", "16"] }, { "name": "מדלגים (אי־זוגי)", "items": ["3", "7", "11", "15"] }] },
+    { "type": "typein", "id": "missing-9", "question": "איזה מספר חסר? `3, 6, ☐, 12`", "answers": ["9"], "numeric": true, "explanation": "מוסיפים 3 כל פעם: 6 ועוד 3 הם 9." },
+    { "type": "typein", "id": "next-40", "question": "מה בא אחרי: `10, 20, 30, 40, ☐`", "answers": ["50"], "numeric": true },
+    { "type": "truefalse", "id": "week", "statement": "ימי השבוע הם דפוס שחוזר כל 7 ימים.", "answer": true }
+  ]
+}

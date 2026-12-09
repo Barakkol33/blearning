@@ -1,0 +1,13 @@
+{
+  "id": "high-school-history",
+  "title": "היסטוריה",
+  "emoji": "🏛️",
+  "aliases": [
+    "high-school/history",
+    "high-school/history/summaries",
+    "high-school/history/allowed-aids",
+    "high-school/history/tips",
+    "high-school/history/animations"
+  ],
+  "source": "blearning/high-school/history"
+}

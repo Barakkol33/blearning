@@ -1,0 +1,11 @@
+{
+  "id": "reliability",
+  "title": "Reliability",
+  "emoji": "📑",
+  "lang": "en",
+  "aliases": [
+    "tech/software-development/devops/reliability",
+    "tech/software-development/devops-advanced/reliability"
+  ],
+  "source": "blearning/tech/software-development/devops/11-reliability"
+}

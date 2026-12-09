@@ -1,0 +1,9 @@
+{
+  "id": "logic-chapter-01",
+  "title": "תכנית הקורס",
+  "emoji": "📑",
+  "aliases": [
+    "openu-cs/logic/chapter-01"
+  ],
+  "source": "blearning/openu-cs/logic/01-chapter-01"
+}

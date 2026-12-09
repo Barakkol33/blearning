@@ -1,0 +1,79 @@
+{
+  "title": "בדקו את עצמכם: הסימן ×",
+  "lives": 0,
+  "questions": [
+    {
+      "type": "mcq",
+      "id": "write",
+      "question": "איך כותבים `5 + 5 + 5` ככפל?",
+      "options": [
+        "`3 × 5`",
+        "`5 × 5`",
+        "`3 + 5`"
+      ],
+      "answer": 0,
+      "explanation": "5 מופיע 3 פעמים: 3 קבוצות של 5."
+    },
+    {
+      "type": "mcq",
+      "id": "read",
+      "question": "מה המשמעות של `4 × 2`?",
+      "options": [
+        "4 קבוצות של 2",
+        "4 ועוד 2",
+        "2 קבוצות של 4 ועוד 4"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "mcq",
+      "id": "line",
+      "question": "על ציר המספרים קפצו 3 קפיצות של 4 מ־0. לאן הגיעו?",
+      "options": [
+        "`12`",
+        "`7`",
+        "`34`"
+      ],
+      "answer": 0,
+      "explanation": "4, 8, 12: `3 × 4 = 12`."
+    },
+    {
+      "type": "mcq",
+      "id": "star",
+      "question": "⭐ איזה תרגיל **אי אפשר** לכתוב ככפל?",
+      "options": [
+        "`2 + 3 + 4`",
+        "`3 + 3 + 3 + 3`",
+        "`10 + 10`"
+      ],
+      "answer": 0,
+      "explanation": "ב־`2 + 3 + 4` המחוברים שונים, ולכן הקבוצות לא שוות."
+    },
+    {
+      "type": "truefalse",
+      "id": "rep",
+      "statement": "`2 + 2 + 2 + 2 = 4 × 2`",
+      "answer": true
+    },
+    {
+      "type": "truefalse",
+      "id": "plus",
+      "statement": "`3 × 4` הוא אותו דבר כמו `3 + 4`.",
+      "answer": false,
+      "explanation": "`3 × 4` הוא 3 קבוצות של 4, כלומר 12. `3 + 4 = 7`."
+    },
+    {
+      "type": "truefalse",
+      "id": "one",
+      "statement": "`5 × 1 = 5`, כי 5 קבוצות של אחד הן 5.",
+      "answer": true
+    },
+    {
+      "type": "truefalse",
+      "id": "zero",
+      "statement": "`4 × 0 = 4`",
+      "answer": false,
+      "explanation": "4 צלחות ריקות: אין בהן כלום. `4 × 0 = 0`."
+    }
+  ]
+}

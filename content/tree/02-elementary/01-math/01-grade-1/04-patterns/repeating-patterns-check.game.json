@@ -1,0 +1,72 @@
+{
+  "title": "בדקו את עצמכם: דפוסים שחוזרים",
+  "lives": 0,
+  "questions": [
+    {
+      "type": "mcq",
+      "id": "rb",
+      "question": "מה בא אחר כך? 🔴 🔵 🔴 🔵 🔴 ?",
+      "options": [
+        "🔵",
+        "🔴",
+        "🟢"
+      ],
+      "answer": 0,
+      "explanation": "החלק שחוזר הוא 🔴 🔵, ואחרי 🔴 בא 🔵."
+    },
+    {
+      "type": "mcq",
+      "id": "aab",
+      "question": "מה בא אחר כך? 🍎 🍎 🍌 🍎 🍎 ?",
+      "options": [
+        "🍌",
+        "🍎",
+        "🍇"
+      ],
+      "answer": 0,
+      "explanation": "החלק שחוזר הוא 🍎 🍎 🍌. אחרי שני תפוחים בא בננה."
+    },
+    {
+      "type": "mcq",
+      "id": "core",
+      "question": "מה החלק שחוזר בדפוס ⭐ 🌙 ☀️ ⭐ 🌙 ☀️?",
+      "options": [
+        "⭐ 🌙 ☀️",
+        "⭐ 🌙",
+        "☀️ ⭐"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "mcq",
+      "id": "days",
+      "question": "היום יום שלישי. איזה יום יהיה בעוד 7 ימים?",
+      "options": [
+        "שלישי",
+        "רביעי",
+        "שני"
+      ],
+      "answer": 0,
+      "explanation": "ימי השבוע חוזרים כל 7 ימים."
+    },
+    {
+      "type": "truefalse",
+      "id": "def",
+      "statement": "דפוס הוא סידור שחוזר על עצמו.",
+      "answer": true
+    },
+    {
+      "type": "truefalse",
+      "id": "frog",
+      "statement": "צפרדע שקופצת מ־0 בקפיצות של 2 תנחת על 7.",
+      "answer": false,
+      "explanation": "היא נוחתת על 0, 2, 4, 6, 8. את 7 היא מדלגת."
+    },
+    {
+      "type": "truefalse",
+      "id": "abc",
+      "statement": "בדפוס 🐶 🐱 🐭 🐶 🐱 🐭 החלק שחוזר הוא של שלושה פריטים.",
+      "answer": true
+    }
+  ]
+}

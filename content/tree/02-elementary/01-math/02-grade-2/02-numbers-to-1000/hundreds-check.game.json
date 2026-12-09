@@ -1,0 +1,69 @@
+{
+  "title": "בדקו את עצמכם: מאות",
+  "lives": 0,
+  "questions": [
+    {
+      "type": "mcq",
+      "id": "ten-tens",
+      "question": "כמה עשרות יש במאה אחת?",
+      "options": [
+        "10",
+        "100",
+        "1"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "mcq",
+      "id": "count",
+      "question": "6 מאות הן:",
+      "options": [
+        "`600`",
+        "`60`",
+        "`106`"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "mcq",
+      "id": "thousand",
+      "question": "כמה מאות יש ב־1,000?",
+      "options": [
+        "10",
+        "100",
+        "1,000"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "mcq",
+      "id": "next",
+      "question": "⭐ איזה מספר בא אחרי 700, כשסופרים במאות?",
+      "options": [
+        "`800`",
+        "`710`",
+        "`701`"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "truefalse",
+      "id": "hundred",
+      "statement": "10 עשרות הן מאה אחת.",
+      "answer": true
+    },
+    {
+      "type": "truefalse",
+      "id": "ones",
+      "statement": "במאה אחת יש 10 יחידות.",
+      "answer": false,
+      "explanation": "במאה יש 100 יחידות, או 10 עשרות."
+    },
+    {
+      "type": "truefalse",
+      "id": "shekel",
+      "statement": "שטר של 100 ₪ שווה 10 מטבעות של 10 ₪.",
+      "answer": true
+    }
+  ]
+}

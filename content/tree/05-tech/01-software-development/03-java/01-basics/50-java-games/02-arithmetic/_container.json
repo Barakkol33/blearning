@@ -1,0 +1,7 @@
+{
+  "id": "java-arithmetic",
+  "title": "פעולות חשבון",
+  "emoji": "➗",
+  "description": "int ו-double, חילוק ושארית, סדר פעולות, המרות ו-Math",
+  "source": "quizplay/java-basics/arithmetic"
+}

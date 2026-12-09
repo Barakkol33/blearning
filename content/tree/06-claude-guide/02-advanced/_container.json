@@ -1,0 +1,12 @@
+{
+  "id": "advanced",
+  "title": "מדריך קלוד (Claude) - מתקדם",
+  "emoji": "📑",
+  "aliases": [
+    "claude-guide/advanced",
+    "tech/claude-guide/advanced",
+    "tech/claude-guide/advanced/advanced",
+    "claude-guide/advanced/advanced"
+  ],
+  "source": "blearning/claude-guide/02-advanced"
+}

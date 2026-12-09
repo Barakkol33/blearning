@@ -1,0 +1,9 @@
+---
+// The same brand as the app, and a switch to the interactive view of this very page.
+const base = import.meta.env.BASE_URL.replace(/\/?$/, '/');
+const id = Astro.locals.starlightRoute.entry.data.appId;
+const app = `${base}app/#/${id && id !== 'home' ? id : ''}`;
+---
+
+<a href={base} class="bl-brand"><span class="logo">🎓</span><span>לומדים</span></a>
+<a href={app} class="bl-switch" title="שיעורים, משחקים והתקדמות">🎯 <span>תצוגה אינטראקטיבית</span></a>

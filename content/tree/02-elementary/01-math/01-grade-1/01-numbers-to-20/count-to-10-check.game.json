@@ -1,0 +1,70 @@
+{
+  "title": "בדקו את עצמכם: סופרים עד 10",
+  "lives": 0,
+  "questions": [
+    {
+      "type": "mcq",
+      "id": "after-7",
+      "question": "איזה מספר בא אחרי 7?",
+      "options": [
+        "8",
+        "6",
+        "9"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "mcq",
+      "id": "before-5",
+      "question": "איזה מספר בא לפני 5?",
+      "options": [
+        "4",
+        "6",
+        "3"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "mcq",
+      "id": "frame",
+      "question": "כמה קוביות יש במסגרת מלאה?",
+      "options": [
+        "10",
+        "5",
+        "8"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "mcq",
+      "id": "hops",
+      "question": "הצפרדע על 2 וקופצת 3 קפיצות ימינה. איפה היא נוחתת?",
+      "options": [
+        "5",
+        "4",
+        "6"
+      ],
+      "answer": 0,
+      "explanation": "3, 4, 5. שלוש קפיצות מ־2 מגיעות ל־5."
+    },
+    {
+      "type": "truefalse",
+      "id": "after-9",
+      "statement": "אחרי 9 בא 10.",
+      "answer": true
+    },
+    {
+      "type": "truefalse",
+      "id": "before-3",
+      "statement": "לפני 3 בא 4.",
+      "answer": false,
+      "explanation": "לפני 3 בא 2. המספר 4 בא אחרי 3."
+    },
+    {
+      "type": "truefalse",
+      "id": "row",
+      "statement": "בשורה אחת במסגרת יש 5 קוביות.",
+      "answer": true
+    }
+  ]
+}

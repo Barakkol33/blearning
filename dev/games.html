@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="utf-8">
+<title>Game check…</title>
+<link rel="stylesheet" href="../styles.css">
+<style>body { padding: 20px; } .bad { background: var(--wrong); padding: 4px 10px; border-radius: 8px; } .box { max-width: 640px; }</style>
+</head>
+<body>
+<h1>בדיקת משחקים</h1>
+<p class="muted">כל שאלה בכל משחק בעץ: מציירים אותה, עונים עליה נכון בלחיצות, ובודקים שהמשחק סימן "נכון". ‎?game=&lt;id&gt; בודק משחק אחד.</p>
+<div id="out"></div>
+<script type="module">
+  const root = new URL('../', location.href).href;
+  const { GAME_TYPES, questionsOf } = await import(root + 'js/play/games.js');
+  const idx = await (await fetch(root + 'content/index.json')).json();
+  const only = new URLSearchParams(location.search).get('game');
+  const out = document.getElementById('out');
+  const plain = (s) => String(s).replace(/`|\*\*/g, '').trim();
+  const btnWith = (box, sel, text) => [...box.querySelectorAll(sel)].find((b) => b.lastChild.textContent.trim() === plain(text));
+
+  // Answers each question type correctly, by clicking like a player would.
+  const SOLVE = {
+    mcq: (b, q) => btnWith(b, '.option', q.options[q.answer]).click(),
+    truefalse: (b, q) => b.querySelector(`.tf-${q.answer}`).click(),
+    multi: (b, q) => { q.answers.forEach((i) => btnWith(b, '.option', q.options[i]).click()); b.querySelector('.actions .btn').click(); },
+    typein: (b, q) => { b.querySelector('input').value = q.answers[0]; b.querySelector('.btn').click(); },
+    output: (b, q) => {
+      if (q.options) return [...b.querySelectorAll('.option')].find((o) => o.querySelector('pre').textContent === q.options[0]).click();
+      b.querySelector('textarea').value = q.output;
+      b.querySelector('.actions .btn').click();
+    },
+    flashcards: (b) => { b.querySelector('.actions .btn').click(); b.querySelector('.tf-true').click(); },
+    match: (b, q) => {
+      const [L, R] = b.querySelectorAll('.match-col');
+      for (const [l, r] of q.pairs) { btnWith(L, '.option', l).click(); btnWith(R, '.option', r).click(); }
+    },
+    categorize: (b, q) => {
+      for (let n = 0; n < 200 && b.querySelector('.cat-current').textContent !== '✔'; n++) {
+        const cur = b.querySelector('.cat-current').textContent.trim();
+        const g = q.groups.find((g) => g.items.some((t) => plain(t) === cur));
+        btnWith(b, '.cat-bucket > .option', g.name).click();
+      }
+    },
+    cloze: (b, q) => {
+      for (const w of q.text.split(/\{\{(.+?)\}\}/).filter((_, i) => i % 2)) {
+        [...b.querySelectorAll('.tile')].find((t) => !t.hidden && t.textContent === w).click();
+      }
+      b.querySelector('.actions .btn').click();
+    },
+    order: (b, q) => {
+      q.items.forEach((want, i) => {
+        for (let n = 0; n < 50; n++) {
+          const rows = [...b.querySelectorAll('.order-item')];
+          const j = rows.findIndex((r) => r.querySelector('.order-text').textContent.trim() === plain(want));
+          if (j <= i) break;
+          rows[j].querySelector('.icon-btn').click();
+        }
+      });
+      b.querySelector('.actions .btn').click();
+    },
+  };
+
+  let bad = 0, ok = 0, code = 0;
+  for (const g of Object.values(idx.nodes)) {
+    if (g.kind !== 'game' || g.types.includes('exercises') || (only && g.id !== only)) continue;
+    const data = await (await fetch(root + g.path)).json();
+    out.insertAdjacentHTML('beforeend', `<h2>${g.title} <span class="muted small">${g.id}</span></h2>`);
+    for (const q of questionsOf(data)) {
+      const box = document.createElement('div');
+      box.className = 'box play-body';
+      out.append(box);
+      let result = null;
+      try {
+        if (q.type === 'code') {
+          // Running Java needs the CheerpJ runtime from its CDN: too slow here. quizplay's
+          // `npm run check-java` runs every solution with a real JDK. Here: it draws, with an editor.
+          GAME_TYPES.code.render(box, q, { settings: {}, onKey() {}, done() {} });
+          if (!box.querySelector('textarea.code-editor')) throw new Error('no editor');
+          box.remove(); code++;
+          continue;
+        }
+        GAME_TYPES[q.type].render(box, q, { settings: { shuffleOptions: true }, onKey() {}, done: (r) => (result = r) });
+        SOLVE[q.type](box, q);
+        if (!GAME_TYPES[q.type].answer(q)) throw new Error('no answer text');
+        if (result !== true) throw new Error(`answered right, but the game said ${result}`);
+        ok++;
+      } catch (e) {
+        bad++;
+        box.insertAdjacentHTML('beforeend', `<p class="bad">✘ ${q.id}: ${e.message}</p>`);
+      }
+    }
+  }
+  document.title = bad ? `Game check: ${bad} broken` : `Game check: ${ok} ok${code ? ` (+${code} code tasks drawn, not run)` : ''}`;
+</script>
+</body>
+</html>

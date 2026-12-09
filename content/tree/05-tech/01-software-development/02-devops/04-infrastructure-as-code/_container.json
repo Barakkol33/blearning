@@ -1,0 +1,11 @@
+{
+  "id": "infrastructure-as-code",
+  "title": "Infrastructure as code",
+  "emoji": "📑",
+  "lang": "en",
+  "aliases": [
+    "tech/software-development/devops/infrastructure-as-code",
+    "tech/software-development/devops-advanced/infrastructure-as-code"
+  ],
+  "source": "blearning/tech/software-development/devops/04-infrastructure-as-code"
+}

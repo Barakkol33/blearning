@@ -1,0 +1,11 @@
+{
+  "id": "containers",
+  "title": "Containers",
+  "emoji": "📑",
+  "lang": "en",
+  "aliases": [
+    "tech/software-development/devops/containers",
+    "tech/software-development/devops-advanced/kubernetes"
+  ],
+  "source": "blearning/tech/software-development/devops/02-containers"
+}

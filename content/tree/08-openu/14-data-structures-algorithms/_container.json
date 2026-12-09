@@ -1,0 +1,9 @@
+{
+  "id": "data-structures-algorithms",
+  "title": "מבני נתונים ומבוא לאלגוריתמים",
+  "emoji": "📘",
+  "aliases": [
+    "openu-cs/data-structures-algorithms"
+  ],
+  "source": "blearning/openu-cs/data-structures-algorithms"
+}

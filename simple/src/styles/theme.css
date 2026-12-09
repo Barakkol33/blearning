@@ -1,0 +1,181 @@
+/* The app's look on Starlight: same palette, font, dotted background, frosted top bar and cards
+   (see the "Modern look" layer in ../../styles.css). Starlight's dark theme is :root, light is
+   [data-theme='light']. */
+:root {
+	--sl-font: Heebo, Rubik, system-ui, 'Segoe UI', Arial, sans-serif;
+	--bl-accent: #8486ff;
+	--bl-accent-2: #36d6f5;
+	--bl-panel: #10131f;
+	--bl-line: #222739;
+	--bl-glow: rgb(132 134 255 / 18%);
+	--bl-console: #0c0f1c;
+	--sl-color-accent-low: #1d1f4d;
+	--sl-color-accent: #8486ff;
+	--sl-color-accent-high: #d4d5ff;
+	--sl-color-white: #e9ebf5;
+	--sl-color-gray-1: #dfe2ef;
+	--sl-color-gray-2: #c2c7da;
+	--sl-color-gray-3: #949bb3;
+	--sl-color-gray-4: #5d6478;
+	--sl-color-gray-5: #222739;
+	--sl-color-gray-6: #10131f;
+	--sl-color-black: #07080f;
+	--sl-color-bg-nav: color-mix(in srgb, #07080f 72%, transparent);
+	--sl-color-bg-sidebar: transparent;
+	--sl-color-hairline: #222739;
+	--sl-color-hairline-shade: #222739;
+}
+:root[data-theme='light'] {
+	--bl-accent: #5b5bf6;
+	--bl-accent-2: #00b4d8;
+	--bl-panel: #ffffff;
+	--bl-line: #e6e8ef;
+	--bl-glow: rgb(91 91 246 / 14%);
+	--bl-console: #0b0e1a;
+	--sl-color-accent-low: #e3e3fe;
+	--sl-color-accent: #5b5bf6;
+	--sl-color-accent-high: #2b2b9e;
+	--sl-color-white: #0f1222;
+	--sl-color-gray-1: #1d2133;
+	--sl-color-gray-2: #353a4f;
+	--sl-color-gray-3: #5d6478;
+	--sl-color-gray-4: #8a90a3;
+	--sl-color-gray-5: #e6e8ef;
+	--sl-color-gray-6: #f3f4f8;
+	--sl-color-gray-7: #fafafb;
+	--sl-color-black: #fafafb;
+	--sl-color-bg-nav: color-mix(in srgb, #fafafb 72%, transparent);
+	--sl-color-hairline: #e6e8ef;
+	--sl-color-hairline-light: #eef0f5;
+	--sl-color-hairline-shade: #e6e8ef;
+}
+
+body {
+	background:
+		radial-gradient(1100px 420px at 50% -120px, var(--bl-glow), transparent 70%),
+		radial-gradient(circle at 1px 1px, color-mix(in srgb, var(--sl-color-white) 9%, transparent) 1px, transparent 0) 0 0 / 22px 22px,
+		var(--sl-color-black);
+	background-attachment: fixed;
+}
+::selection { background: color-mix(in srgb, var(--bl-accent) 28%, transparent); }
+
+/* top bar: frosted, like the app */
+.header {
+	backdrop-filter: saturate(160%) blur(14px);
+	-webkit-backdrop-filter: saturate(160%) blur(14px);
+}
+.title-wrapper { display: flex; align-items: center; gap: 14px; overflow: visible; }
+.bl-brand { display: inline-flex; align-items: center; gap: 10px; font-size: 1.15rem; font-weight: 800; color: var(--sl-color-white); text-decoration: none; white-space: nowrap; }
+.bl-brand .logo {
+	width: 28px; height: 28px; border-radius: 9px; display: grid; place-items: center; font-size: 15px;
+	background: linear-gradient(135deg, var(--bl-accent), var(--bl-accent-2)); box-shadow: 0 4px 14px -4px var(--bl-accent);
+}
+.bl-switch {
+	display: inline-flex; align-items: center; gap: 6px; padding: 5px 12px; border-radius: 999px; white-space: nowrap;
+	font-size: 0.85rem; font-weight: 600; text-decoration: none; color: var(--sl-color-white);
+	border: 1px solid color-mix(in srgb, var(--bl-accent) 35%, var(--bl-line));
+	background: color-mix(in srgb, var(--bl-accent) 10%, var(--bl-panel));
+	transition: border-color 0.15s, box-shadow 0.15s;
+}
+.bl-switch:hover { border-color: var(--bl-accent); box-shadow: 0 6px 18px -10px var(--bl-accent); }
+@media (max-width: 50rem) { .bl-switch span { display: none; } }
+
+/* sidebar: quiet, the current page as an accent pill */
+.sidebar-pane { background: color-mix(in srgb, var(--sl-color-black) 80%, transparent); }
+nav.sidebar a[aria-current='page'] {
+	background: color-mix(in srgb, var(--bl-accent) 16%, transparent);
+	color: var(--sl-color-white); font-weight: 600; border-radius: 8px;
+	box-shadow: inset -3px 0 0 var(--bl-accent);
+}
+
+/* headings and reading */
+.sl-markdown-content h1, h1#_top { font-weight: 800; }
+.sl-markdown-content :is(h2, h3) { font-weight: 700; }
+.sl-markdown-content blockquote {
+	border-inline-start: 4px solid var(--bl-accent); border-radius: 12px; padding: 10px 16px;
+	background: color-mix(in srgb, var(--bl-accent) 8%, var(--bl-panel));
+}
+.sl-markdown-content table { border-radius: 12px; overflow: hidden; }
+.sl-markdown-content th { background: color-mix(in srgb, var(--bl-accent) 8%, var(--bl-panel)); }
+.sl-markdown-content .katex { direction: ltr; unicode-bidi: isolate; }
+.sl-markdown-content .katex-display { overflow-x: auto; overflow-y: hidden; }
+.sl-markdown-content img { border-radius: 12px; }
+
+/* cards: the app's card, smaller */
+.bl-cards { display: grid; gap: 14px; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); margin: 1.2rem 0 !important; }
+.bl-cards > * { margin: 0 !important; }
+.bl-card {
+	position: relative; display: flex; gap: 14px; align-items: flex-start; padding: 16px; border-radius: 16px;
+	border: 1px solid var(--bl-line); background: var(--bl-panel); color: inherit; text-decoration: none !important;
+	transition: transform 0.18s, box-shadow 0.18s, border-color 0.18s; overflow: hidden;
+}
+.bl-card::before {
+	content: ''; position: absolute; inset: 0 0 auto; height: 2px; opacity: 0.7;
+	background: linear-gradient(90deg, transparent, var(--c, var(--bl-accent)), transparent);
+}
+.bl-card:hover {
+	transform: translateY(-3px); border-color: color-mix(in srgb, var(--c, var(--bl-accent)) 45%, var(--bl-line));
+	box-shadow: 0 18px 40px -18px color-mix(in srgb, var(--c, var(--bl-accent)) 55%, transparent);
+}
+.bl-card .ic {
+	flex: none; width: 46px; height: 46px; border-radius: 12px; display: grid; place-items: center; font-size: 24px;
+	background: color-mix(in srgb, var(--c, var(--bl-accent)) 14%, var(--bl-panel));
+	box-shadow: inset 0 0 0 1px color-mix(in srgb, var(--c, var(--bl-accent)) 25%, transparent);
+}
+.bl-card .tx { display: flex; flex-direction: column; gap: 3px; min-width: 0; }
+.bl-card b { color: var(--sl-color-white); font-size: 1.02rem; line-height: 1.35; }
+.bl-card small { color: var(--sl-color-gray-3); font-size: 0.86rem; line-height: 1.45; }
+.bl-card em { color: var(--sl-color-gray-3); font-size: 0.78rem; font-style: normal; margin-top: 4px; }
+.bl-card.app em { color: var(--bl-accent); }
+.bl-note { color: var(--sl-color-gray-3); font-size: 0.92rem; }
+
+/* a game inside a summary: one line that opens it in the app */
+.bl-play {
+	display: flex !important; align-items: center; gap: 12px; padding: 12px 16px; border-radius: 14px; text-decoration: none !important;
+	border: 1px dashed color-mix(in srgb, var(--bl-accent) 45%, var(--bl-line)); background: color-mix(in srgb, var(--bl-accent) 6%, var(--bl-panel));
+	color: var(--sl-color-white);
+}
+.bl-play em { margin-inline-start: auto; font-style: normal; color: var(--bl-accent); font-size: 0.88rem; }
+.bl-play:hover { border-style: solid; }
+
+/* home: the app's hero */
+[data-has-hero] .hero { padding-block: 3rem 1rem; }
+[data-has-hero] .hero h1 {
+	font-weight: 800;
+	background: linear-gradient(180deg, var(--sl-color-white) 30%, color-mix(in srgb, var(--sl-color-white) 55%, var(--bl-accent)));
+	-webkit-background-clip: text; background-clip: text; color: transparent;
+}
+.sl-link-button.primary, .action.primary {
+	background: linear-gradient(135deg, var(--bl-accent), color-mix(in srgb, var(--bl-accent) 70%, var(--bl-accent-2))) !important;
+	border: 0 !important; color: #fff !important; box-shadow: 0 6px 18px -8px var(--bl-accent);
+}
+
+/* code: the app's console blocks */
+.expressive-code .frame pre { background: var(--bl-console) !important; }
+
+/* a page of topics: "מה יש כאן" list instead of cards (overview() in scripts/gen.mjs) */
+.sl-markdown-content .ov-list { list-style: none; padding: 0 20px; margin: 1rem 0 !important; border: 1px solid var(--bl-line); border-radius: 16px; background: var(--bl-panel); }
+.sl-markdown-content .ov-list > li { margin: 0; padding: 16px 0; border-top: 1px solid var(--bl-line); }
+.sl-markdown-content .ov-list > li:first-child { border-top: 0; }
+.sl-markdown-content .ov-head { display: inline-flex; align-items: center; gap: 10px; color: var(--sl-color-white); text-decoration: none; font-size: 1.08rem; }
+.sl-markdown-content .ov-head:hover b { color: var(--bl-accent); }
+.ov-ic {
+	width: 34px; height: 34px; flex: none; border-radius: 10px; display: grid; place-items: center; font-size: 18px;
+	background: color-mix(in srgb, var(--c, var(--bl-accent)) 14%, var(--bl-panel));
+	box-shadow: inset 0 0 0 1px color-mix(in srgb, var(--c, var(--bl-accent)) 25%, transparent);
+}
+.sl-markdown-content .ov-desc { margin: 4px 0 0; margin-inline-start: 44px; color: var(--sl-color-gray-3); font-size: 0.92rem; }
+.sl-markdown-content .ov-count { margin: 2px 0 0; margin-inline-start: 44px; color: var(--sl-color-gray-3); font-size: 0.8rem; }
+.sl-markdown-content .ov-sub { list-style: none; padding: 0; margin: 8px 0 0; margin-inline-start: 44px; display: flex; flex-wrap: wrap; gap: 6px 8px; }
+.sl-markdown-content .ov-sub li { margin: 0; }
+.sl-markdown-content .ov-sub a {
+	display: inline-block; padding: 3px 11px; border-radius: 999px; font-size: 0.86rem; color: var(--sl-color-white); text-decoration: none;
+	background: color-mix(in srgb, var(--sl-color-white) 4%, var(--bl-panel)); border: 1px solid var(--bl-line); transition: border-color 0.12s, color 0.12s;
+}
+.sl-markdown-content .ov-sub a:hover { border-color: color-mix(in srgb, var(--bl-accent) 50%, var(--bl-line)); color: var(--bl-accent); }
+.sl-markdown-content .ov-sub .ov-more { color: var(--sl-color-gray-3); }
+.sl-markdown-content .ov-groups { list-style: none; padding: 0; margin: 10px 0 0; margin-inline-start: 44px; }
+.sl-markdown-content .ov-groups > li { margin: 0; padding: 8px 0 6px; padding-inline-start: 14px; border-inline-start: 2px solid color-mix(in srgb, var(--c, var(--bl-accent)) 30%, var(--bl-line)); }
+.sl-markdown-content .ov-group { font-weight: 600; color: var(--sl-color-white); text-decoration: none; }
+.sl-markdown-content .ov-group:hover { color: var(--bl-accent); }
+.sl-markdown-content .ov-groups .ov-sub { margin-inline-start: 0; margin-top: 6px; }

@@ -1,0 +1,10 @@
+{
+  "id": "abc",
+  "title": "The ABC",
+  "emoji": "📑",
+  "lang": "en",
+  "aliases": [
+    "elementary/english/abc"
+  ],
+  "source": "blearning/elementary/english/01-abc"
+}

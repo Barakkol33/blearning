@@ -1,0 +1,10 @@
+{
+  "id": "programming-languages",
+  "title": "Programming Languages",
+  "emoji": "📘",
+  "lang": "en",
+  "aliases": [
+    "openu-cs/programming-languages"
+  ],
+  "source": "blearning/openu-cs/programming-languages"
+}

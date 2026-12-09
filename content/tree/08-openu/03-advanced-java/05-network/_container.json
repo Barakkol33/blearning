@@ -1,0 +1,10 @@
+{
+  "id": "network",
+  "title": "Network",
+  "emoji": "📑",
+  "lang": "en",
+  "aliases": [
+    "openu-cs/advanced-java/network"
+  ],
+  "source": "blearning/openu-cs/advanced-java/05-network"
+}

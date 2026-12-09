@@ -1,0 +1,14 @@
+{
+  "id": "computer-science",
+  "title": "מדעי המחשב",
+  "emoji": "💾",
+  "aliases": [
+    "high-school/computer-science",
+    "high-school/computer-science/summaries",
+    "high-school/computer-science/allowed-aids",
+    "high-school/computer-science/tips",
+    "high-school/computer-science/glossary",
+    "high-school/computer-science/animations"
+  ],
+  "source": "blearning/high-school/computer-science"
+}

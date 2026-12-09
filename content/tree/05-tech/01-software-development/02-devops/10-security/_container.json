@@ -1,0 +1,14 @@
+{
+  "id": "devops-security",
+  "title": "Security",
+  "emoji": "📑",
+  "description": "Security as part of everyday DevOps work: access, secrets, the supply chain, and how users and services prove who they are.",
+  "lang": "en",
+  "aliases": [
+    "tech/software-development/devops/security",
+    "tech/software-development/devops-advanced/security",
+    "tech/software-development/devops-advanced/security/security",
+    "tech/software-development/devops/security/security"
+  ],
+  "source": "blearning/tech/software-development/devops/10-security"
+}

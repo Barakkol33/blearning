@@ -1,0 +1,10 @@
+{
+  "id": "environment",
+  "title": "Environment",
+  "emoji": "📑",
+  "lang": "en",
+  "aliases": [
+    "openu-cs/data-science-workshop/environment"
+  ],
+  "source": "blearning/openu-cs/data-science-workshop/03-environment"
+}

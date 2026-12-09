@@ -1,0 +1,10 @@
+{
+  "id": "about-me",
+  "title": "About me",
+  "emoji": "📑",
+  "lang": "en",
+  "aliases": [
+    "elementary/english/about-me"
+  ],
+  "source": "blearning/elementary/english/02-about-me"
+}

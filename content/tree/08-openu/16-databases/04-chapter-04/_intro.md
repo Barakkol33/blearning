@@ -1,0 +1,20 @@
+---
+source: blearning/openu-cs/databases/04-chapter-04/_index.md
+---
+- פונקציות
+- פקודות בקרה
+  - $if,then,end\ if$
+  - $if,\ then,\ else,\ end\ if$
+  - $if,\ then,\ elseif,\ then,\ end\ if$
+  - ‏$case\ when,\ then,\ else,\ end\ case$ - מחזיר ערך
+- לולאות
+  - $while\ expression\ loop\ statements\ end\ loop;$
+  - $for\ variable\ in\ expression\ ..\ expression\ \lbrack by\ expression\rbrack\ loop\ statements\ end\ loop;$
+    - דוגמה: $for\ i\ in\ 5\ ..\ 15\ by\ 3$
+- סמן - $cursor$ - סריקת שורות תוצאה של שאילתה
+  - $variable\ cursor\ for\ query;$
+  - או: $variable\ refcursor;$ ואז שימוש ב- $open\ variable\ for\ query\ loop\ statements\ end\ loop;$
+- טריגרים - בהינתן אירוע כמו הוספה, עדכון או מחיקה, אפשרות לשנות או למנוע את הפעולה.
+  - בהתאם לפעולה מוגדרים המשתנים $old,new$ המכילים את הערך הישן והערך החדש
+  - ערכי חזרה - $null,\ new,\ old$
+  - שגיאה - $raise\ exception$ \| הודעה - $raise\ notice$

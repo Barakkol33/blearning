@@ -1,0 +1,10 @@
+{
+  "id": "10-junit-tooling-reference-pitest-jacoco",
+  "title": "10. JUnit & Tooling Reference (Pitest, JaCoCo)",
+  "emoji": "📑",
+  "lang": "en",
+  "aliases": [
+    "openu-cs/software-tests/10-junit-tooling-reference-pitest-jacoco"
+  ],
+  "source": "blearning/openu-cs/software-tests/11-10-junit-tooling-reference-pitest-jacoco"
+}

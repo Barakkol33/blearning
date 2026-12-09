@@ -1,0 +1,12 @@
+{
+  "id": "claude-guide-basics",
+  "title": "מדריך קלוד (Claude) - בסיס",
+  "emoji": "📑",
+  "aliases": [
+    "claude-guide/basics",
+    "tech/claude-guide/basics",
+    "tech/claude-guide/basics/basics",
+    "claude-guide/basics/basics"
+  ],
+  "source": "blearning/claude-guide/01-basics"
+}

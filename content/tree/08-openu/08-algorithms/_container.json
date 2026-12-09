@@ -1,0 +1,9 @@
+{
+  "id": "algorithms",
+  "title": "אלגוריתמים",
+  "emoji": "📘",
+  "aliases": [
+    "openu-cs/algorithms"
+  ],
+  "source": "blearning/openu-cs/algorithms"
+}

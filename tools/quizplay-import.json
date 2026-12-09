@@ -1,0 +1,20 @@
+{
+  "source": "../quizplay/public/projects",
+  "projects": {
+    "devops": {
+      "prefix": "devops",
+      "project": "devops",
+      "subjects": {
+        "linux": "05-tech/01-software-development/02-devops/01-get-started",
+        "networking": "05-tech/01-software-development/02-devops/01-get-started",
+        "docker": "05-tech/01-software-development/02-devops/02-containers",
+        "kubernetes": "05-tech/01-software-development/02-devops/02-containers",
+        "delivery": "05-tech/01-software-development/02-devops/06-delivery"
+      }
+    },
+    "java-basics": {
+      "prefix": "java",
+      "dest": "05-tech/01-software-development/03-java/01-basics/50-java-games"
+    }
+  }
+}

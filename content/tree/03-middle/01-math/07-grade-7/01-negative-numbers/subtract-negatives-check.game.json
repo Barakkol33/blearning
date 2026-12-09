@@ -1,0 +1,77 @@
+{
+  "title": "בדקו את עצמכם: חיסור מספרים שליליים",
+  "lives": 0,
+  "questions": [
+    {
+      "type": "mcq",
+      "id": "1m4",
+      "question": "כמה זה `1 - 4`?",
+      "options": [
+        "-3",
+        "3",
+        "5",
+        "-5"
+      ],
+      "answer": 0,
+      "explanation": "מתחילים ב־`1` וקופצים 4 שמאלה."
+    },
+    {
+      "type": "mcq",
+      "id": "2mm3",
+      "question": "כמה זה `2 - (-3)`?",
+      "options": [
+        "5",
+        "-1",
+        "1",
+        "-5"
+      ],
+      "answer": 0,
+      "explanation": "חיסור של `-3` זהה לחיבור של `3`."
+    },
+    {
+      "type": "mcq",
+      "id": "m5mm2",
+      "question": "כמה זה `-5 - (-2)`?",
+      "options": [
+        "-3",
+        "-7",
+        "3",
+        "7"
+      ],
+      "answer": 0,
+      "explanation": "`-5 - (-2) = -5 + 2 = -3`"
+    },
+    {
+      "type": "mcq",
+      "id": "temps",
+      "question": "בצפת היו `3` מעלות, ובחרמון `-4` מעלות. בכמה מעלות חם יותר בצפת?",
+      "options": [
+        "7",
+        "-1",
+        "1",
+        "-7"
+      ],
+      "answer": 0,
+      "explanation": "`3 - (-4) = 3 + 4 = 7`"
+    },
+    {
+      "type": "truefalse",
+      "id": "same",
+      "statement": "חיסור של `-3` זהה לחיבור של `3`.",
+      "answer": true
+    },
+    {
+      "type": "truefalse",
+      "id": "m2m3",
+      "statement": "התרגיל `-2 - 3` שווה ל־`-1`.",
+      "answer": false,
+      "explanation": "`-2 - 3 = -5`: מתחילים ב־`-2` וקופצים 3 שמאלה."
+    },
+    {
+      "type": "truefalse",
+      "id": "0m5",
+      "statement": "התרגיל `0 - 5` שווה ל־`-5`.",
+      "answer": true
+    }
+  ]
+}

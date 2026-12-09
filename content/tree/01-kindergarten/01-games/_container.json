@@ -1,0 +1,9 @@
+{
+  "id": "games",
+  "title": "משחקים",
+  "emoji": "🎲",
+  "aliases": [
+    "kindergarten/games"
+  ],
+  "source": "blearning/kindergarten/games"
+}

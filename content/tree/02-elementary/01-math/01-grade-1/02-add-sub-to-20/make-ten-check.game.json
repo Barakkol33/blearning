@@ -1,0 +1,73 @@
+{
+  "title": "בדקו את עצמכם: משלימים לעשר",
+  "lives": 0,
+  "questions": [
+    {
+      "type": "mcq",
+      "id": "need7",
+      "question": "כמה חסר ל־7 כדי להגיע ל־10?",
+      "options": [
+        "3",
+        "2",
+        "4"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "mcq",
+      "id": "m8p5",
+      "question": "התרגיל `8 + 5` הוא כמו:",
+      "options": [
+        "8 + 2 + 3",
+        "8 + 5 + 2",
+        "8 + 1 + 5"
+      ],
+      "answer": 0,
+      "explanation": "את ה־5 מפרקים ל־2 (שמשלים לעשר) ועוד 3."
+    },
+    {
+      "type": "mcq",
+      "id": "m9p4",
+      "question": "כמה זה `9 + 4`?",
+      "options": [
+        "13",
+        "12",
+        "14"
+      ],
+      "answer": 0,
+      "explanation": "`9 + 1 = 10`, ועוד 3 זה 13."
+    },
+    {
+      "type": "mcq",
+      "id": "m15m7",
+      "question": "כמה זה `15 - 7`?",
+      "options": [
+        "8",
+        "7",
+        "9"
+      ],
+      "answer": 0,
+      "explanation": "קודם יורדים 5 עד 10, ואז עוד 2: `15 - 5 - 2 = 8`."
+    },
+    {
+      "type": "truefalse",
+      "id": "6p4",
+      "statement": "התרגיל `6 + 4` שווה ל־10.",
+      "answer": true
+    },
+    {
+      "type": "truefalse",
+      "id": "7p6",
+      "statement": "התרגיל `7 + 6` שווה ל־`7 + 3 + 3`.",
+      "answer": true,
+      "explanation": "3 משלים את 7 לעשר, ועוד 3 זה 13."
+    },
+    {
+      "type": "truefalse",
+      "id": "13m5",
+      "statement": "התרגיל `13 - 5` שווה ל־9.",
+      "answer": false,
+      "explanation": "`13 - 3 = 10`, ועוד 2 למטה זה 8."
+    }
+  ]
+}

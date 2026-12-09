@@ -1,0 +1,13 @@
+{
+  "id": "high-math",
+  "title": "מתמטיקה",
+  "emoji": "➗",
+  "color": "#2b6cb0",
+  "description": "3, 4 ו־5 יח״ל: קורסים לפי כיתה, וסיכומים לפי שאלון בגרות.",
+  "aliases": [
+    "high-school/math"
+  ],
+  "wikiAliases": [
+    "high-school/math"
+  ]
+}

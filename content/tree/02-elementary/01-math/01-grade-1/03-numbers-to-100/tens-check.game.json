@@ -1,0 +1,69 @@
+{
+  "title": "בדקו את עצמכם: סופרים בעשרות",
+  "lives": 0,
+  "questions": [
+    {
+      "type": "mcq",
+      "id": "t6",
+      "question": "כמה זה 6 עשרות?",
+      "options": [
+        "60",
+        "6",
+        "16"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "mcq",
+      "id": "t-after-40",
+      "question": "סופרים בעשרות: 20, 30, 40, ... מה בא אחר כך?",
+      "options": [
+        "50",
+        "41",
+        "60"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "mcq",
+      "id": "t100",
+      "question": "כמה עשרות יש ב־100?",
+      "options": [
+        "10",
+        "100",
+        "1"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "mcq",
+      "id": "t-hops",
+      "question": "הצפרדע קופצת מ־0 ב־5 קפיצות של 10. איפה היא נוחתת?",
+      "options": [
+        "50",
+        "5",
+        "15"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "truefalse",
+      "id": "t30",
+      "statement": "שלוש עשרות הן 30.",
+      "answer": true
+    },
+    {
+      "type": "truefalse",
+      "id": "t80",
+      "statement": "אחרי שבעים בא תשעים.",
+      "answer": false,
+      "explanation": "אחרי שבעים בא שמונים (80), ורק אחריו תשעים."
+    },
+    {
+      "type": "truefalse",
+      "id": "t-ten-tens",
+      "statement": "עשר עשרות הן מאה.",
+      "answer": true
+    }
+  ]
+}

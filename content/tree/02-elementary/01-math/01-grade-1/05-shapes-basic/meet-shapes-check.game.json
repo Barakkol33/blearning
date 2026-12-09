@@ -1,0 +1,69 @@
+{
+  "title": "בדקו את עצמכם: מכירים צורות",
+  "lives": 0,
+  "questions": [
+    {
+      "type": "mcq",
+      "id": "door",
+      "question": "איזו צורה יש לדלת?",
+      "options": [
+        "מלבן",
+        "עיגול",
+        "משולש"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "mcq",
+      "id": "clock",
+      "question": "איזו צורה יש לשעון קיר עגול?",
+      "options": [
+        "עיגול",
+        "ריבוע",
+        "משולש"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "mcq",
+      "id": "three",
+      "question": "לאיזו צורה יש 3 צלעות?",
+      "options": [
+        "משולש",
+        "ריבוע",
+        "מלבן"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "mcq",
+      "id": "rect",
+      "question": "במה מלבן שונה מריבוע?",
+      "options": [
+        "לריבוע כל הצלעות שוות, ולמלבן לא",
+        "למלבן יש 5 צלעות",
+        "למלבן אין פינות"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "truefalse",
+      "id": "circle",
+      "statement": "לעיגול יש צלעות ישרות.",
+      "answer": false,
+      "explanation": "העיגול עגול לגמרי, בלי אף צלע ישרה."
+    },
+    {
+      "type": "truefalse",
+      "id": "square",
+      "statement": "לריבוע יש 4 צלעות שוות.",
+      "answer": true
+    },
+    {
+      "type": "truefalse",
+      "id": "pizza",
+      "statement": "פרוסת פיצה נראית כמו משולש.",
+      "answer": true
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "id": "defensive-programming-security",
+  "title": "Security",
+  "emoji": "📑",
+  "lang": "en",
+  "aliases": [
+    "openu-cs/defensive-programming/security"
+  ],
+  "source": "blearning/openu-cs/defensive-programming/08-security"
+}

@@ -1,0 +1,69 @@
+{
+  "title": "בדקו את עצמכם: ציר המספרים עד 1,000 והשוואה",
+  "lives": 0,
+  "questions": [
+    {
+      "type": "mcq",
+      "id": "hund",
+      "question": "מי גדול יותר?",
+      "options": [
+        "`610`",
+        "`599`"
+      ],
+      "answer": 0,
+      "explanation": "6 מאות מול 5 מאות. לא צריך להסתכל על שאר הספרות."
+    },
+    {
+      "type": "mcq",
+      "id": "tens",
+      "question": "מי גדול יותר?",
+      "options": [
+        "`473`",
+        "`438`"
+      ],
+      "answer": 0,
+      "explanation": "המאות שוות. בעשרות: 7 מול 3."
+    },
+    {
+      "type": "mcq",
+      "id": "plus100",
+      "question": "`640 + 100 = ?`",
+      "options": [
+        "`740`",
+        "`650`",
+        "`641`"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "mcq",
+      "id": "between",
+      "question": "⭐ בין אילו מאות נמצא המספר 580?",
+      "options": [
+        "בין 500 ל־600",
+        "בין 50 ל־60",
+        "בין 800 ל־900"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "truefalse",
+      "id": "ones",
+      "statement": "`299 > 301`, כי 9 גדול מ־1.",
+      "answer": false,
+      "explanation": "משווים קודם מאות: 2 מאות מול 3 מאות. לכן `299 < 301`."
+    },
+    {
+      "type": "truefalse",
+      "id": "less",
+      "statement": "`530 - 100 = 430`",
+      "answer": true
+    },
+    {
+      "type": "truefalse",
+      "id": "order",
+      "statement": "כשמשווים מספרים תלת־ספרתיים, מתחילים מהמאות.",
+      "answer": true
+    }
+  ]
+}

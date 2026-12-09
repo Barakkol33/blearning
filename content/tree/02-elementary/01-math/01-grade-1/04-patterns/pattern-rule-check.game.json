@@ -1,0 +1,71 @@
+{
+  "title": "בדקו את עצמכם: מה החוק?",
+  "lives": 0,
+  "questions": [
+    {
+      "type": "mcq",
+      "id": "down3",
+      "question": "מה החוק בסדרה `20, 17, 14, 11`?",
+      "options": [
+        "מורידים 3",
+        "מוסיפים 3",
+        "מורידים 2"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "mcq",
+      "id": "missing",
+      "question": "איזה מספר חסר? `3, 6, ☐, 12`",
+      "options": [
+        "9",
+        "8",
+        "10"
+      ],
+      "answer": 0,
+      "explanation": "כל פעם מוסיפים 3: `6 + 3 = 9`, ובודקים: `9 + 3 = 12`."
+    },
+    {
+      "type": "mcq",
+      "id": "next-down",
+      "question": "מה המספר הבא? `50, 40, 30, ☐`",
+      "options": [
+        "20",
+        "25",
+        "10"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "mcq",
+      "id": "fib",
+      "question": "⭐ בסדרה של פיבונאצ'י כל מספר הוא סכום שני המספרים שלפניו: `1, 1, 2, 3, 5, 8, ☐`. מה המספר הבא?",
+      "options": [
+        "13",
+        "11",
+        "16"
+      ],
+      "answer": 0,
+      "explanation": "`5 + 8 = 13`"
+    },
+    {
+      "type": "truefalse",
+      "id": "shrink",
+      "statement": "סדרה יכולה גם לקטון.",
+      "answer": true
+    },
+    {
+      "type": "truefalse",
+      "id": "check",
+      "statement": "בסדרה `4, 8, 12, 16` החוק הוא \"מוסיפים 4\".",
+      "answer": true
+    },
+    {
+      "type": "truefalse",
+      "id": "wrong",
+      "statement": "בסדרה `10, 8, 6, ☐` המספר החסר הוא 5.",
+      "answer": false,
+      "explanation": "כל פעם מורידים 2, ולכן אחרי 6 בא 4."
+    }
+  ]
+}

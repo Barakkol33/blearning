@@ -1,0 +1,10 @@
+{
+  "id": "c-cpp",
+  "title": "C++ (Cpp)",
+  "emoji": "📑",
+  "lang": "en",
+  "aliases": [
+    "openu-cs/defensive-programming/c-cpp"
+  ],
+  "source": "blearning/openu-cs/defensive-programming/03-c-cpp"
+}

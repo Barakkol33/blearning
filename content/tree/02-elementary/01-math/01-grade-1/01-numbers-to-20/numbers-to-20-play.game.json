@@ -1,0 +1,16 @@
+{
+  "title": "משחק המספרים עד 20",
+  "emoji": "🐣",
+  "description": "מסדרים, מתאימים וממיינים מספרים עד 20.",
+  "lives": 3,
+  "questions": [
+    { "type": "order", "id": "order-small", "prompt": "סדרו מהקטן לגדול", "items": ["3", "7", "11", "16"] },
+    { "type": "order", "id": "order-teens", "prompt": "סדרו מהקטן לגדול", "items": ["12", "14", "17", "19", "20"] },
+    { "type": "match", "id": "match-teens", "prompt": "התאימו כל מספר לפירוק שלו", "pairs": [["13", "עשר ועוד 3"], ["17", "עשר ועוד 7"], ["11", "עשר ועוד 1"], ["20", "שתי עשרות"]] },
+    { "type": "categorize", "id": "cat-ten", "prompt": "קטן מ־10 או גדול מ־10?", "groups": [{ "name": "קטן מ־10", "items": ["4", "9", "1", "6"] }, { "name": "גדול מ־10", "items": ["12", "15", "19", "11"] }] },
+    { "type": "typein", "id": "after-15", "question": "איזה מספר בא אחרי 15?", "answers": ["16"], "numeric": true },
+    { "type": "typein", "id": "before-20", "question": "איזה מספר בא לפני 20?", "answers": ["19"], "numeric": true },
+    { "type": "mcq", "id": "sign", "question": "איזה סימן מתאים? `16 ☐ 9`", "options": [">", "<", "="], "answer": 0, "explanation": "16 גדול מ־9, והפה של הסימן פתוח אל 16." },
+    { "type": "multi", "id": "big-than-12", "question": "אילו מספרים גדולים מ־12?", "options": ["15", "8", "13", "12", "20"], "answers": [0, 2, 4], "explanation": "12 לא גדול מעצמו, הוא שווה לו." }
+  ]
+}

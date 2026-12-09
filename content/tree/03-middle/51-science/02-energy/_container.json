@@ -1,0 +1,9 @@
+{
+  "id": "energy",
+  "title": "אנרגיה",
+  "emoji": "📑",
+  "aliases": [
+    "middle-school/science/energy"
+  ],
+  "source": "blearning/middle-school/science/02-energy"
+}

@@ -1,0 +1,10 @@
+{
+  "id": "cloud-computing",
+  "title": "Cloud Computing",
+  "emoji": "📑",
+  "lang": "en",
+  "aliases": [
+    "openu-cs/defensive-programming/cloud-computing"
+  ],
+  "source": "blearning/openu-cs/defensive-programming/07-cloud-computing"
+}

@@ -1,0 +1,9 @@
+{
+  "id": "sentence",
+  "title": "חלקי המשפט",
+  "emoji": "📑",
+  "aliases": [
+    "middle-school/hebrew/sentence"
+  ],
+  "source": "blearning/middle-school/hebrew/02-sentence"
+}

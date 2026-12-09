@@ -1,0 +1,9 @@
+{
+  "id": "solar-system",
+  "title": "מערכת השמש",
+  "emoji": "📑",
+  "aliases": [
+    "elementary/science/solar-system"
+  ],
+  "source": "blearning/elementary/science/02-solar-system"
+}

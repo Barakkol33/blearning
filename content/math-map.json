@@ -1,0 +1,261 @@
+{
+  "_note": "Overview of all school math, grade 1 to 12. Each topic id is the course folder name under content/courses/. Grade placement is approximate — check against the Ministry curriculum before relying on it.",
+  "strands": [
+    { "id": "numbers", "title": "מספרים ופעולות", "emoji": "🔢", "color": "#2f7d6d" },
+    { "id": "fractions", "title": "שברים, עשרוניים ואחוזים", "emoji": "🍕", "color": "#b7791f" },
+    { "id": "algebra", "title": "אלגברה ומשוואות", "emoji": "🧮", "color": "#3b5bdb" },
+    { "id": "functions", "title": "פונקציות וחדו״א", "emoji": "📈", "color": "#7c3aed" },
+    { "id": "geometry", "title": "גיאומטריה וטריגונומטריה", "emoji": "📐", "color": "#c2410c" },
+    { "id": "measurement", "title": "מדידה", "emoji": "📏", "color": "#0e7490" },
+    { "id": "data", "title": "סטטיסטיקה והסתברות", "emoji": "🎲", "color": "#be185d" }
+  ],
+  "stages": [
+    {
+      "id": "g1", "title": "כיתה א׳", "band": "יסודי",
+      "topics": [
+        { "id": "numbers-to-20", "title": "מספרים עד 20", "strand": "numbers" },
+        { "id": "add-sub-to-20", "title": "חיבור וחיסור עד 20", "strand": "numbers" },
+        { "id": "numbers-to-100", "title": "מספרים עד 100: עשרות ויחידות", "strand": "numbers" },
+        { "id": "patterns", "title": "סדרות ודפוסים", "strand": "algebra" },
+        { "id": "shapes-basic", "title": "צורות: משולש, ריבוע, עיגול", "strand": "geometry" },
+        { "id": "compare-measure", "title": "השוואה ומדידה: ארוך, קצר, כבד, קל", "strand": "measurement" }
+      ]
+    },
+    {
+      "id": "g2", "title": "כיתה ב׳", "band": "יסודי",
+      "topics": [
+        { "id": "add-sub-to-100", "title": "חיבור וחיסור עד 100", "strand": "numbers" },
+        { "id": "numbers-to-1000", "title": "מספרים עד 1,000 וערך המקום", "strand": "numbers" },
+        { "id": "multiplication-intro", "title": "מה זה כפל? קבוצות שוות", "strand": "numbers" },
+        { "id": "division-intro", "title": "מה זה חילוק? חלוקה שווה", "strand": "numbers" },
+        { "id": "polygons", "title": "מצולעים: צלעות וקודקודים", "strand": "geometry" },
+        { "id": "length-units", "title": "מדידת אורך: סנטימטר ומטר", "strand": "measurement" },
+        { "id": "time-clock", "title": "שעון וזמן", "strand": "measurement" },
+        { "id": "money", "title": "כסף: שקלים ואגורות", "strand": "measurement" }
+      ]
+    },
+    {
+      "id": "g3", "title": "כיתה ג׳", "band": "יסודי",
+      "topics": [
+        { "id": "multiplication-table", "title": "לוח הכפל", "strand": "numbers" },
+        { "id": "division-remainder", "title": "חילוק עם שארית", "strand": "numbers" },
+        { "id": "numbers-to-10000", "title": "מספרים עד 10,000", "strand": "numbers" },
+        { "id": "column-add-sub", "title": "חיבור וחיסור במאונך", "strand": "numbers" },
+        { "id": "order-of-operations-basic", "title": "סדר פעולות (בסיסי)", "strand": "numbers" },
+        { "id": "fractions-intro", "title": "שברים: חצי, רבע, שליש", "strand": "fractions" },
+        { "id": "triangle-types", "title": "סוגי משולשים", "strand": "geometry" },
+        { "id": "perimeter", "title": "היקף", "strand": "measurement" },
+        { "id": "bar-charts", "title": "טבלאות ודיאגרמות עמודות", "strand": "data" }
+      ]
+    },
+    {
+      "id": "g4", "title": "כיתה ד׳", "band": "יסודי",
+      "topics": [
+        { "id": "large-numbers", "title": "מספרים גדולים: עד מיליון ויותר", "strand": "numbers" },
+        { "id": "long-multiplication", "title": "כפל במאונך", "strand": "numbers" },
+        { "id": "long-division", "title": "חילוק ארוך", "strand": "numbers" },
+        { "id": "divisibility", "title": "סימני התחלקות", "strand": "numbers" },
+        { "id": "fractions-equivalent", "title": "שברים שווים: צמצום והרחבה", "strand": "fractions" },
+        { "id": "mixed-numbers", "title": "מספרים מעורבים", "strand": "fractions" },
+        { "id": "fractions-compare", "title": "השוואת שברים", "strand": "fractions" },
+        { "id": "angles", "title": "זוויות: ישרה, חדה, קהה", "strand": "geometry" },
+        { "id": "parallel-perpendicular", "title": "ישרים מקבילים ומאונכים", "strand": "geometry" },
+        { "id": "quadrilaterals", "title": "מרובעים: מלבן, ריבוע, מקבילית, מעוין, טרפז", "strand": "geometry" },
+        { "id": "area-rectangle", "title": "שטח מלבן וריבוע", "strand": "measurement" }
+      ]
+    },
+    {
+      "id": "g5", "title": "כיתה ה׳", "band": "יסודי",
+      "topics": [
+        { "id": "factors-primes", "title": "מחלקים, כפולות ומספרים ראשוניים", "strand": "numbers" },
+        { "id": "fractions-add-sub", "title": "חיבור וחיסור שברים", "strand": "fractions" },
+        { "id": "fractions-multiply", "title": "כפל שברים", "strand": "fractions" },
+        { "id": "decimals-intro", "title": "שברים עשרוניים", "strand": "fractions" },
+        { "id": "decimals-add-sub", "title": "חיבור וחיסור עשרוניים", "strand": "fractions" },
+        { "id": "area-triangle-parallelogram", "title": "שטח משולש ומקבילית", "strand": "measurement" },
+        { "id": "area-trapezoid", "title": "שטח טרפז ומצולעים", "strand": "measurement" },
+        { "id": "volume-box", "title": "נפח תיבה", "strand": "measurement" },
+        { "id": "mean", "title": "ממוצע", "strand": "data" }
+      ]
+    },
+    {
+      "id": "g6", "title": "כיתה ו׳", "band": "יסודי",
+      "topics": [
+        { "id": "fractions-divide", "title": "חילוק שברים", "strand": "fractions" },
+        { "id": "decimals-mul-div", "title": "כפל וחילוק עשרוניים", "strand": "fractions" },
+        { "id": "percent", "title": "אחוזים", "strand": "fractions" },
+        { "id": "ratio", "title": "יחס ופרופורציה", "strand": "fractions" },
+        { "id": "scale", "title": "קנה מידה", "strand": "measurement" },
+        { "id": "circle", "title": "מעגל: היקף, שטח ו־π", "strand": "geometry" },
+        { "id": "triangle-angle-sum", "title": "סכום הזוויות במשולש ובמצולע", "strand": "geometry" },
+        { "id": "solids-volume", "title": "גופים: תיבה, מנסרה, גליל", "strand": "measurement" },
+        { "id": "statistics-intro", "title": "ממוצע, שכיח, חציון ודיאגרמות", "strand": "data" },
+        { "id": "probability-intro", "title": "הסתברות: מושגים ראשונים", "strand": "data" }
+      ]
+    },
+    {
+      "id": "g7", "title": "כיתה ז׳", "band": "חטיבת ביניים",
+      "topics": [
+        { "id": "negative-numbers", "title": "מספרים שליליים", "strand": "numbers" },
+        { "id": "negative-mul-div", "title": "כפל וחילוק מספרים מכוונים", "strand": "numbers" },
+        { "id": "powers", "title": "חזקות ושורש ריבועי", "strand": "numbers" },
+        { "id": "coordinate-plane", "title": "מערכת צירים", "strand": "functions" },
+        { "id": "angles-lines", "title": "זוויות: צמודות וקודקודיות", "strand": "geometry" },
+        { "id": "triangle-angles", "title": "זוויות במשולש", "strand": "geometry" },
+        { "id": "transformations", "title": "צורות חופפות והעתקות", "strand": "geometry" },
+        { "id": "algebraic-expressions", "title": "המשתנה וביטויים אלגבריים", "strand": "algebra" },
+        { "id": "areas", "title": "שטחים", "strand": "measurement" },
+        { "id": "equivalent-expressions", "title": "שוויון ביטויים: זהות", "strand": "algebra" },
+        { "id": "solids-box", "title": "קובייה ותיבה", "strand": "measurement" },
+        { "id": "data-frequency", "title": "איסוף מידע ושכיחות", "strand": "data" },
+        { "id": "distributive-law", "title": "חוק הפילוג וכינוס איברים דומים", "strand": "algebra" },
+        { "id": "relative-frequency", "title": "שכיחות יחסית והסתברות", "strand": "data" },
+        { "id": "linear-equations", "title": "משוואות ממעלה ראשונה", "strand": "algebra" },
+        { "id": "pythagoras", "title": "משפט פיתגורס", "strand": "geometry" },
+        { "id": "word-problems-equations", "title": "בעיות מילוליות עם משוואות", "strand": "algebra" },
+        { "id": "graph-points", "title": "נקודות על גרף", "strand": "functions" },
+        { "id": "prism", "title": "מנסרה משולשת", "strand": "measurement" },
+        { "id": "order-of-operations", "title": "סדר פעולות עם חזקות וסוגריים", "strand": "numbers" }
+      ]
+    },
+    {
+      "id": "g8", "title": "כיתה ח׳", "band": "חטיבת ביניים",
+      "topics": [
+        { "id": "ratio-proportion", "title": "יחס, פרופורציה וקנה מידה", "strand": "fractions" },
+        { "id": "parallel-lines", "title": "זוויות בין ישרים מקבילים", "strand": "geometry" },
+        { "id": "percent-applications", "title": "אחוזים: הנחה, התייקרות ושינוי", "strand": "fractions" },
+        { "id": "circle-cylinder-cone", "title": "מעגל, גליל וחרוט", "strand": "measurement" },
+        { "id": "function-concept", "title": "מבוא לפונקציות", "strand": "functions" },
+        { "id": "data-center", "title": "מדדי מרכז", "strand": "data" },
+        { "id": "linear-function", "title": "קצב שינוי והפונקציה הקווית", "strand": "functions" },
+        { "id": "word-problems-percent-motion", "title": "בעיות מילוליות: אחוזים ותנועה", "strand": "algebra" },
+        { "id": "data-two-sources", "title": "שני מקורות מידע", "strand": "data" },
+        { "id": "congruence", "title": "חפיפת משולשים", "strand": "geometry" },
+        { "id": "triangle-sides", "title": "צלעות במשולש", "strand": "geometry" },
+        { "id": "systems-equations", "title": "מערכת משוואות בשני נעלמים", "strand": "algebra" },
+        { "id": "isosceles-triangle", "title": "משולש שווה שוקיים", "strand": "geometry" },
+        { "id": "probability-events", "title": "הסתברות", "strand": "data" },
+        { "id": "similarity", "title": "דמיון משולשים", "strand": "geometry" },
+        { "id": "inequalities", "title": "אי־שוויונות", "strand": "algebra" },
+        { "id": "pythagoras-3d", "title": "פיתגורס במרחב", "strand": "geometry" }
+      ]
+    },
+    {
+      "id": "g9", "title": "כיתה ט׳", "band": "חטיבת ביניים",
+      "topics": [
+        { "id": "short-multiplication", "title": "נוסחאות הכפל המקוצר", "strand": "algebra" },
+        { "id": "quadrilateral-proofs", "title": "דלתון, טרפז, מקבילית ומעוין", "strand": "geometry" },
+        { "id": "factoring", "title": "פירוק לגורמים", "strand": "algebra" },
+        { "id": "algebraic-fractions", "title": "שברים אלגבריים", "strand": "algebra" },
+        { "id": "quadratic-function", "title": "הפונקציה הריבועית: פרבולה", "strand": "functions" },
+        { "id": "quadratic-equations", "title": "משוואות ריבועיות ונוסחת השורשים", "strand": "algebra" },
+        { "id": "word-problems-quadratic", "title": "בעיות מילוליות: משוואות ריבועיות", "strand": "algebra" },
+        { "id": "roots", "title": "שורשים", "strand": "numbers" },
+        { "id": "scientific-notation", "title": "חזקות עם מעריך שלילי וכתיב מדעי", "strand": "numbers" },
+        { "id": "trig-right-triangle", "title": "טריגונומטריה במשולש ישר זווית", "strand": "geometry" },
+        { "id": "circle-angles", "title": "מעגל: מיתרים, זוויות מרכזיות והיקפיות", "strand": "geometry" },
+        { "id": "solids-pyramid-cone", "title": "גופים: פירמידה, חרוט וכדור", "strand": "measurement" },
+        { "id": "statistics-spread", "title": "סטטיסטיקה: פיזור ודיאגרמות", "strand": "data" }
+      ]
+    },
+    {
+      "id": "hs-10-45", "title": "כיתה י׳: 4–5 יח״ל", "band": "תיכון",
+      "topics": [
+        { "id": "analytic-points-segments", "title": "נקודות וקטעים במערכת צירים: מרחק ואמצע קטע", "strand": "geometry" },
+        { "id": "function-graph-reading", "title": "קריאת גרף של פונקציה: חיתוך, חיוביות ושליליות, עלייה וירידה, קיצון", "strand": "functions" },
+        { "id": "analytic-lines", "title": "משוואת הישר: שיפוע, ישרים מקבילים ומאונכים", "strand": "geometry" },
+        { "id": "linear-quadratic-functions", "title": "פונקציה קווית וריבועית: ייצוג גרפי ואלגברי", "strand": "functions" },
+        { "id": "analytic-shapes", "title": "משולשים ומרובעים במערכת צירים", "strand": "geometry" },
+        { "id": "power-functions", "title": "פונקציית חזקה; פונקציה זוגית ואי־זוגית", "strand": "functions" },
+        { "id": "midsegments", "title": "קטע אמצעים במשולש ובטרפז", "strand": "geometry" },
+        { "id": "function-transformations", "title": "פעולות על פונקציות: הזזה, מתיחה, כיווץ, שיקוף; ערך מוחלט", "strand": "functions" },
+        { "id": "similarity-theorems", "title": "דמיון משולשים: שלושת משפטי הדמיון ויחס שטחים", "strand": "geometry" },
+        { "id": "derivative-concept", "title": "מושג הנגזרת: שיפוע המשיק וקצב שינוי", "strand": "functions" },
+        { "id": "polynomial-derivative", "title": "נגזרת של פולינום ומשוואת משיק", "strand": "functions" },
+        { "id": "polynomial-investigation", "title": "חקירת פולינום: גרף הפונקציה וגרף הנגזרת", "strand": "functions" },
+        { "id": "trig-right-triangle-hs", "title": "טריגונומטריה במשולש ישר זווית; שיפוע כטנגנס", "strand": "geometry" },
+        { "id": "product-chain-rule", "title": "נגזרת של מכפלה ושל פונקציה מורכבת", "strand": "functions" },
+        { "id": "optimization", "title": "בעיות קיצון עם פולינום", "strand": "functions" },
+        { "id": "triangle-special-lines", "title": "מפגש התיכונים, זווית חיצונית ומשפט הפוך", "strand": "geometry" },
+        { "id": "root-function", "title": "פונקציית שורש: היכרות, נגזרת וקיצון", "strand": "functions" },
+        { "id": "rational-functions-intro", "title": "פונקציה רציונלית: תחום הגדרה, אסימפטוטות ונגזרת", "strand": "functions" },
+        { "id": "stats-variables-spread", "title": "סוגי משתנים, מדדי מרכז ופיזור, סטיית תקן", "strand": "data" },
+        { "id": "probability-tables-trees", "title": "הסתברות: טבלה דו־ממדית, דיאגרמת עץ ומאורעות תלויים", "strand": "data" },
+        { "id": "polynomial-factors-inequalities", "title": "פולינום כמכפלת גורמים; אי־שוויונות בדרך גרפית", "strand": "functions" },
+        { "id": "thales", "title": "משפט תאלס, המשפט ההפוך וההרחבות", "strand": "geometry" },
+        { "id": "triangle-in-circle", "title": "משולש חסום במעגל: זווית מרכזית והיקפית", "strand": "geometry" },
+        { "id": "circle-theorems", "title": "מעגל: קשתות, מיתרים וזוויות; מרובע חסום וחוסם", "strand": "geometry" },
+        { "id": "analytic-circle", "title": "משוואת המעגל", "strand": "geometry" },
+        { "id": "unit-circle", "title": "הפונקציות הטריגונומטריות במעגל היחידה; זהויות בסיסיות", "strand": "functions" },
+        { "id": "law-of-sines-cosines", "title": "משפט הסינוסים והקוסינוסים; שטח משולש", "strand": "geometry" }
+      ]
+    },
+    {
+      "id": "hs-11-4", "title": "כיתה י״א: 4 יח״ל (שאלון 35471)", "band": "תיכון",
+      "topics": [
+        { "id": "rational-root-calculus", "title": "חשבון דיפרנציאלי של פונקציות רציונליות ושורש, כולל קיצון", "strand": "functions" },
+        { "id": "integrals", "title": "אינטגרל: פונקציה קדומה, אינטגרל מסוים ושטחים", "strand": "functions" },
+        { "id": "normal-distribution", "title": "התפלגות נורמלית וציון תקן", "strand": "data" },
+        { "id": "linear-regression", "title": "מתאם ורגרסיה לינארית", "strand": "data" }
+      ]
+    },
+    {
+      "id": "hs-12-4", "title": "כיתה י״ב: 4 יח״ל (שאלון 35472)", "band": "תיכון",
+      "topics": [
+        { "id": "exponential-function", "title": "פונקציה מעריכית: חוקי חזקות, משוואות ואי־שוויונות", "strand": "functions" },
+        { "id": "logarithms", "title": "לוגריתמים והפונקציה הלוגריתמית", "strand": "functions" },
+        { "id": "growth-decay", "title": "גדילה ודעיכה; זמן מחצית חיים", "strand": "functions" },
+        { "id": "exp-ln-calculus", "title": "נגזרות ואינטגרלים של eˣ ו־ln x", "strand": "functions" },
+        { "id": "solid-geometry", "title": "גופים במרחב: מנסרה, פירמידה, זוויות ונפחים", "strand": "geometry" },
+        { "id": "vectors-geometric", "title": "וקטורים בגישה גאומטרית ומכפלה סקלרית", "strand": "geometry" },
+        { "id": "vectors-algebraic", "title": "וקטורים בהצגה אלגברית ומערכת צירים במרחב", "strand": "geometry" },
+        { "id": "arithmetic-sequences", "title": "סדרה חשבונית", "strand": "algebra" },
+        { "id": "geometric-sequences", "title": "סדרה הנדסית, כולל סכום אינסופי", "strand": "algebra" }
+      ]
+    },
+    {
+      "id": "hs-11-5", "title": "כיתה י״א: 5 יח״ל (שאלון 35571)", "band": "תיכון",
+      "topics": [
+        { "id": "second-derivative", "title": "נגזרת שנייה, קעירות ונקודות פיתול", "strand": "functions" },
+        { "id": "advanced-investigation", "title": "חקירה מתקדמת: פונקציות רציונליות ושורש, אסימפטוטות ואי־רציפות", "strand": "functions" },
+        { "id": "trig-identities-equations", "title": "זהויות ומשוואות טריגונומטריות", "strand": "functions" },
+        { "id": "trig-functions", "title": "נגזרות וחקירה של פונקציות טריגונומטריות", "strand": "functions" },
+        { "id": "sequences-intro", "title": "מבוא לסדרות: סדרה כללית ורקורסיה", "strand": "algebra" },
+        { "id": "induction", "title": "אינדוקציה מתמטית", "strand": "algebra" },
+        { "id": "bernoulli", "title": "נוסחת ברנולי", "strand": "data" }
+      ]
+    },
+    {
+      "id": "hs-12-5", "title": "כיתה י״ב: 5 יח״ל (שאלון 35572)", "band": "תיכון",
+      "topics": [
+        { "id": "analytic-distance-division", "title": "חלוקת קטע ביחס ומרחק נקודה מישר", "strand": "geometry" },
+        { "id": "loci", "title": "מקומות גאומטריים", "strand": "geometry" },
+        { "id": "conics", "title": "פרבולה, אליפסה והיפרבולה", "strand": "geometry" },
+        { "id": "complex-numbers", "title": "מספרים מרוכבים: הצגה אלגברית וקוטבית, דה־מואבר", "strand": "numbers" },
+        { "id": "vectors-space", "title": "וקטורים במרחב: ישרים ומישורים, מרחקים וזוויות", "strand": "geometry" }
+      ]
+    },
+    {
+      "id": "hs-3", "title": "תיכון: 3 יח״ל (שאלונים 35173, 35371, 35372)", "band": "תיכון",
+      "topics": [
+        { "id": "hs3-data-functions", "title": "קריאת מידע מגרפים ודיאגרמות; פונקציה בייצוגים שונים (י׳)", "strand": "data" },
+        { "id": "hs3-statistics", "title": "טבלת שכיחויות ומדדי מרכז, כולל ממוצע משוקלל (י׳)", "strand": "data" },
+        { "id": "hs3-probability", "title": "הסתברות כשכיחות יחסית, מאורעות דו־שלביים (י׳)", "strand": "data" },
+        { "id": "hs3-perimeter-area", "title": "היקפים ושטחים של צורות מורכבות, פיתגורס (י׳)", "strand": "measurement" },
+        { "id": "hs3-distance-speed", "title": "דרך, מהירות וזמן (י׳)", "strand": "algebra" },
+        { "id": "hs3-linear-models", "title": "מודל קווי: שיפוע כקצב שינוי, קנייה, מכירה ורווח (י׳)", "strand": "functions" },
+        { "id": "hs3-growth-decay", "title": "גדילה ודעיכה (י״א)", "strand": "functions" },
+        { "id": "hs3-spread", "title": "סטיית תקן ושילוב מדדי מרכז ופיזור (י״א)", "strand": "data" },
+        { "id": "hs3-probability-2", "title": "הסתברות של שני מאורעות, תלויים ובלתי תלויים (י״א)", "strand": "data" },
+        { "id": "hs3-ratio-scale", "title": "יחס, קנה מידה והמרת יחידות (י״א)", "strand": "measurement" },
+        { "id": "hs3-geometry", "title": "דמיון, משולשים ומרובעים מיוחדים (י״א)", "strand": "geometry" },
+        { "id": "hs3-trig", "title": "טריגונומטריה במשולש ישר זווית (י״א)", "strand": "geometry" },
+        { "id": "hs3-normal", "title": "התפלגות נורמלית וציון תקן (י״ב)", "strand": "data" },
+        { "id": "hs3-quadratic-models", "title": "מודל ריבועי (י״ב)", "strand": "functions" },
+        { "id": "hs3-linear-programming", "title": "תכנון לינארי (י״ב)", "strand": "functions" },
+        { "id": "hs3-solids", "title": "גופים במרחב: נפח ושטח פנים (י״ב)", "strand": "measurement" },
+        { "id": "hs3-analytic-line", "title": "הקו הישר במערכת צירים (י״ב)", "strand": "geometry" }
+      ]
+    }
+  ]
+}

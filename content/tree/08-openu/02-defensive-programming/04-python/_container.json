@@ -1,0 +1,10 @@
+{
+  "id": "python",
+  "title": "Python",
+  "emoji": "📑",
+  "lang": "en",
+  "aliases": [
+    "openu-cs/defensive-programming/python"
+  ],
+  "source": "blearning/openu-cs/defensive-programming/04-python"
+}

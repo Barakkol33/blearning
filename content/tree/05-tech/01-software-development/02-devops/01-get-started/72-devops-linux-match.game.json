@@ -1,0 +1,62 @@
+{
+  "id": "devops-linux-match",
+  "type": "match",
+  "title": "Commands and what they do",
+  "lives": 0,
+  "lang": "en",
+  "source": "quizplay/devops/subjects/linux/match.json",
+  "questions": [
+    {
+      "id": "grep-flags",
+      "prompt": "grep options",
+      "pairs": [
+        [
+          "grep -i",
+          "Case-insensitive"
+        ],
+        [
+          "grep -r",
+          "Search a directory recursively"
+        ],
+        [
+          "grep -v",
+          "Show lines that do NOT match"
+        ],
+        [
+          "grep -c",
+          "Count matching lines"
+        ],
+        [
+          "grep -n",
+          "Show line numbers"
+        ]
+      ]
+    },
+    {
+      "id": "file-ops",
+      "prompt": "File operations",
+      "pairs": [
+        [
+          "mkdir -p a/b/c",
+          "Create nested directories"
+        ],
+        [
+          "cp -r src/ dst/",
+          "Copy recursively"
+        ],
+        [
+          "mv old.txt new.txt",
+          "Move or rename"
+        ],
+        [
+          "touch file.txt",
+          "Create an empty file"
+        ],
+        [
+          "ls -lah",
+          "List all files, human-readable sizes"
+        ]
+      ]
+    }
+  ]
+}

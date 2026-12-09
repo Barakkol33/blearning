@@ -1,0 +1,9 @@
+{
+  "id": "probability-chapter-01",
+  "title": "פרק 1 - אנליזה קומבינטורית",
+  "emoji": "📑",
+  "aliases": [
+    "openu-cs/probability/chapter-01"
+  ],
+  "source": "blearning/openu-cs/probability/01-chapter-01"
+}

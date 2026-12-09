@@ -1,0 +1,9 @@
+{
+  "id": "discrete",
+  "title": "מתמטיקה בדידה",
+  "emoji": "📘",
+  "aliases": [
+    "openu-cs/discrete"
+  ],
+  "source": "blearning/openu-cs/discrete"
+}

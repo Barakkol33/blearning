@@ -1,0 +1,9 @@
+{
+  "id": "algorithms-chapter-02",
+  "title": "פרק 2 - אלגוריתמים בסיסיים בגרפים",
+  "emoji": "📑",
+  "aliases": [
+    "openu-cs/algorithms/chapter-02"
+  ],
+  "source": "blearning/openu-cs/algorithms/02-chapter-02"
+}

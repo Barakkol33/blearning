@@ -1,0 +1,33 @@
+---
+source: blearning/openu-cs/probability/06-chapter-06/_index.md
+---
+- משוואה 1.2 - $P\left\{ a_{1}<X\leq a_{2},b_{1}<Y\leq b_{2}\right\} =F\left(a_{1},b_{1}\right)+F\left(a_{2},b_{2}\right)-F\left(a_{1},b_{2}\right)-F\left(a_{2},b_{1}\right)$
+- פונקציית הסתברות שולית בדידה - סכום של משתנה אחד כאשר השני קבוע (שולית כי היא נרשמת כסכום של שורות/עמודות טבלת הסתברות).
+- התפלגות משותפת רציפה - אם קיימת פונקציה אי שלילית $f\left(x,y\right)$ עבור כל זוג מספריים ממשיים אז $P\left(\left(X,Y\right)\in C\right)=\int\int f\left(x,y\right)dxdy$.
+- ‏$P\left\{ a<X<a+da,b<Y<b+db\right\} =\int\int f\left(x,y\right)=f\left(a,b\right)dadb$ - $f$ היא מידה לסבירות שוקטור מקרי יהיה קרוב לערך מסוים.
+- פונקציית הסתברות שולית רציפה - $f_{X}\left(x\right)=\int_{-\infty}^{\infty}f\left(x,y\right)dy$
+- דוגמה 1ג: $P\left\{ X<Y\right\} =\int_{0}^{\infty}\int_{0}^{y}f\left(x,y\right)dxdy$, $P\left\{ X<a\right\} =\int_{0}^{a}\int_{0}^{\infty}f\left(x,y\right)dydx=...=g\left(a\right)$.
+  - דוגמה 3א - בסכום משתנים רציפים לשים לב שסוכמים את $y$ ב-$\left(-\infty,\infty\right)$
+- טענה 3.1 - סכום משתני גמא הוא גם משתנה גמא (טענות נוספות בסיכום הקורס)
+- ‏$f_{X|Y}\left(x|y\right)dx=P\left\{ x\leq X\leq x+dx|y\leq Y\leq y+dy\right\}$ - הגודל הוא קירוב להסתברות המותנית ש-$X$ קרוב ל-$x$ בתנאי ש-$Y$ קרוב ל-$y$.
+- התפלגות מותנית בדידה
+  - פונקציה של $x,y$ כאשר $y$ הוא מעין פרמטר.
+- התפלגות מותנית רציפה
+  - הגדרת פונקציית הסתברות / התפלגות מצטברת לפי אינטגרל של ההתפלגות
+    - $f_{X|Y}\left(x|y\right)=\frac{f\left(x,y\right)}{f_{Y}\left(y\right)}$
+    - כדי למצוא את $f_{Y}$ - $\int_{-\infty}^{\infty}f\left(x|y\right)dx$
+    - $F_{X|Y}\left(a|y\right)=P\left\{ X\leq a\right\} =\int_{-\infty}^{a}f_{X|Y}\left(x|y\right)dx$
+  - עמוד 303 - אפשר גם להגדיר פונקציית התפלגות
+- משוואות 6.4,6.5, דוגמה 7ג - $\int_{0}^{1}p^{i}\left(1-p\right)^{n-i}dp=\frac{i!\left(n-i\right)!}{\left(n+1\right)!}$
+- סטטיסטי סדר
+  - הגדרה - הערכים הסדורים של קבוצת ערכים בלתי תלויים ושווי התפלגות.
+  - בפועל - צריך שקבוצת ערכים תקבל איזושהי קומבינציה של קבוצת הערכים.
+  - $f_{X_{\left(1\right)},...X_{\left(n\right)}\left(x_{1},...,x_{n}\right)}=n!f\left(x_{1}\right)\cdot...\cdot f\left(x_{n}\right)$
+  - דוגמה 6א - 3 אנשים שממוקמים אקראית לאורך כביש $\int_{0}^{1-2d}\int_{x_{1}+d}^{1-d}\int_{x_{2}+d}^{1}3!dx_{3}dx_{2}dx_{1}$
+  - פונקציית הצפיפות של $X_{j}$ (הסיכוי שהערך במקום מוגדר יהיה ערך מסוים) - $f_{X_{j}}\left(x\right)=\frac{n!}{\left(n-j\right)!\left(j-1\right)!}\left[F\left(x\right)\right]^{j-1}\left[1-F\left(x\right)\right]^{n-j}f\left(x\right)$
+  - פונקציית התפלגות מצטברת - $F_{X_{j}}\left(x\right)=\sum_{k=j}^{n}{n \choose k}\left[F\left(x\right)\right]^{k}\left[1-F\left(x\right)\right]^{n-k}$
+  - טווח מגדם - ההפרש בין הערך הכי גבוה לערך הכי נמוך שנמדד
+- משתנים מקריים חליפיים
+  - הגדרה - משתנים שהתפלגותם המשותפת לא תלויה בסדר שבו הם מוגדרים.
+    - דרך להוכיח - למצוא את הפונקציה ולראות אם היא תלויה בסדר
+  - למשתנים חליפיים כמובן יש את אותה ההתפלגות

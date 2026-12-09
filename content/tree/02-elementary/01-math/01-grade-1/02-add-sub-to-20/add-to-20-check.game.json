@@ -1,0 +1,72 @@
+{
+  "title": "בדקו את עצמכם: חיבור: מוסיפים וסופרים הלאה",
+  "lives": 0,
+  "questions": [
+    {
+      "type": "mcq",
+      "id": "a3p4",
+      "question": "כמה זה `3 + 4`?",
+      "options": [
+        "7",
+        "6",
+        "8"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "mcq",
+      "id": "a9p6",
+      "question": "כמה זה `9 + 6`?",
+      "options": [
+        "15",
+        "14",
+        "16"
+      ],
+      "answer": 0,
+      "explanation": "מ־9 קופצים 6 קפיצות ימינה ומגיעים ל־15."
+    },
+    {
+      "type": "mcq",
+      "id": "a12p5",
+      "question": "כמה זה `12 + 5`?",
+      "options": [
+        "17",
+        "16",
+        "7"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "mcq",
+      "id": "apples",
+      "question": "בסל יש 6 תפוחים, ושמים בו עוד 5. כמה תפוחים יש בסל?",
+      "options": [
+        "11",
+        "10",
+        "1"
+      ],
+      "answer": 0,
+      "explanation": "`6 + 5 = 11`"
+    },
+    {
+      "type": "truefalse",
+      "id": "swap",
+      "statement": "התרגיל `2 + 9` שווה ל־`9 + 2`.",
+      "answer": true,
+      "explanation": "בחיבור הסדר לא משנה."
+    },
+    {
+      "type": "truefalse",
+      "id": "right",
+      "statement": "בחיבור קופצים שמאלה על ציר המספרים.",
+      "answer": false,
+      "explanation": "בחיבור קופצים ימינה, והמספר גדל."
+    },
+    {
+      "type": "truefalse",
+      "id": "a7p7",
+      "statement": "התרגיל `7 + 7` שווה ל־14.",
+      "answer": true
+    }
+  ]
+}

@@ -1,0 +1,71 @@
+{
+  "title": "בדקו את עצמכם: צלעות ופינות",
+  "lives": 0,
+  "questions": [
+    {
+      "type": "mcq",
+      "id": "tri-c",
+      "question": "כמה פינות יש למשולש?",
+      "options": [
+        "3",
+        "4",
+        "0"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "mcq",
+      "id": "rect-s",
+      "question": "כמה צלעות יש למלבן?",
+      "options": [
+        "4",
+        "3",
+        "2"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "mcq",
+      "id": "circ",
+      "question": "כמה פינות יש לעיגול?",
+      "options": [
+        "0",
+        "1",
+        "4"
+      ],
+      "answer": 0,
+      "explanation": "לעיגול אין פינות בכלל."
+    },
+    {
+      "type": "mcq",
+      "id": "hex",
+      "question": "⭐ לתאים בכוורת של דבורים יש 6 צלעות. כמה פינות יש להם?",
+      "options": [
+        "6",
+        "5",
+        "12"
+      ],
+      "answer": 0,
+      "explanation": "בכל צורה עם צלעות ישרות, מספר הפינות שווה למספר הצלעות."
+    },
+    {
+      "type": "truefalse",
+      "id": "same",
+      "statement": "לריבוע יש אותו מספר של פינות ושל צלעות.",
+      "answer": true
+    },
+    {
+      "type": "truefalse",
+      "id": "pent",
+      "statement": "למחומש יש 6 פינות.",
+      "answer": false,
+      "explanation": "למחומש יש 5 פינות. למשושה יש 6."
+    },
+    {
+      "type": "truefalse",
+      "id": "corner",
+      "statement": "פינה היא המקום שבו שתי צלעות נפגשות.",
+      "answer": true
+    }
+  ]
+}

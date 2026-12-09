@@ -1,0 +1,9 @@
+{
+  "id": "xv6",
+  "title": "XV6",
+  "emoji": "📑",
+  "aliases": [
+    "openu-cs/operating-systems/xv6"
+  ],
+  "source": "blearning/openu-cs/operating-systems/11-xv6"
+}

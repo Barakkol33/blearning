@@ -1,0 +1,72 @@
+{
+  "title": "בדקו את עצמכם: חיסור: לוקחים מתוך",
+  "lives": 0,
+  "questions": [
+    {
+      "type": "mcq",
+      "id": "s8m3",
+      "question": "כמה זה `8 - 3`?",
+      "options": [
+        "5",
+        "4",
+        "11"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "mcq",
+      "id": "s14m6",
+      "question": "כמה זה `14 - 6`?",
+      "options": [
+        "8",
+        "7",
+        "9"
+      ],
+      "answer": 0,
+      "explanation": "מ־14 קופצים 6 קפיצות שמאלה ומגיעים ל־8."
+    },
+    {
+      "type": "mcq",
+      "id": "s17m4",
+      "question": "כמה זה `17 - 4`?",
+      "options": [
+        "13",
+        "12",
+        "21"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "mcq",
+      "id": "cookies",
+      "question": "היו 12 עוגיות, ואכלו 5. כמה עוגיות נשארו?",
+      "options": [
+        "7",
+        "8",
+        "17"
+      ],
+      "answer": 0,
+      "explanation": "`12 - 5 = 7`. בודקים: `7 + 5 = 12`."
+    },
+    {
+      "type": "truefalse",
+      "id": "left",
+      "statement": "בחיסור קופצים שמאלה על ציר המספרים.",
+      "answer": true
+    },
+    {
+      "type": "truefalse",
+      "id": "check",
+      "statement": "אם `11 - 4 = 7`, אז `7 + 4 = 11`.",
+      "answer": true,
+      "explanation": "חיבור הוא הפעולה ההפוכה לחיסור, ולכן הוא בודק אותו."
+    },
+    {
+      "type": "truefalse",
+      "id": "s10m10",
+      "statement": "התרגיל `10 - 10` שווה ל־10.",
+      "answer": false,
+      "explanation": "כשלוקחים את כל העשר, לא נשאר כלום: `10 - 10 = 0`."
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "id": "java-rnd-match",
+  "type": "match",
+  "title": "ביטוי וטווח",
+  "lives": 0,
+  "source": "quizplay/java-basics/subjects/random/match.json",
+  "questions": [
+    {
+      "id": "ranges",
+      "prompt": "חברו כל ביטוי לטווח שלו",
+      "pairs": [
+        [
+          "rnd.nextInt(6)",
+          "0 עד 5"
+        ],
+        [
+          "rnd.nextInt(6) + 1",
+          "1 עד 6"
+        ],
+        [
+          "rnd.nextInt(10) + 10",
+          "10 עד 19"
+        ],
+        [
+          "rnd.nextInt(3) * 2",
+          "0, 2 או 4"
+        ],
+        [
+          "(int) Math.random() * 6",
+          "תמיד 0"
+        ]
+      ]
+    }
+  ]
+}

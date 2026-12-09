@@ -1,0 +1,11 @@
+{
+  "id": "code",
+  "title": "Code",
+  "emoji": "📑",
+  "lang": "en",
+  "aliases": [
+    "tech/software-development/devops/code",
+    "tech/software-development/devops-advanced/code"
+  ],
+  "source": "blearning/tech/software-development/devops/05-code"
+}

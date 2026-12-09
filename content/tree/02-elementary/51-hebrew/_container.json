@@ -1,0 +1,10 @@
+{
+  "id": "elementary-hebrew",
+  "title": "שפה",
+  "emoji": "📝",
+  "grade": "בבנייה",
+  "aliases": [
+    "elementary/hebrew"
+  ],
+  "source": "blearning/elementary/hebrew"
+}

@@ -1,0 +1,10 @@
+{
+  "id": "claude-guide",
+  "title": "מדריך קלוד (Claude)",
+  "emoji": "🤖",
+  "description": "מדריך מעשי לשימוש בקלוד, למי שמשתמש במחשב ברמה בסיסית.",
+  "aliases": [
+    "tech/claude-guide"
+  ],
+  "source": "blearning/claude-guide"
+}

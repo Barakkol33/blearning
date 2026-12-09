@@ -1,0 +1,71 @@
+{
+  "title": "בדקו את עצמכם: עשרות ויחידות",
+  "lives": 0,
+  "questions": [
+    {
+      "type": "mcq",
+      "id": "p58",
+      "question": "כמה עשרות יש במספר 58?",
+      "options": [
+        "5",
+        "8",
+        "58"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "mcq",
+      "id": "p3t6",
+      "question": "3 עשרות ו־6 יחידות. איזה מספר זה?",
+      "options": [
+        "36",
+        "63",
+        "9"
+      ],
+      "answer": 0,
+      "explanation": "`30 + 6 = 36`"
+    },
+    {
+      "type": "mcq",
+      "id": "p-bigger",
+      "question": "איזה מספר גדול יותר?",
+      "options": [
+        "71",
+        "17"
+      ],
+      "answer": 0,
+      "explanation": "ב־71 יש 7 עשרות, וב־17 רק עשרת אחת."
+    },
+    {
+      "type": "mcq",
+      "id": "p90",
+      "question": "כמה יחידות יש במספר 90?",
+      "options": [
+        "0",
+        "9",
+        "90"
+      ],
+      "answer": 0,
+      "explanation": "ב־90 יש 9 עשרות ואף יחידה."
+    },
+    {
+      "type": "truefalse",
+      "id": "same",
+      "statement": "המספרים 34 ו־43 שווים, כי יש בהם אותן ספרות.",
+      "answer": false,
+      "explanation": "ב־34 יש 3 עשרות, וב־43 יש 4 עשרות. אלה מספרים שונים."
+    },
+    {
+      "type": "truefalse",
+      "id": "p25",
+      "statement": "התרגיל `20 + 5` שווה ל־25.",
+      "answer": true
+    },
+    {
+      "type": "truefalse",
+      "id": "p-left",
+      "statement": "במספר דו־ספרתי, הספרה השמאלית סופרת עשרות.",
+      "answer": true
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": "literature",
+  "title": "ספרות",
+  "emoji": "📖",
+  "aliases": [
+    "high-school/literature",
+    "high-school/literature/summaries",
+    "high-school/literature/allowed-aids",
+    "high-school/literature/tips",
+    "high-school/literature/glossary"
+  ],
+  "source": "blearning/high-school/literature"
+}

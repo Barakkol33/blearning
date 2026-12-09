@@ -1,0 +1,10 @@
+{
+  "id": "middle-school-history",
+  "title": "היסטוריה",
+  "emoji": "🏛️",
+  "grade": "בבנייה",
+  "aliases": [
+    "middle-school/history"
+  ],
+  "source": "blearning/middle-school/history"
+}

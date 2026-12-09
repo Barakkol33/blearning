@@ -1,0 +1,12 @@
+{
+  "id": "devops",
+  "title": "DevOps Guide",
+  "emoji": "🚀",
+  "description": "From Linux basics to running production systems, topic by topic. Every page is divided into intro, beginner and advanced sections.",
+  "lang": "en",
+  "aliases": [
+    "tech/software-development/devops",
+    "tech/software-development/devops-advanced"
+  ],
+  "source": "blearning/tech/software-development/devops"
+}

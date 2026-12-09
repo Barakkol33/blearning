@@ -1,0 +1,10 @@
+{
+  "id": "surprising",
+  "title": "Surprising",
+  "emoji": "📑",
+  "lang": "en",
+  "aliases": [
+    "openu-cs/defensive-programming/surprising"
+  ],
+  "source": "blearning/openu-cs/defensive-programming/12-surprising"
+}

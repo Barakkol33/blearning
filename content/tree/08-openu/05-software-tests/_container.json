@@ -1,0 +1,10 @@
+{
+  "id": "software-tests",
+  "title": "Software Tests",
+  "emoji": "📘",
+  "lang": "en",
+  "aliases": [
+    "openu-cs/software-tests"
+  ],
+  "source": "blearning/openu-cs/software-tests"
+}

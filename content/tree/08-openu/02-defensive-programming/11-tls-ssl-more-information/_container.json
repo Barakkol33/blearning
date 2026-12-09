@@ -1,0 +1,10 @@
+{
+  "id": "tls-ssl-more-information",
+  "title": "TLS / SSL More Information",
+  "emoji": "📑",
+  "lang": "en",
+  "aliases": [
+    "openu-cs/defensive-programming/tls-ssl-more-information"
+  ],
+  "source": "blearning/openu-cs/defensive-programming/11-tls-ssl-more-information"
+}

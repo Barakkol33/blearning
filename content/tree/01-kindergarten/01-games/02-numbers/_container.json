@@ -1,0 +1,9 @@
+{
+  "id": "numbers",
+  "title": "מספרים",
+  "emoji": "📑",
+  "aliases": [
+    "kindergarten/games/numbers"
+  ],
+  "source": "blearning/kindergarten/games/02-numbers"
+}

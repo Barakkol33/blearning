@@ -1,0 +1,9 @@
+{
+  "id": "logic",
+  "title": "לוגיקה",
+  "emoji": "📘",
+  "aliases": [
+    "openu-cs/logic"
+  ],
+  "source": "blearning/openu-cs/logic"
+}

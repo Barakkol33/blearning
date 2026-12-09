@@ -1,0 +1,15 @@
+{
+  "id": "devops-databases",
+  "title": "Databases",
+  "emoji": "📑",
+  "lang": "en",
+  "aliases": [
+    "tech/software-development/devops/databases",
+    "tech/software-development/devops/data-sources",
+    "tech/software-development/devops/data-sources/databases",
+    "tech/software-development/devops-advanced/databases",
+    "tech/software-development/devops/databases/databases",
+    "tech/software-development/devops/databases/beyond-relational"
+  ],
+  "source": "blearning/tech/software-development/devops/07-databases"
+}

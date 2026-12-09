@@ -1,0 +1,31 @@
+---
+// Fonts, and the app's own code for what the text can't show by itself:
+// animated explanations (```scene) and blearning's <bl-*> animations.
+// They load from the app (<base>/app/js/), so both views draw them the same way.
+import Default from '@astrojs/starlight/components/Head.astro';
+const base = import.meta.env.BASE_URL.replace(/\/?$/, '/');
+const app = `${base}app/`;
+---
+
+<Default><slot /></Default>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Heebo:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href={`${app}scene.css`} />
+<script is:inline type="module" define:vars={{ app }}>
+	const slots = document.querySelectorAll('.scene-slot');
+	if (slots.length) {
+		const [{ parseScene }, { sceneWidget, sceneFrames }] = await Promise.all([import(`${app}js/content.js`), import(`${app}js/scene.js`)]);
+		for (const slot of slots) {
+			try {
+				const spec = parseScene(decodeURIComponent(slot.dataset.src));
+				slot.append(sceneWidget(spec), sceneFrames(spec));
+			} catch (e) {
+				slot.textContent = `שגיאה בהסבר המונפש: ${e.message}`;
+			}
+		}
+	}
+	if (document.querySelector('.sl-markdown-content *') && /<bl-/.test(document.querySelector('.sl-markdown-content')?.innerHTML || '')) {
+		import(`${app}js/bl/index.js`);
+	}
+</script>

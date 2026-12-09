@@ -1,0 +1,9 @@
+{
+  "id": "discrete-chapter-01",
+  "title": "מבוא ללוגיקה",
+  "emoji": "📑",
+  "aliases": [
+    "openu-cs/discrete/chapter-01"
+  ],
+  "source": "blearning/openu-cs/discrete/01-chapter-01"
+}

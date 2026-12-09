@@ -1,0 +1,16 @@
+{
+  "title": "משחק הצורות",
+  "emoji": "🔺",
+  "description": "ממיינים חפצים לפי צורה, וסופרים צלעות ופינות.",
+  "lives": 3,
+  "questions": [
+    { "type": "categorize", "id": "things", "prompt": "איזו צורה יש לזה?", "groups": [{ "name": "עיגול", "items": ["🕒 שעון", "🍪 עוגייה", "🛞 גלגל"] }, { "name": "משולש", "items": ["🍕 פרוסת פיצה", "⚠️ תמרור אזהרה"] }, { "name": "מלבן", "items": ["🚪 דלת", "📱 מסך טלפון", "📕 ספר"] }] },
+    { "type": "match", "id": "sides", "prompt": "התאימו כל צורה למספר הצלעות שלה", "pairs": [["משולש", "3 צלעות"], ["ריבוע", "4 צלעות שוות"], ["עיגול", "אין צלעות ישרות"]] },
+    { "type": "multi", "id": "four-sides", "question": "לאילו צורות יש 4 צלעות?", "options": ["ריבוע", "משולש", "מלבן", "עיגול"], "answers": [0, 2] },
+    { "type": "truefalse", "id": "turned-square", "statement": "ריבוע שמסובבים אותו הופך לצורה אחרת.", "answer": false, "explanation": "צורה לא משתנה כשמסובבים אותה. הוא עדיין ריבוע." },
+    { "type": "truefalse", "id": "corners-sides", "statement": "למשולש יש 3 פינות.", "answer": true },
+    { "type": "typein", "id": "corners-rect", "question": "כמה פינות יש למלבן?", "answers": ["4"], "numeric": true },
+    { "type": "cloze", "id": "cloze-corner", "text": "{{פינה}} היא המקום שבו שתי {{צלעות}} נפגשות.", "extra": ["עיגול", "קווים עגולים"] },
+    { "type": "mcq", "id": "no-sides", "question": "לאיזו צורה אין צלעות ישרות?", "options": ["עיגול", "ריבוע", "משולש"], "answer": 0 }
+  ]
+}

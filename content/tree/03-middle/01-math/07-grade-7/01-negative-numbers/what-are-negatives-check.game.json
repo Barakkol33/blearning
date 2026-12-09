@@ -1,0 +1,84 @@
+{
+  "title": "בדקו את עצמכם: מהם מספרים שליליים?",
+  "lives": 0,
+  "questions": [
+    {
+      "type": "mcq",
+      "id": "bigger",
+      "question": "איזה מספר גדול יותר?",
+      "options": [
+        "-2",
+        "-7",
+        "הם שווים"
+      ],
+      "answer": 0,
+      "explanation": "`-2` נמצא מימין ל־`-7` על ציר המספרים."
+    },
+    {
+      "type": "mcq",
+      "id": "opposite",
+      "question": "מהו המספר הנגדי ל־`5`?",
+      "options": [
+        "-5",
+        "5",
+        "0",
+        "1/5"
+      ],
+      "answer": 0,
+      "explanation": "`5` ו־`-5` נמצאים באותו מרחק מהאפס, בצדדים הפוכים."
+    },
+    {
+      "type": "mcq",
+      "id": "coldest",
+      "question": "באיזו טמפרטורה הכי קר?",
+      "options": [
+        "-8°",
+        "-3°",
+        "0°",
+        "2°"
+      ],
+      "answer": 0,
+      "explanation": "`-8` נמצא הכי שמאלה, ולכן הוא הקטן ביותר."
+    },
+    {
+      "type": "mcq",
+      "id": "leftmost",
+      "question": "איזה מספר נמצא הכי שמאלה על ציר המספרים?",
+      "options": [
+        "-10",
+        "-1",
+        "0",
+        "3"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "truefalse",
+      "id": "zero",
+      "statement": "`0` הוא מספר שלילי.",
+      "answer": false,
+      "explanation": "אפס הוא לא חיובי ולא שלילי."
+    },
+    {
+      "type": "truefalse",
+      "id": "m1-m9",
+      "statement": "`-1` גדול מ־`-9`.",
+      "answer": true,
+      "explanation": "`-1` נמצא מימין ל־`-9`."
+    },
+    {
+      "type": "truefalse",
+      "id": "neg-pos",
+      "statement": "כל מספר שלילי קטן מכל מספר חיובי.",
+      "answer": true,
+      "explanation": "השליליים נמצאים משמאל לאפס, והחיוביים מימין לו."
+    },
+    {
+      "type": "truefalse",
+      "id": "m6-m2",
+      "statement": "`-6` גדול מ־`-2`, כי 6 גדול מ־2.",
+      "answer": false,
+      "explanation": "דווקא הפוך: `-6` נמצא משמאל ל־`-2`, ולכן הוא קטן יותר."
+    }
+  ]
+}

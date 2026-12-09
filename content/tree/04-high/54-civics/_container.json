@@ -1,0 +1,14 @@
+{
+  "id": "civics",
+  "title": "אזרחות",
+  "emoji": "⚖️",
+  "aliases": [
+    "high-school/civics",
+    "high-school/civics/summaries",
+    "high-school/civics/syllabus",
+    "high-school/civics/allowed-aids",
+    "high-school/civics/tips",
+    "high-school/civics/acronyms"
+  ],
+  "source": "blearning/high-school/civics"
+}

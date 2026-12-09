@@ -1,0 +1,10 @@
+{
+  "id": "system-design",
+  "title": "System Design",
+  "emoji": "📑",
+  "lang": "en",
+  "aliases": [
+    "openu-cs/defensive-programming/system-design"
+  ],
+  "source": "blearning/openu-cs/defensive-programming/01-system-design"
+}

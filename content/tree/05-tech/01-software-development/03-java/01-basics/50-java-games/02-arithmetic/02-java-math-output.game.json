@@ -1,0 +1,111 @@
+{
+  "id": "java-math-output",
+  "type": "output",
+  "title": "מה יודפס? חשבון",
+  "lives": 3,
+  "count": 14,
+  "source": "quizplay/java-basics/subjects/arithmetic/output.json",
+  "questions": [
+    {
+      "id": "int-div",
+      "code": "System.out.println(7 / 2);",
+      "output": "3",
+      "explanation": "חילוק בין שני int חותך את החלק העשרוני."
+    },
+    {
+      "id": "double-div",
+      "code": "System.out.println(7 / 2.0);",
+      "output": "3.5"
+    },
+    {
+      "id": "mod",
+      "code": "System.out.println(7 % 3);",
+      "output": "1"
+    },
+    {
+      "id": "precedence",
+      "code": "System.out.println(2 + 3 * 4);",
+      "output": "14"
+    },
+    {
+      "id": "left-to-right",
+      "code": "System.out.println(20 / 4 * 2);",
+      "output": "10",
+      "explanation": "/ ו-* באותה רמה, אז משמאל לימין: 20/4=5, ואז 5*2."
+    },
+    {
+      "id": "double-from-int-div",
+      "code": "double d = 7 / 2;\nSystem.out.println(d);",
+      "output": "3.0",
+      "options": [
+        "3.0",
+        "3.5",
+        "3",
+        "שגיאת קומפילציה"
+      ],
+      "explanation": "קודם מחושב 7/2 כחילוק שלמים (3), ורק אז נשמר ב-double: 3.0."
+    },
+    {
+      "id": "cast-first",
+      "code": "System.out.println((double) 7 / 2);",
+      "output": "3.5"
+    },
+    {
+      "id": "cast-truncates",
+      "code": "System.out.println((int) 3.99);",
+      "output": "3",
+      "explanation": "המרה ל-int חותכת, לא מעגלת."
+    },
+    {
+      "id": "compound",
+      "code": "int x = 5;\nx += 3;\nx *= 2;\nSystem.out.println(x);",
+      "output": "16"
+    },
+    {
+      "id": "post-inc",
+      "code": "int a = 5;\nint b = a++;\nSystem.out.println(a + \" \" + b);",
+      "output": "6 5"
+    },
+    {
+      "id": "pre-inc",
+      "code": "int a = 5;\nint b = ++a;\nSystem.out.println(a + \" \" + b);",
+      "output": "6 6"
+    },
+    {
+      "id": "pow",
+      "code": "System.out.println(Math.pow(2, 3));",
+      "output": "8.0",
+      "explanation": "Math.pow מחזיר תמיד double."
+    },
+    {
+      "id": "sqrt",
+      "code": "System.out.println(Math.sqrt(16));",
+      "output": "4.0"
+    },
+    {
+      "id": "max-min",
+      "code": "System.out.println(Math.max(3, 8) + Math.min(3, 8));",
+      "output": "11"
+    },
+    {
+      "id": "round",
+      "code": "System.out.println(Math.round(2.5) + \" \" + Math.round(2.4));",
+      "output": "3 2"
+    },
+    {
+      "id": "ceil-floor",
+      "code": "System.out.println(Math.ceil(4.1) + \" \" + Math.floor(4.9));",
+      "output": "5.0 4.0"
+    },
+    {
+      "id": "digits",
+      "code": "int n = 1234;\nSystem.out.println(n % 10 + \" \" + n / 10);",
+      "output": "4 123"
+    },
+    {
+      "id": "even",
+      "code": "int n = 17;\nSystem.out.println(n % 2 == 0);",
+      "output": "false"
+    }
+  ]
+}

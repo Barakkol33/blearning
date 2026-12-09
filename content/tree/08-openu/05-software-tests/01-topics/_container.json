@@ -1,0 +1,10 @@
+{
+  "id": "software-tests-topics",
+  "title": "Topics",
+  "emoji": "📑",
+  "lang": "en",
+  "aliases": [
+    "openu-cs/software-tests/topics"
+  ],
+  "source": "blearning/openu-cs/software-tests/01-topics"
+}

@@ -1,0 +1,9 @@
+{
+  "id": "multiplication",
+  "title": "כפל וחילוק",
+  "emoji": "📑",
+  "aliases": [
+    "elementary/math/multiplication"
+  ],
+  "source": "blearning/elementary/math/01-multiplication"
+}

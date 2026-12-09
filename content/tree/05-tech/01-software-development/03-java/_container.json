@@ -1,0 +1,10 @@
+{
+  "id": "java",
+  "title": "Java",
+  "emoji": "📘",
+  "description": "Java מההתחלה, לפי נושאים, עם תרגול",
+  "aliases": [
+    "tech/software-development/java"
+  ],
+  "source": "blearning/tech/software-development/java"
+}

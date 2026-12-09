@@ -1,0 +1,9 @@
+{
+  "id": "letters",
+  "title": "אותיות",
+  "emoji": "📑",
+  "aliases": [
+    "kindergarten/games/letters"
+  ],
+  "source": "blearning/kindergarten/games/01-letters"
+}

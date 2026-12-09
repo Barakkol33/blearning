@@ -1,0 +1,9 @@
+{
+  "id": "fractions",
+  "title": "שברים",
+  "emoji": "📑",
+  "aliases": [
+    "elementary/math/fractions"
+  ],
+  "source": "blearning/elementary/math/02-fractions"
+}

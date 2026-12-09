@@ -1,0 +1,10 @@
+{
+  "id": "object-oriented-programming-oop",
+  "title": "Object-Oriented Programming (OOP)",
+  "emoji": "📑",
+  "lang": "en",
+  "aliases": [
+    "openu-cs/defensive-programming/object-oriented-programming-oop"
+  ],
+  "source": "blearning/openu-cs/defensive-programming/02-object-oriented-programming-oop"
+}

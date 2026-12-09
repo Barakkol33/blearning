@@ -1,0 +1,10 @@
+{
+  "id": "the-notebooks",
+  "title": "The notebooks",
+  "emoji": "📑",
+  "lang": "en",
+  "aliases": [
+    "openu-cs/data-science-workshop/the-notebooks"
+  ],
+  "source": "blearning/openu-cs/data-science-workshop/02-the-notebooks"
+}
