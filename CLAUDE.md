@@ -1,8 +1,10 @@
 # blearning (public)
 
-- This is the public repo `Barakkol33/blearning`. Its private twin is `Barakkol33/blearning-private` at `C:\projects\blearning-private`.
-- Content placement and layout follow [STRUCTURE.md](STRUCTURE.md). "Add the content of X" → §10 workflow, in the **private** repo. "Move X to public" → STRUCTURE.md §1: move the files (no copies), commit both repos.
+- This is the public repo `Barakkol33/blearning`, the merged site at https://barakkol33.github.io/blearning/ (since 2026-12-10 it holds what was blearning-online, the blearning wiki and quizplay). Its private twin is `Barakkol33/blearning-private` at `C:\projects\blearning-private`.
+- Content lives in `content/tree/`: containers (folders with `_container.json`, `_intro.md`) holding lessons (`.lesson.md`), summaries (`.summary.md`) and games (`.game.json`), linked by id. See [docs/structure.md](docs/structure.md). After any content change run `node tools/build-index.mjs` (writes `content/index.json`, validates links and aliases).
+- Old addresses must keep working: a page that moves or changes id keeps its old id/path in `aliases`.
+- Two views of the same tree: the simple view (`simple/`, Astro Starlight, the site's front) and the app (repo root, served at `/app/`). `cd simple && node scripts/build.mjs` builds everything into `simple/dist`; `node scripts/serve.mjs` serves it. Pushing `main` deploys to GitHub Pages (`.github/workflows/deploy.yml`).
+- "Move X to public" from blearning-private: its pages use the old wiki layout, so convert them into the tree (a container per folder, a summary per page, `[[id|text]]` links, the old path as an alias), then remove them from private; commit both repos.
 - Before moving anything to public, check rights: only material written by Barak (or with permission). No course booklets, assignment/exam questions, teachers' handouts or long quotes. `sources/` is never public.
-- The site is in `site/`: `npm run dev` (public only), `npm run dev:all` (with private content), `npm run check` (build + structure validation). Pushing `main` deploys to GitHub Pages.
 - `examples/` holds code-example sub-projects, one folder each, listed in [examples/README.md](examples/README.md). When a folder changes, `.github/workflows/examples-release.yml` zips it to the stable `<name>-latest` release. Add each new sub-project to the index table.
-- Technical decisions are in [SPEC.md](SPEC.md). Keep it updated.
+- Working lists: [TODO.md](TODO.md), [docs/todo/devops.md](docs/todo/devops.md) (the DevOps guide's roadmap chunks), [docs/todo/software-development.md](docs/todo/software-development.md).

@@ -7,7 +7,7 @@ import remarkMath from 'remark-math';
 import rehypeKatex from 'rehype-katex';
 import fs from 'node:fs';
 
-const base = (process.env.SITE_BASE ?? '/blearning-online').replace(/\/$/, '');
+const base = (process.env.SITE_BASE ?? '/blearning').replace(/\/$/, '');
 const sidebar = JSON.parse(fs.readFileSync(new URL('./src/sidebar.json', import.meta.url), 'utf8'));
 
 export default defineConfig({

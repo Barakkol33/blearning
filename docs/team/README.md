@@ -65,7 +65,7 @@ To save the main session's context, each "next" runs the chapter in **one subage
 
 Prompt for the subagent:
 
-> Build the next blearning-online chapter: `<course-id>` (repo c:\projects\blearning-online). Follow docs/team/README.md: read each role's job description before playing it, and write `content/courses/<id>/plan/1-teacher.md`, `2-product.md` and `3-developer.md`. Research first: `<no | question mode: … | challenge mode>`. Run the developer checks, using small cropped screenshots. Commit and push (approved), and update the counter and log in manager.md. Reply with a report of at most 15 lines: chapter, commit, one line per role, checks, what is weak.
+> Build the next blearning chapter: `<course-id>` (repo c:\projects\blearning). Follow docs/team/README.md: read each role's job description before playing it, and write `content/courses/<id>/plan/1-teacher.md`, `2-product.md` and `3-developer.md`. Research first: `<no | question mode: … | challenge mode>`. Run the developer checks, using small cropped screenshots. Commit and push (approved), and update the counter and log in manager.md. Reply with a report of at most 15 lines: chapter, commit, one line per role, checks, what is weak.
 
 **Why one subagent per chapter, not per role:** the roles depend on each other, so they run in order inside one agent that keeps its context between roles. One agent per role would start cold at every step. One agent per chapter starts cold only once, and that's cheap because everything it needs is in these files.
 

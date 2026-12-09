@@ -4,7 +4,7 @@
 //   old paths    blearning's addresses and every other alias → a small page that forwards to
 //                the page (keeping #anchors), so links that were shared keep working
 //   404.html     anything else goes to the app, which knows the quizplay links (qp/…)
-// SITE_BASE sets the base path (default /blearning-online; /blearning at the cutover).
+// SITE_BASE sets the base path (default /blearning).
 import fs from 'node:fs';
 import path from 'node:path';
 import { execFileSync } from 'node:child_process';

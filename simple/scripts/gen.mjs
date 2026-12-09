@@ -9,7 +9,7 @@ import { fileURLToPath, pathToFileURL } from 'node:url';
 
 const SIMPLE = fileURLToPath(new URL('..', import.meta.url));
 const ROOT = path.resolve(SIMPLE, '..');
-export const BASE = (process.env.SITE_BASE ?? '/blearning-online').replace(/\/$/, '');
+export const BASE = (process.env.SITE_BASE ?? '/blearning').replace(/\/$/, '');
 const OUT = path.join(SIMPLE, 'src/content/docs');
 
 const index = JSON.parse(fs.readFileSync(path.join(ROOT, 'content/index.json'), 'utf8'));

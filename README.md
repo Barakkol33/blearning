@@ -2,9 +2,11 @@
 
 A free, open Hebrew learning site: courses, animated explanations, quizzes and a swipe "feed", built from plain text files. Static: runs on GitHub Pages and stores progress in the browser.
 
-**Live site: https://barakkol33.github.io/blearning-online/**
+**Live site: https://barakkol33.github.io/blearning/**
 
-Status: proof of concept. Math only: all of grade 1, the start of grade 2, negative numbers (grade 7), and one high-school sample (a triangle inscribed in a circle). See the course list in [TODO.md](TODO.md).
+The merged site (2026-12-10): what were blearning-online (lessons), the blearning wiki (summaries) and quizplay (games), in one content tree. Old wiki and quizplay addresses still work (aliases). Also here: [examples/](examples/README.md), code-example sub-projects released as zips.
+
+Lessons so far: math grades 1, 2 and 7, and a few high-school courses; summaries cover kindergarten to university (Open University CS) and a tech section (software development, DevOps, Java). See [TODO.md](TODO.md).
 
 Planning docs: [the team](docs/team/README.md) (manager, teacher, product, developer, researcher: how every chapter is made) · [high school](docs/high-school.md) · [market](docs/market.md)
 
@@ -20,7 +22,7 @@ Both share the look, and each page has a switch to the same page in the other vi
 ```sh
 cd simple && npm ci
 node scripts/build.mjs    # everything → simple/dist
-node scripts/serve.mjs    # http://localhost:4321/blearning-online/
+node scripts/serve.mjs    # http://localhost:4321/blearning/
 ```
 
 ## Run the app alone

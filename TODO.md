@@ -13,14 +13,16 @@ Merge blearning-online, blearning (wiki) and quizplay into one site, blearning. 
 - [x] Home: the "more courses" section shows only while `catalog.json` lists a course
 - [x] Bring in quizplay's projects (java-basics, devops) as containers of games; port the `code` / `output` game types (`tools/import-quizplay.mjs`)
 - [x] Bring in blearning's wiki pages as summaries, with an alias for every link already shared (`tools/import-wiki.mjs`, re-runnable; 121 pages, KaTeX, `<bl-*>` animations, `404.html` for old paths)
-- [ ] Bring in `openu-cs` (generated from the openu repo) once the openu generator can write here
-- [ ] Code highlighting for the DevOps guide's code blocks
-- [ ] Move the merged site into the blearning repo and serve it at the blearning URL
+- [x] Bring in `openu-cs` (a snapshot of the openu repo's pages, 2026-12-09)
+- [ ] New openu summaries: the openu repo no longer flows in automatically; bring them into `content/tree/08-openu` by hand or with a converter
+- [x] Code highlighting for the DevOps guide's code blocks
+- [x] Simple view (Starlight): plain HTML pages, search, sidebar, old addresses as forwarding pages
+- [x] Move the merged site into the blearning repo and serve it at the blearning URL (2026-12-10); quizplay closed
 
 ## POC polish
 - [ ] Test on a real phone (Android Chrome, iPhone Safari): feed swipe, scroll snap, swipe-to-answer
 - [ ] Test dark mode across all pages
-- [ ] Turn on GitHub Pages for the repo and check all paths work under `/blearning-online/`
+- [x] GitHub Pages: all paths work under `/blearning/`
 - [ ] Favicon and social preview image
 - [ ] Loading and error states for a missing lesson, a missing question file, or a bad scene YAML (show the line)
 - [ ] Remember "static view" per viewer (localStorage, wrapped in try/catch)
