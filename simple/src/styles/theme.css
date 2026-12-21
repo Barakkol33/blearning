@@ -182,6 +182,6 @@ nav.sidebar a[aria-current='page'] {
 
 /* ```prompt blocks: text to paste into an AI agent, with a copy button */
 .sl-markdown-content .bl-prompt { position: relative; margin: 1rem 0; border: 1px solid var(--bl-line); border-radius: 10px; background: var(--bl-panel); }
-.sl-markdown-content .bl-prompt pre { margin: 0; padding: 14px; padding-top: 46px; white-space: pre-wrap; font: inherit; line-height: 1.6; background: none; border: 0; }
+.sl-markdown-content .bl-prompt pre { margin: 0; padding: 14px; padding-top: 46px; white-space: pre-wrap; overflow-wrap: anywhere; font: inherit; line-height: 1.6; background: none; border: 0; }
 .sl-markdown-content .bl-prompt-copy { position: absolute; top: 8px; inset-inline-end: 8px; padding: 4px 12px; border-radius: 999px; border: 1px solid var(--bl-line); background: var(--bl-panel); color: var(--sl-color-white); cursor: pointer; font: inherit; font-size: 0.85rem; }
 .sl-markdown-content .bl-prompt-copy:hover { border-color: var(--bl-accent); color: var(--bl-accent); }
