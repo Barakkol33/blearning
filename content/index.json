@@ -76,6 +76,7 @@
     "claude-guide",
     "fun",
     "openu-cs",
+    "general-topics",
     "misc"
    ]
   },
@@ -10222,6 +10223,27 @@
    "path": "content/tree/08-openu/18-discrete/17-chapter-17/",
    "children": [],
    "intro": "content/tree/08-openu/18-discrete/17-chapter-17/_intro.md",
+   "links": []
+  },
+  "general-topics": {
+   "id": "general-topics",
+   "title": "כללי",
+   "emoji": "🗂️",
+   "description": "כלים ושיטות לחיים: הרגלים, סידורים, וכל מה שלא שייך למקצוע אחד.",
+   "kind": "container",
+   "parent": "home",
+   "path": "content/tree/09-general/",
+   "children": [
+    "habits-agent"
+   ]
+  },
+  "habits-agent": {
+   "id": "habits-agent",
+   "title": "סוכן הרגלים – מי שמזכיר לנו",
+   "kind": "summary",
+   "parent": "general-topics",
+   "path": "content/tree/09-general/01-habits-agent.summary.md",
+   "embeds": [],
    "links": []
   },
   "misc": {
