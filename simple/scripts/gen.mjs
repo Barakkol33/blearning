@@ -59,7 +59,8 @@ const cards = (list) => `<div class="bl-cards">\n${list.map(card).join('\n')}\n<
 
 // ---------- Markdown conversion ----------
 // [[id|text]] links, $`…`$ math, attachment paths, #/ app links, and the app's own fences:
-// ```scene → a slot the scene script fills in; ```game id → a card that opens the game.
+// ```scene → a slot the scene script fills in; ```game id → a card that opens the game;
+// ```prompt → text for an AI agent, with a copy button.
 function inline(text) {
   return text
     .replace(/\[\[([\w-]+)(?:\|([^\]]*))?\]\]/g, (_, id, t) => `[${t || N[id]?.title || id}](${href(id)})`)
@@ -85,6 +86,9 @@ function convert(src) {
     flush();
     if (lang === 'scene') {
       out.push(`${indent}<div class="scene-slot" data-src="${encodeURIComponent(body.join('\n'))}"></div>`);
+    } else if (lang === 'prompt') {
+      // One line of HTML (newlines as &#10;) so Markdown keeps it as a single block.
+      out.push(`${indent}<div class="bl-prompt"><button type="button" class="bl-prompt-copy" onclick="navigator.clipboard?.writeText(this.parentElement.querySelector('pre').innerText).then(()=>{this.textContent='✔ הועתק'})">📋 העתקה</button><pre dir="auto">${esc(body.join('\n')).replace(/\n/g, '&#10;')}</pre></div>`);
     } else if (lang === 'game') {
       const g = N[rest.trim()];
       out.push(g ? `${indent}<a class="bl-play" href="${appUrl(g.id)}"><span>🎯</span><b>${esc(plain(g.title))}</b><em>תרגול באפליקציה ↗</em></a>` : '');

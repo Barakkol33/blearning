@@ -504,6 +504,9 @@ body.game-off .stars { display: none; }
   border-radius: 10px; padding: 12px 14px; overflow-x: auto; font: .88em/1.5 var(--sl-font-mono); }
 .lesson pre.code code { background: none; padding: 0; white-space: pre; color: inherit; }
 .lesson pre.code code[data-lang]::before { content: attr(data-lang); display: block; color: var(--muted); font-size: .8em; margin-bottom: 4px; }
+.lesson .prompt-box { position: relative; margin: 12px 0; border: 1px solid var(--line); border-radius: 10px; background: color-mix(in srgb, var(--ink) 4%, var(--panel)); }
+.lesson .prompt-box pre { margin: 0; padding: 14px; padding-top: 44px; white-space: pre-wrap; font: inherit; line-height: 1.6; }
+.lesson .prompt-box .prompt-copy { position: absolute; top: 8px; inset-inline-end: 8px; }
 .lesson table { display: block; overflow-x: auto; max-width: 100%; }
 .lesson img { max-width: 100%; height: auto; }
 .lesson h2[id], .lesson h3[id] { scroll-margin-top: 16px; }

@@ -94,6 +94,8 @@ const md = new Marked(mathExt, {
       if (lang === 'scene') return `<div class="scene-slot" data-src="${encodeURIComponent(text)}"></div>`;
       const g = lang.match(/^game\s+([\w-]+)/);
       if (g) return `<div class="game-slot" data-id="${g[1]}"></div>`;
+      // ```prompt → text to paste into an AI agent: right-to-left, wrapped, with a copy button.
+      if (lang === 'prompt') return `<div class="prompt-box"><button type="button" class="btn small prompt-copy" onclick="navigator.clipboard?.writeText(this.parentElement.querySelector('pre').innerText).then(()=>{this.textContent='✔ הועתק'})">📋 העתקה</button><pre dir="auto">${esc(text)}</pre></div>`;
       return `<pre class="code" dir="ltr"><code${lang ? ` data-lang="${esc(lang)}"` : ''}>${highlightHTML(text, lang)}</code></pre>`;
     },
     heading(text, level) {
