@@ -20,7 +20,7 @@ title: הרגלים מומלצים לשימוש עם סוכן
 ```prompt
 תהיה הסוכן שמזכיר לי הרגלים.
 תקרא את הדף הזה פעם אחת, ותשמור אצלך את השיטה (חלק א׳) ואת הקטלוג (חלק ב׳). אחר כך תעבוד רק לפי מה ששמרת, ולא תקרא את הדף שוב אלא אם אבקש:
-https://raw.githubusercontent.com/Barakkol33/blearning/main/content/tree/09-general/01-habits-agent.summary.md
+https://barakkol33.github.io/blearning/habits-agent/
 
 אם עוד אין לי קובץ "ההרגלים שלי", תתחיל בהטמעה: תדליק רק את ההרגלים החשובים (חשיבות 1), ותשאל אותי הכל בהודעה אחת. אל תציף אותי. את השאר תציע בהדרגה.
 ```
@@ -32,8 +32,6 @@ https://raw.githubusercontent.com/Barakkol33/blearning/main/content/tree/09-gene
 3. **השאר נאסף בדרך** – ימי הולדת ופרטים אחרים, שאלה אחת בכל בוקר.
 4. **עם הזמן הוא מציע עוד** – בהדרגה, אחת לשבוע לכל היותר, ורק אם ההתחלה עובדת.
 5. **הוא קם כל יום** – משימה מתוזמנת שהוא קובע לעצמו.
-
-את הדף בטקסט נקי (נוח לסוכנים) אפשר לקרוא כאן: [01-habits-agent.summary.md](https://raw.githubusercontent.com/Barakkol33/blearning/main/content/tree/09-general/01-habits-agent.summary.md).
 
 ---
 
