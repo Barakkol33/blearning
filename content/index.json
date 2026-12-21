@@ -10239,7 +10239,7 @@
   },
   "habits-agent": {
    "id": "habits-agent",
-   "title": "סוכן הרגלים – מי שמזכיר לנו",
+   "title": "הרגלים מומלצים לשימוש עם סוכן",
    "kind": "summary",
    "parent": "general-topics",
    "path": "content/tree/09-general/01-habits-agent.summary.md",
