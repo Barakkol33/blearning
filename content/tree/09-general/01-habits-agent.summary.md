@@ -1,6 +1,7 @@
 ---
-id: habits-agent
+id: personal-secretary
 title: מזכיר אישי (מילולית)
+aliases: ["habits-agent"]
 ---
 # מזכיר אישי (מילולית)
 
@@ -21,7 +22,7 @@ title: מזכיר אישי (מילולית)
 
 ```prompt
 אני רוצה שתעזור לי לאמץ הרגלים טובים, הדף הזה מסביר איך:
-https://barakkol33.github.io/blearning/habits-agent/
+https://barakkol33.github.io/blearning/personal-secretary/
 ```
 
 מה קורה אחר כך:

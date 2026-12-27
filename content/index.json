@@ -10234,11 +10234,11 @@
    "parent": "home",
    "path": "content/tree/09-general/",
    "children": [
-    "habits-agent"
+    "personal-secretary"
    ]
   },
-  "habits-agent": {
-   "id": "habits-agent",
+  "personal-secretary": {
+   "id": "personal-secretary",
    "title": "מזכיר אישי (מילולית)",
    "kind": "summary",
    "parent": "general-topics",
@@ -11003,6 +11003,7 @@
   "openu-cs/discrete/chapter-15": "discrete-chapter-15",
   "openu-cs/discrete/chapter-16": "discrete-chapter-16",
   "openu-cs/discrete/chapter-17": "discrete-chapter-17",
+  "habits-agent": "personal-secretary",
   "qp/mix/devops/linux": "get-started",
   "qp/p/devops/s/linux": "get-started",
   "qp/review/devops": "devops",
