@@ -14,14 +14,16 @@ let R, shift, ideal, idealShift, idealShot;
 
 // ---------- scene ----------
 const canvas = $('#gl'), renderer = new THREE.WebGLRenderer({ canvas, antialias: true });
-renderer.setPixelRatio(Math.min(devicePixelRatio, 2));
+const PHONE = matchMedia('(pointer: coarse)').matches;
+renderer.setPixelRatio(Math.min(devicePixelRatio, PHONE ? 1.75 : 2));
 renderer.shadowMap.enabled = true; renderer.shadowMap.type = THREE.PCFShadowMap;
 const scene = new THREE.Scene(); scene.background = new THREE.Color('#d5e4e3'); scene.fog = new THREE.Fog('#d5e4e3', 16, 42);
 const cam = new THREE.PerspectiveCamera(42, 1, 0.03, 80), orbit = new OrbitControls(cam, canvas);
 orbit.enableDamping = true; orbit.maxPolarAngle = 1.62; orbit.minDistance = 1.2; orbit.maxDistance = 16; orbit.enablePan = false;
+canvas.style.touchAction = 'pan-y'; // OrbitControls sets 'none', which would stop a finger on the scene from scrolling the page
 scene.add(new THREE.HemisphereLight('#ffffff', '#c98a63', 1.9));
 const sun = new THREE.DirectionalLight('#fff6e6', 2.3); sun.position.set(-4, 9, 5); sun.castShadow = true;
-sun.shadow.mapSize.set(2048, 2048); Object.assign(sun.shadow.camera, { left: -9, right: 11, top: 9, bottom: -9 }); sun.shadow.radius = 4; scene.add(sun);
+sun.shadow.mapSize.set(PHONE ? 1024 : 2048, PHONE ? 1024 : 2048); Object.assign(sun.shadow.camera, { left: -9, right: 11, top: 9, bottom: -9 }); sun.shadow.radius = 4; scene.add(sun);
 
 const mat = (color, o = {}) => new THREE.MeshStandardMaterial({ color, roughness: 0.75, ...o });
 const box = (w, h, d, m, x, y, z) => { const b = new THREE.Mesh(new THREE.BoxGeometry(w, h, d), m); b.position.set(x, y, z); scene.add(b); return b; };
@@ -234,7 +236,7 @@ function startGame() {
   setView('back'); Object.assign(P, { off: M.BEST_OFF, dt: 0, ds: 0 }); rebuild();
   const T = 1.55 + Math.random() * 0.5; S.game = { T, press: null, dt: 0, miss: false, rate: +$('#grate').value, wait: 0.5 + Math.random() * 0.8 };
   S.t = -T - S.game.wait * S.game.rate; S.hold = 0; play(true); $('#play').textContent = 'חזרה למעבדה'; document.body.classList.add('gaming'); $('#lab').scrollIntoView({ block: 'start' });
-  $('#cap').textContent = 'עקבו אחרי הכדור. לחצו (רווח או נגיעה במסך) ברגע שצריך להתחיל לרוץ.'; $('#go').textContent = 'עכשיו!'; $('#gres').textContent = '';
+  $('#cap').textContent = `עקבו אחרי הכדור. ${PHONE ? 'געו במסך' : 'לחצו על רווח או על ההדמיה'} ברגע שצריך להתחיל לרוץ.`; $('#go').textContent = 'עכשיו!'; $('#gres').textContent = '';
 }
 const idealStart = () => M.takeoff({ ...P, dt: 0 }) - M.RUN;
 function press() {
@@ -242,7 +244,7 @@ function press() {
   g.press = S.t; g.dt = idealStart() - S.t; g.miss = Math.abs(g.dt) > 0.22; P.dt = g.miss ? 0 : g.dt; rebuild(); const e = g.dt, abs = Math.abs(e);
   log.push(e); g.text = (abs <= 0.05 ? 'מושלם.' : abs <= 0.12 ? 'טוב.' : g.miss ? 'פספוס.' : 'נגיעה, אבל נמוכה.') + (abs <= 0.05 ? '' : ` ${e > 0 ? 'מוקדם' : 'מאוחר'} ב־${abs.toFixed(2)} שניות.`);
 }
-function tickGame() { const g = S.game; if (g.press === null && S.t > 0.02) { g.miss = true; g.press = 9; g.dt = -1; g.text = 'לא הייתה לחיצה בזמן, הכדור כבר נפל.'; } if (g.press === 9) g.dt = -9; if (g.text && S.t > 0.05 && !g.shown) { g.shown = true; $('#gres').textContent = g.text + trend(); $('#cap').textContent = g.text + trend() + ' רווח או נגיעה: עוד כדור.'; $('#go').textContent = 'עוד כדור'; } }
+function tickGame() { const g = S.game; if (g.press === null && S.t > 0.02) { g.miss = true; g.press = 9; g.dt = -1; g.text = 'לא הייתה לחיצה בזמן, הכדור כבר נפל.'; } if (g.press === 9) g.dt = -9; if (g.text && S.t > 0.05 && !g.shown) { g.shown = true; $('#gres').textContent = g.text + trend(); $('#cap').textContent = g.text + trend() + (PHONE ? ' געו לעוד כדור.' : ' רווח או לחיצה: עוד כדור.'); $('#go').textContent = 'עוד כדור'; } }
 function trend() { const l = log.slice(-6); if (l.length < 3) return ''; const m = l.reduce((a, b) => a + b, 0) / l.length; return Math.abs(m) < 0.04 ? ' בממוצע אתם בול בזמן.' : ` בממוצע אתם ${m > 0 ? 'מקדימים' : 'מאחרים'} ב־${Math.abs(m).toFixed(2)} שניות.`; }
 function endGame() { S.playing = false; S.t = T1; }
 function stopGame() { if (!S.game) return; S.game = null; P.dt = 0; document.body.classList.remove('gaming'); $('#go').textContent = 'התחל'; rebuild(); S.t = T0; play(true); }

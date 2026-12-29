@@ -50,7 +50,9 @@ input[type=checkbox]{accent-color:var(--teal);width:17px;height:17px}
 .vids b{display:block;line-height:1.35;margin-bottom:3px}.vids small{color:var(--soft);font-size:14.5px;display:block}
 .back{margin:0 0 10px;font-size:15.5px}
 .note{font-size:15.5px;color:var(--soft)}
-@media(max-width:900px){.lab{grid-template-columns:minmax(0,1fr)}.panel{border-right:0;border-top:1px solid var(--line)}.view{flex:none;height:52vh;min-height:330px}main{padding:18px 12px 40px}#verdict{min-height:0}}
+@media(max-width:900px){.lab{grid-template-columns:minmax(0,1fr)}.panel{border-right:0;border-top:1px solid var(--line)}.view{flex:none;height:52vh;min-height:330px}main{padding:18px 12px 40px}#verdict{min-height:0}.lab{overflow:clip}.stage{display:contents}.view{height:44vh;min-height:min(300px,60vh);background:#d5e4e3}.views{gap:4px;top:8px;right:8px;left:8px}.views button{font-size:14px;padding:4px 9px}#cap{font-size:15px;padding:6px 11px;bottom:8px}input[type=range]{height:34px}}
+/* the scene stays on screen while the sliders below it are moved */
+@media(max-width:900px) and (min-height:560px){.view{position:sticky;top:0;z-index:2}}
 </style>
 </head>
 <body><main>
