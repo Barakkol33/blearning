@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>להנחית: לפגוש את הכדור לפנים</title>
+<style>
+:root{--ink:#17303a;--soft:#4d646b;--paper:#f6f3ec;--card:#fffdf8;--line:#d9d3c5;--teal:#1f6b6d;--clay:#c4501f;--green:#0d7a50}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font:17px/1.65 "Segoe UI",Arial,sans-serif}
+main{max-width:1240px;margin:auto;padding:28px 20px 60px}
+h1{font-size:clamp(28px,4.4vw,46px);line-height:1.12;margin:0 0 10px;font-weight:700;letter-spacing:-.01em;text-wrap:balance}
+h2{font-size:27px;line-height:1.25;margin:56px 0 12px;font-weight:700}
+h3{font-size:18.5px;margin:0 0 4px}
+p{margin:0 0 12px;max-width:68ch}.lead{font-size:19px;color:var(--soft);margin-bottom:20px}
+a{color:var(--teal)}
+button,select{font:inherit;font-size:15.5px;color:inherit;background:var(--card);border:1px solid var(--line);border-radius:8px;padding:6px 13px;cursor:pointer;min-height:38px}
+button:hover{border-color:var(--teal)}button[aria-pressed=true]{background:var(--teal);border-color:var(--teal);color:#fff}
+:focus-visible{outline:3px solid #f0b429;outline-offset:2px}
+.lab{display:grid;grid-template-columns:minmax(0,1fr) 350px;border:1px solid var(--line);border-radius:14px;overflow:hidden;background:var(--card)}
+.stage{position:relative;min-width:0;display:flex;flex-direction:column}
+.view{position:relative;flex:1;min-height:min(64vh,600px)}#gl{position:absolute;inset:0}
+#gl{width:100%;height:100%;display:block;touch-action:pan-y}
+#cap{position:absolute;inset:auto 12px 12px;margin:0 auto;width:fit-content;max-width:min(94%,620px);background:rgba(16,40,48,.88);color:#fff;border-radius:8px;padding:7px 15px;text-align:center;font-size:16.5px;line-height:1.45;pointer-events:none}
+#cap:empty{display:none}
+.views{position:absolute;top:12px;right:12px;display:flex;gap:6px;flex-wrap:wrap}
+.bar{display:flex;gap:12px;align-items:center;flex-wrap:wrap;padding:12px 14px;border-top:1px solid var(--line)}
+.bar #scrub{flex:1;min-width:150px}
+.bar label{display:flex;gap:6px;align-items:center;font-size:15.5px;white-space:nowrap}
+input[type=range]{accent-color:var(--teal);width:100%;height:24px;direction:ltr;margin:0}
+input[type=checkbox]{accent-color:var(--teal);width:17px;height:17px}
+.panel{padding:18px;border-right:1px solid var(--line);display:flex;flex-direction:column;gap:14px}
+.presets{display:flex;flex-wrap:wrap;gap:6px}
+#verdict{margin:0;padding:11px 14px;border-radius:8px;font-size:16px;line-height:1.5;min-height:98px}
+#verdict.good{background:#dcefe4;color:#0a5236}#verdict.bad{background:#fae3d8;color:#7d2e0e}
+.nums{display:grid;grid-template-columns:1fr 1fr;gap:4px 14px;margin:0;font-size:15px}
+.nums div{display:flex;justify-content:space-between;gap:6px;border-bottom:1px solid var(--line);padding:3px 0;white-space:nowrap}
+.nums dt{color:var(--soft)}.nums dd{margin:0;font-weight:700}
+.ctl{display:grid;grid-template-columns:1fr auto;font-size:15.5px;line-height:1.4}.ctl b{font-weight:600}.ctl input{grid-column:1/-1;grid-row:2}.ctl output{color:var(--soft);font-size:15px}
+.body{border-top:1px solid var(--line);padding-top:12px;display:grid;gap:10px}
+.fix{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,470px),1fr));gap:26px 44px;margin-top:20px}
+.fix button{margin-top:2px}
+.game{display:flex;gap:12px;align-items:center;flex-wrap:wrap}#go{background:var(--clay);border-color:var(--clay);color:#fff;font-weight:700;min-width:104px}#quit{display:none}.gaming #quit{display:block}#gres{font-weight:600}
+.drills{list-style:none;counter-reset:d;padding:0;margin:18px 0 0}
+.drills li{counter-increment:d;display:grid;grid-template-columns:44px 1fr;padding:16px 0;border-top:1px solid var(--line)}
+.drills li::before{content:counter(d);font-size:27px;font-weight:700;color:var(--clay);line-height:1.1}
+.drills p{margin:0 0 4px}.ok{color:var(--green)}
+.vids{display:grid;grid-template-columns:repeat(auto-fill,minmax(270px,1fr));gap:24px 20px;margin-top:18px}
+.vids a{color:inherit;text-decoration:none;display:block}.vids a:hover b{text-decoration:underline}
+.vids img{width:100%;aspect-ratio:16/9;object-fit:cover;border-radius:8px;background:#cfd8d6;display:block;margin-bottom:8px}
+.vids b{display:block;line-height:1.35;margin-bottom:3px}.vids small{color:var(--soft);font-size:14.5px;display:block}
+.back{margin:0 0 10px;font-size:15.5px}
+.note{font-size:15.5px;color:var(--soft)}
+@media(max-width:900px){.lab{grid-template-columns:minmax(0,1fr)}.panel{border-right:0;border-top:1px solid var(--line)}.view{flex:none;height:52vh;min-height:330px}main{padding:18px 12px 40px}#verdict{min-height:0}}
+</style>
+</head>
+<body><main>
+<p class="back"><a href="../../../../../volleyball-spike/">→ חזרה לאתר</a></p>
+<h1>להנחית: לפגוש את הכדור לפנים, ביד שכבר בתנופה</h1>
+<p class="lead">למה ההנחתה יוצאת רכה ולא יורדת, איך מתקנים, ואיך מתאמנים על התזמון.</p>
+
+<section class="lab" id="lab" aria-label="מעבדת הנחתה תלת־ממדית">
+  <div class="stage">
+    <div class="view"><canvas id="gl" aria-label="הדמיה תלת־ממדית של הנחתה"></canvas>
+      <div class="views"><button data-view="side">מהצד</button><button data-view="back">מאחור</button><button data-view="eyes">מהעיניים שלכם</button><button data-view="top">מלמעלה</button></div>
+      <p id="cap"></p></div>
+    <div class="bar"><button id="play">עצירה</button><input id="scrub" type="range" min="-1.95" max="1.25" step="0.005" aria-label="מיקום בזמן">
+      <label>מהירות <select id="rate"><option value="1">אמיתית</option><option value=".35" selected>שליש</option><option value=".12">איטי מאוד</option></select></label>
+      <label><input type="checkbox" id="ghost"> חבטה טובה לידי</label><label><input type="checkbox" id="aids" checked> קווי עזר</label><label><input type="checkbox" id="sound"> קצב בצליל</label></div>
+  </div>
+  <div class="panel">
+    <div class="presets"><button data-preset="good">חבטה טובה</button><button data-preset="above">כדור מעל הראש</button><button data-preset="late">תנופה מאוחרת</button><button data-preset="hang">דחיפה</button><button data-preset="early">קפיצה מוקדמת</button><button data-preset="far">רחוק מדי</button></div>
+    <p id="verdict"></p>
+    <dl class="nums"><div><dt>גובה</dt><dd id="o-h"></dd></div><div><dt>מהירות</dt><dd id="o-v"></dd></div><div><dt>יוצא</dt><dd id="o-a"></dd></div><div><dt>נוחת</dt><dd id="o-r"></dd></div></dl>
+    <label class="ctl"><b>איפה הכדור ביחס לכתף</b><input type="range" data-k="off" data-mul="100" min="-10" max="62"><output></output></label>
+    <label class="ctl"><b>מתי קופצים</b><input type="range" data-k="dt" data-mul="100" min="-15" max="22"><output></output></label>
+    <label class="ctl"><b>מתי היד יוצאת</b><input type="range" data-k="ds" data-mul="100" min="-18" max="7"><output></output></label>
+    <label class="ctl"><b>סיבוב קדימה</b><input type="range" data-k="spin" min="0" max="9"><output></output></label>
+    <div class="body"><label class="ctl"><b>הגובה שלכם</b><input type="range" data-k="height" data-mul="100" min="155" max="200"><output></output></label>
+    <label class="ctl"><b>גובה הקפיצה</b><input type="range" data-k="jump" data-mul="100" min="25" max="90"><output></output></label>
+    <label class="ctl"><b>רשת</b><select id="net"><option value="2.43">2.43 מ׳ (גברים)</option><option value="2.35">2.35 מ׳</option><option value="2.24">2.24 מ׳ (נשים)</option></select></label></div>
+  </div>
+</section>
+<p class="note" style="margin-top:10px">מסלול הכדור מחושב לפי כוח משיכה, התנגדות אוויר וסיבוב. הקשר בין תנועת היד לזווית ולמהירות הוא הערכה פשוטה, ולכן המספרים מראים כיוון ולא מודדים אתכם.</p>
+
+<h2>למה זה לא יוצא חזק ולמטה</h2>
+<p>ארבע סיבות נפוצות. סרטון אחד מהצד יגלה איזו מהן שלכם (תרגיל 1).</p>
+<div class="fix">
+<div><h3>רצים עד מתחת לכדור</h3><p>כף היד נעה במעגל סביב הכתף. מעל הראש היא עדיין דוחפת קדימה ולמעלה, ורק לפני הכתף היא מתחילה לרדת. לכן כדור שנמצא מעליכם יוצא רך וגבוה, גם אם תתאמצו. צריך לעצור כחצי צעד מאחוריו.</p><button data-preset="above" data-cam="side" data-scroll="1">הראו לי</button></div>
+<div><h3>היד מחכה לכדור במקום לצאת לקראתו</h3><p>מהרגע שהיד יוצאת ועד הפגיעה עוברות כ־0.14 שניות. בהגבהה גבוהה הכדור נופל בזמן הזה כמעט מטר. לכן יוצאים כשהוא עוד נראה גבוה מדי, ומכוונים לנקודה שאליה הוא יגיע.</p><button data-preset="late" data-cam="side" data-scroll="1">הראו לי</button></div>
+<div><h3>שיא הגובה פחות קריטי ממה שנדמה</h3><p>סביב השיא הגוף כמעט מרחף. טעות של 0.1 שנייה בקפיצה עולה רק 5 ס״מ, וטעות של 0.2 עולה 20. עדיף כדור טוב לפניכם קצת אחרי השיא מכדור מעל הראש בדיוק בשיא.</p><button data-preset="early" data-cam="side" data-scroll="1">הראו לי</button></div>
+<div><h3>״למטה״ זה בעיקר סיבוב</h3><p>מי שלא גבוה לא יכול להנחית בקו ישר למטה, כי הרשת בדרך. חובטים חזק וכמעט ישר, עם יד פתוחה שעולה מעט על גב הכדור, והסיבוב מפיל אותו למגרש. הורידו את הסיבוב לאפס במעבדה וראו מה קורה. הזזת הגובה והקפיצה תראה מה אפשרי אצלכם.</p><button data-preset="good" data-cam="side" data-scroll="1">הראו לי</button></div>
+</div>
+
+<h2>משחק: מתי מתחילים לרוץ?</h2>
+<p>כל הגבהה בגובה אחר. לחצו בדיוק ברגע שבו צריך לצאת לריצה, והשחקן ירוץ, יקפוץ ויחבוט לפי התזמון שלכם. אחרי שלושה כדורים תראו אם אתם נוטים להקדים או לאחר.</p>
+<div class="game"><button id="go">התחל</button><button id="quit">חזרה למעבדה</button><label>מהירות <select id="grate"><option value="1">אמיתית</option><option value=".6" selected>איטית</option></select></label><span id="gres" role="status"></span></div>
+
+<h2>תרגילים, מהקל לקשה</h2>
+<p>שלושה תרגילים באימון, כעשר דקות, אחרי חימום כתף. עוברים הלאה כשהסימן הירוק קורה ברוב הניסיונות.</p>
+<ol class="drills">
+<li><div><h3>מצטלמים מהצד</h3><p>טלפון על חצובה, הילוך איטי, חמש הנחתות. עצרו ברגע הפגיעה ושאלו: האם הכדור לפני הכתף? האם המרפק ישר? האם הגוף עולה, בשיא או יורד?</p><p class="ok">עכשיו אתם יודעים איזה משלושתם לתקן קודם.</p></div></li>
+<li><div><h3>כדור קפוא</h3><p>חבר עומד על כיסא יציב ומחזיק כדור בקצה ההישג שלכם, כ־30 ס״מ לפני הכתף. חבטו מתוך ידיו, בעמידה. אחר כך שיזיז אותו אל מעל הראש שלכם, כדי להרגיש את ההבדל.</p><p class="ok">נשמע ״פק״ מלא של כף יד שלמה, והכדור יורד לרצפה.</p></div></li>
+<li><div><h3>מגבת מצליפה</h3><p>החזיקו קצה של מגבת קטנה ועשו תנועת הנחתה רפויה. המרפק מוביל, וכף היד מגיעה אחרונה.</p><p class="ok">ה״וווש״ נשמע לפני הפנים שלכם, לא מאחורי האוזן.</p></div></li>
+<li><div><h3>לזרוק כדור טניס מעל הרשת</h3><p>ריצה, קפיצה וזריקה חזקה לרצפה בצד השני. זו כמעט אותה תנועת יד, בלי הלחץ של לפגוע בכדור.</p><p class="ok">הכדור פוגע ברצפה לפני הקו האחורי, בלי שהכתף מתאמצת.</p></div></li>
+<li><div><h3>לתפוס במקום לחבוט</h3><p>הגבהה אמיתית, ריצה וקפיצה מלאות, אבל תפסו את הכדור בשתי ידיים ישרות והישארו איתן שם. זה תרגיל טהור של ״לאן הוא יגיע״.</p><p class="ok">אתם נוחתים כשהכדור עדיין לפני המצח.</p></div></li>
+<li><div><h3>להגיד ״עכשיו״</h3><p>עמדו בצד בזמן שאחרים מנחיתים. אמרו ״עכשיו״ ברגע שהיד שלהם צריכה לצאת, לא ברגע הפגיעה.</p><p class="ok">הפגיעה נשמעת מיד אחרי המילה.</p></div></li>
+<li><div><h3>רצפה, קיר, יד</h3><p>3–4 מטר מקיר. הקפיצו לעצמכם וחבטו לרצפה לפני הקיר, כך שהכדור יחזור אליכם בקשת. חבטו שוב.</p><p class="ok">עשר ברצף, והכדור מסתובב קדימה.</p></div></li>
+<li><div><h3>הנחתה ב־70%</h3><p>הגבהה גבוהה, ומטרה אחת בלבד: פגיעה לפנים ביד מהירה ורפויה. אומרים בראש את הקצב: צעד... טַם־טַם... בום. אפשר לשמוע אותו במעבדה עם ״קצב בצליל״.</p><p class="ok">שבע מתוך עשר עוברות את הרשת עם סיבוב. רק אז מוסיפים כוח.</p></div></li>
+</ol>
+<p class="note" style="margin-top:14px">כואבת הכתף? עוצרים. עדיף 30 חבטות טובות מ־100 עייפות.</p>
+
+<h2>סרטונים, לפי הבעיה</h2>
+<p>כולם באנגלית. הבחירה נעשתה לפי התיאור ורשימת הפרקים של כל סרטון, בלי צפייה מלאה.</p>
+<div class="vids"><!--VIDEOS--></div>
+
+<h2>יתרונות של מי שלא גבוה</h2>
+<p>אל תילחמו בחוסמים מעליהם. חבטו בכוונה בקצה הידיים שלהם כדי שהכדור יעוף החוצה, כוונו עמוק לפינות במקום קרוב לרשת, והחליפו מדי פעם הנחתה בנגיעה רכה מעל החסימה. בקשו גם הגבהה כמטר מהרשת ולא צמודה אליה: יש יותר זמן, ויותר מקום לסיבוב להפיל את הכדור.</p>
+</main>
+<script type="module">/*BUNDLE*/</script>
+</body></html>

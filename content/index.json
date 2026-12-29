@@ -10254,8 +10254,19 @@
    "kind": "container",
    "parent": "home",
    "path": "content/tree/99-misc/",
-   "children": [],
+   "children": [
+    "volleyball-spike"
+   ],
    "intro": "content/tree/99-misc/_intro.md",
+   "links": []
+  },
+  "volleyball-spike": {
+   "id": "volleyball-spike",
+   "title": "להנחית בכדורעף",
+   "kind": "summary",
+   "parent": "misc",
+   "path": "content/tree/99-misc/01-volleyball-spike.summary.md",
+   "embeds": [],
    "links": []
   }
  },

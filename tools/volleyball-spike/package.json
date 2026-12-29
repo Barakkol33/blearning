@@ -1,0 +1,1 @@
+{"name":"volleyball-spike","private":true,"type":"module","scripts":{"build":"node build.mjs","test":"node test.mjs"},"devDependencies":{"esbuild":"*","three":"*"}}
