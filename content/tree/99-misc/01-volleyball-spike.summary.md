@@ -12,6 +12,8 @@ title: להנחית בכדורעף
   <span class="go">←</span>
 </a>
 
+<p lang="en" dir="ltr"><a href="content/tree/99-misc/_files/volleyball-spike.html?lang=en">🏐 Spike lab in English</a></p>
+
 ## העיקר בקצרה
 
 - **הכדור לפני הכתף, לא מעל הראש.** בערך 30 ס״מ לפניה. מעל הראש היד עוד דוחפת קדימה ולמעלה, ולכן הכדור יוצא רך וגבוה. בריצה עוצרים כחצי צעד מאחורי הכדור.

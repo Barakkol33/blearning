@@ -22,13 +22,13 @@ button:hover{border-color:var(--teal)}button[aria-pressed=true]{background:var(-
 #gl{width:100%;height:100%;display:block;touch-action:pan-y}
 #cap{position:absolute;inset:auto 12px 12px;margin:0 auto;width:fit-content;max-width:min(94%,620px);background:rgba(16,40,48,.88);color:#fff;border-radius:8px;padding:7px 15px;text-align:center;font-size:16.5px;line-height:1.45;pointer-events:none}
 #cap:empty{display:none}
-.views{position:absolute;top:12px;right:12px;display:flex;gap:6px;flex-wrap:wrap}
+.views{position:absolute;top:12px;inset-inline-start:12px;display:flex;gap:6px;flex-wrap:wrap}
 .bar{display:flex;gap:12px;align-items:center;flex-wrap:wrap;padding:12px 14px;border-top:1px solid var(--line)}
 .bar #scrub{flex:1;min-width:150px}
 .bar label{display:flex;gap:6px;align-items:center;font-size:15.5px;white-space:nowrap}
 input[type=range]{accent-color:var(--teal);width:100%;height:24px;direction:ltr;margin:0}
 input[type=checkbox]{accent-color:var(--teal);width:17px;height:17px}
-.panel{padding:18px;border-right:1px solid var(--line);display:flex;flex-direction:column;gap:14px}
+.panel{padding:18px;border-inline-start:1px solid var(--line);display:flex;flex-direction:column;gap:14px}
 .presets{display:flex;flex-wrap:wrap;gap:6px}
 #verdict{margin:0;padding:11px 14px;border-radius:8px;font-size:16px;line-height:1.5;min-height:98px}
 #verdict.good{background:#dcefe4;color:#0a5236}#verdict.bad{background:#fae3d8;color:#7d2e0e}
@@ -48,15 +48,15 @@ input[type=checkbox]{accent-color:var(--teal);width:17px;height:17px}
 .vids a{color:inherit;text-decoration:none;display:block}.vids a:hover b{text-decoration:underline}
 .vids img{width:100%;aspect-ratio:16/9;object-fit:cover;border-radius:8px;background:#cfd8d6;display:block;margin-bottom:8px}
 .vids b{display:block;line-height:1.35;margin-bottom:3px}.vids small{color:var(--soft);font-size:14.5px;display:block}
-.back{margin:0 0 10px;font-size:15.5px}
+.top{display:flex;justify-content:space-between;align-items:center;gap:12px;margin:0 0 10px;font-size:15.5px}
 .note{font-size:15.5px;color:var(--soft)}
-@media(max-width:900px){.lab{grid-template-columns:minmax(0,1fr)}.panel{border-right:0;border-top:1px solid var(--line)}.view{flex:none;height:52vh;min-height:330px}main{padding:18px 12px 40px}#verdict{min-height:0}.lab{overflow:clip}.stage{display:contents}.view{height:44vh;min-height:min(300px,60vh);background:#d5e4e3}.views{gap:4px;top:8px;right:8px;left:8px}.views button{font-size:14px;padding:4px 9px}#cap{font-size:15px;padding:6px 11px;bottom:8px}input[type=range]{height:34px}}
+@media(max-width:900px){.lab{grid-template-columns:minmax(0,1fr)}.panel{border-inline-start:0;border-top:1px solid var(--line)}.view{flex:none;height:52vh;min-height:330px}main{padding:18px 12px 40px}#verdict{min-height:0}.lab{overflow:clip}.stage{display:contents}.view{height:44vh;min-height:min(300px,60vh);background:#d5e4e3}.views{gap:4px;top:8px;right:8px;left:8px}.views button{font-size:14px;padding:4px 9px}#cap{font-size:15px;padding:6px 11px;bottom:8px}input[type=range]{height:34px}}
 /* the scene stays on screen while the sliders below it are moved */
 @media(max-width:900px) and (min-height:560px){.view{position:sticky;top:0;z-index:2}}
 </style>
 </head>
 <body><main>
-<p class="back"><a href="../../../../../volleyball-spike/">→ חזרה לאתר</a></p>
+<div class="top"><a href="../../../../../volleyball-spike/">→ חזרה לאתר</a><button id="lang" lang="en">English</button></div>
 <h1>להנחית: לפגוש את הכדור לפנים, ביד שכבר בתנופה</h1>
 <p class="lead">למה ההנחתה יוצאת רכה ולא יורדת, איך מתקנים, ואיך מתאמנים על התזמון.</p>
 
@@ -118,5 +118,6 @@ input[type=checkbox]{accent-color:var(--teal);width:17px;height:17px}
 <h2>יתרונות של מי שלא גבוה</h2>
 <p>אל תילחמו בחוסמים מעליהם. חבטו בכוונה בקצה הידיים שלהם כדי שהכדור יעוף החוצה, כוונו עמוק לפינות במקום קרוב לרשת, והחליפו מדי פעם הנחתה בנגיעה רכה מעל החסימה. בקשו גם הגבהה כמטר מהרשת ולא צמודה אליה: יש יותר זמן, ויותר מקום לסיבוב להפיל את הכדור.</p>
 </main>
+<script>/*I18N*/</script>
 <script type="module">/*BUNDLE*/</script>
 </body></html>

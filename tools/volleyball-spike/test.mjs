@@ -22,4 +22,11 @@ for (const o of [{},{off:0},{off:.55},{dt:.2},{dt:-.15},{ds:.06},{ds:-.15},{heig
   console.log(JSON.stringify(o),w.filter(e=>['tipR','wrR','elR','anL','anR','knR','tipL'].includes(e[0])).map(([k,v])=>k+' '+f(v[0],0)+'@'+f(v[1])).join('  '));
 }
 const c=M.contactPoint(D);console.log('apex',f(M.setApex(c,D.T)),'ball above contact at swing start(-.14):',f(M.setBall(c,D.T,-.14)[1]-c[1]),' height lost for .05/.1/.15/.2s:',[.05,.1,.15,.2].map(d=>f(4.905*d*d*100,0)).join('/'),'rise',f(M.riseTime(D)));
+// every Hebrew text of the page has an English version, and en.json holds nothing else
+{ const {readFileSync}=await import('node:fs'), rd=n=>readFileSync(n,'utf8'), HE=/[\u0590-\u05ff]/, EN=JSON.parse(rd('en.json'));
+  const html=rd('template.html').replace(/<(style|script)[\s\S]*?<\/\1>/g,'<x>');
+  const used=new Set([...html.split(/<[^>]*>/),...[...html.matchAll(/aria-label="([^"]*)"/g)].map(m=>m[1]),...JSON.parse(rd('videos.json')).flat()].map(x=>x.trim()).filter(x=>HE.test(x)));
+  for(const x of used) ok(EN[x],'no English for: '+x);
+  for(const [k,v] of Object.entries(EN)){ok(used.has(k),'unused in en.json: '+k);ok(!HE.test(v),'Hebrew left in: '+v)}
+  rd('main.js').split('\n').forEach((l,i)=>ok(!HE.test(l)||l.includes('L('),'main.js:'+(i+1)+' Hebrew without L()')); }
 console.log(bad?bad+' FAILED':'ALL OK'); process.exit(bad?1:0);

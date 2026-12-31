@@ -4,6 +4,7 @@ import * as M from './model.js';
 
 const $ = s => document.querySelector(s), $$ = s => [...document.querySelectorAll(s)];
 const clamp = (v, a, b) => Math.min(b, Math.max(a, v)), V = a => new THREE.Vector3(...a);
+const L = (he, en) => I18N.lang === 'en' ? en : he; // I18N: i18n.js, inlined before this bundle
 const T0 = -1.95, T1 = 1.25;
 
 // ---------- state ----------
@@ -117,18 +118,18 @@ const landing = new THREE.Mesh(new THREE.RingGeometry(0.14, 0.24, 32), new THREE
 const cm = v => Math.round(Math.abs(v) * 100);
 function verdict() {
   const dOff = P.off - M.BEST_OFF, w = [['late', Math.max(0, P.ds) / 0.05], ['hang', Math.max(0, -P.ds) / 0.1], ['above', Math.max(0, -dOff) / 0.14], ['far', Math.max(0, dOff) / 0.14], ['early', Math.max(0, P.dt) / 0.11], ['lateJump', Math.max(0, -P.dt) / 0.11]].sort((a, b) => b[1] - a[1]);
-  const why = {
-    above: 'הכדור מעל הראש או מאחוריו. היד פוגשת אותו כשהיא עדיין עולה וכף היד פונה למעלה, ולכן הוא יוצא רך וגבוה.',
-    far: 'הכדור רחוק מדי לפנים. היד כבר בירידה, נקודת הפגיעה נמוכה והכדור נמשך אל הרשת.',
-    late: 'התנופה התחילה מאוחר. הכדור הגיע לפני שהמרפק התיישר: נגיעה נמוכה, קרובה לראש, ובלי מהירות.',
-    hang: 'היד יצאה מוקדם מדי וכבר איבדה מהירות. במקום הצלפה יוצאת דחיפה.',
-    early: `קפיצה מוקדמת, והגוף כבר בדרך למטה: אבדו ${cm(idealShot.c[1] - R.c[1])} ס״מ של גובה.`,
-    lateJump: `קפיצה מאוחרת, והגוף עדיין בדרך למעלה: הפגיעה נמוכה ב־${cm(idealShot.c[1] - R.c[1])} ס״מ מהאפשרי.`,
+  const lost = cm(idealShot.c[1] - R.c[1]), why = {
+    above: L('הכדור מעל הראש או מאחוריו. היד פוגשת אותו כשהיא עדיין עולה וכף היד פונה למעלה, ולכן הוא יוצא רך וגבוה.', 'The ball is overhead or behind you. The hand meets it while still rising, palm facing up, so it comes out soft and high.'),
+    far: L('הכדור רחוק מדי לפנים. היד כבר בירידה, נקודת הפגיעה נמוכה והכדור נמשך אל הרשת.', 'The ball is too far in front. The hand is already coming down, contact is low and the ball is dragged into the net.'),
+    late: L('התנופה התחילה מאוחר. הכדור הגיע לפני שהמרפק התיישר: נגיעה נמוכה, קרובה לראש, ובלי מהירות.', 'The swing started late. The ball arrived before the elbow straightened: contact is low, close to the head, and has no speed.'),
+    hang: L('היד יצאה מוקדם מדי וכבר איבדה מהירות. במקום הצלפה יוצאת דחיפה.', 'The arm left too early and has already lost speed. You get a push instead of a whip.'),
+    early: L(`קפיצה מוקדמת, והגוף כבר בדרך למטה: אבדו ${lost} ס״מ של גובה.`, `Early jump, so the body is already on its way down: ${lost} cm of height lost.`),
+    lateJump: L(`קפיצה מאוחרת, והגוף עדיין בדרך למעלה: הפגיעה נמוכה ב־${lost} ס״מ מהאפשרי.`, `Late jump, so the body is still on its way up: contact is ${lost} cm lower than it could be.`),
   };
   if (w[0][1] < 0.6) {
-    if (R.result === 'out') return ['bad', 'הפגיעה טובה, אבל הכדור ארוך. חסר סיבוב קדימה שיפיל אותו לתוך המגרש.'];
-    if (R.result === 'net') return ['bad', 'כמעט. הסטייה קטנה, אבל בגובה הזה אין מרווח מעל הרשת.'];
-    return ['good', R.down > 1 ? 'זו החבטה: הכדור לפנים, היד ישרה ומהירה.' : 'זו החבטה: הכדור לפנים, היד ישרה ומהירה. שימו לב שהוא יוצא כמעט ישר, והסיבוב מוריד אותו.'];
+    if (R.result === 'out') return ['bad', L('הפגיעה טובה, אבל הכדור ארוך. חסר סיבוב קדימה שיפיל אותו לתוך המגרש.', 'Good contact, but the ball goes long. It needs topspin to drop it into the court.')];
+    if (R.result === 'net') return ['bad', L('כמעט. הסטייה קטנה, אבל בגובה הזה אין מרווח מעל הרשת.', 'Almost. You are only slightly off, but at this height there is no margin over the net.')];
+    return ['good', L('זו החבטה: הכדור לפנים, היד ישרה ומהירה.', 'That’s the hit: ball in front, arm straight and fast.') + (R.down > 1 ? '' : L(' שימו לב שהוא יוצא כמעט ישר, והסיבוב מוריד אותו.', ' Notice that it leaves almost flat, and the spin brings it down.'))];
   }
   return ['bad', why[w[0][0]]];
 }
@@ -141,16 +142,17 @@ function rebuild() {
   const good = R.result === 'in'; outDots.material.color.set(good ? '#f4c21f' : '#e4502a'); landing.material.color.set(good ? '#f4c21f' : '#e4502a');
   sweet.position.fromArray(idealShot.c);
   const [cls, text] = verdict(); $('#verdict').className = cls; $('#verdict').textContent = text;
-  $('#o-h').textContent = R.c[1].toFixed(2) + ' מ׳'; $('#o-v').textContent = Math.round(R.speed * 3.6) + ' קמ״ש';
-  $('#o-a').textContent = Math.abs(R.down) < 1 ? 'ישר' : Math.abs(R.down).toFixed(0) + '° ' + (R.down > 0 ? 'למטה' : 'למעלה');
-  $('#o-r').textContent = R.result === 'net' ? 'ברשת' : R.result === 'out' ? 'בחוץ' : `בפנים, ${R.land.toFixed(1)} מ׳`;
+  $('#o-h').textContent = R.c[1].toFixed(2) + L(' מ׳', ' m'); $('#o-v').textContent = Math.round(R.speed * 3.6) + L(' קמ״ש', ' km/h');
+  $('#o-a').textContent = Math.abs(R.down) < 1 ? L('ישר', 'flat') : Math.abs(R.down).toFixed(0) + '° ' + (R.down > 0 ? L('למטה', 'down') : L('למעלה', 'up'));
+  $('#o-r').textContent = R.result === 'net' ? L('ברשת', 'in the net') : R.result === 'out' ? L('בחוץ', 'out') : L('בפנים, ', 'in, ') + R.land.toFixed(1) + L(' מ׳', ' m');
   for (const i of $$('input[data-k]')) { const k = i.dataset.k; i.value = P[k] * (+i.dataset.mul || 1); label(i); }
   $('#net').value = P.net;
   for (const b of $$('.presets [data-preset]')) b.setAttribute('aria-pressed', same(b.dataset.preset));
 }
+const secs = (v, early) => (Math.abs(v) / 100).toFixed(2) + (early ? L(' שנ׳ מוקדם', ' s early') : L(' שנ׳ מאוחר', ' s late'));
 const fmt = {
-  off: v => v < 3 ? (v > -3 ? 'מעל הכתף' : `${-v} ס״מ מאחור`) : `${v} ס״מ לפנים`, dt: v => Math.abs(v) < 3 ? 'בדיוק בשיא' : `${(Math.abs(v) / 100).toFixed(2)} שנ׳ ${v > 0 ? 'מוקדם' : 'מאוחר'}`,
-  ds: v => Math.abs(v) < 1 ? 'בזמן' : `${(Math.abs(v) / 100).toFixed(2)} שנ׳ ${v > 0 ? 'מאוחר' : 'מוקדם'}`, height: v => `${v} ס״מ`, jump: v => `${v} ס״מ`, spin: v => v < 1 ? 'בלי' : `${v} סיבובים בשנייה`,
+  off: v => v < 3 ? (v > -3 ? L('מעל הכתף', 'above the shoulder') : L(`${-v} ס״מ מאחור`, `${-v} cm behind`)) : L(`${v} ס״מ לפנים`, `${v} cm in front`), dt: v => Math.abs(v) < 3 ? L('בדיוק בשיא', 'right at the peak') : secs(v, v > 0),
+  ds: v => Math.abs(v) < 1 ? L('בזמן', 'on time') : secs(v, v < 0), height: v => v + L(' ס״מ', ' cm'), jump: v => v + L(' ס״מ', ' cm'), spin: v => v < 1 ? L('בלי', 'none') : v + L(' סיבובים בשנייה', v === 1 ? ' turn per second' : ' turns per second'),
 };
 const label = i => { i.nextElementSibling.textContent = fmt[i.dataset.k](Math.round(+i.value)); };
 const PRESETS = { good: {}, above: { off: 0.02 }, late: { ds: 0.06, off: 0.2 }, hang: { ds: -0.15 }, early: { dt: 0.18 }, far: { off: 0.54 } };
@@ -180,13 +182,13 @@ const gaze = new THREE.Vector3(0, 2, 0);
 function caption(t) {
   const t0 = M.takeoff(P);
   if (S.game) return '';
-  if (t < t0 - M.RUN) return 'הכדור יוצא מהמוסר. מסתכלים על הקשת שלו, עדיין לא רצים.';
-  if (t < t0 - 0.42) return 'ריצה: מתחילים לאט ומאיצים. מכוונים להגיע אל מאחורי הכדור, לא מתחתיו.';
-  if (t < t0) return 'שני הצעדים האחרונים מהירים, והידיים עפות מאחור לפנים.';
-  if (t < -0.14 + P.ds) return 'באוויר: המרפק גבוה ומאחור, היד השנייה מצביעה על הכדור.';
-  if (t < -0.004) return `היד כבר יוצאת, והכדור עוד ${Math.max(0, Math.round((M.setBall(R.c, P.T, t)[1] - R.c[1]) * 100))} ס״מ מעל נקודת הפגיעה.`;
-  if (t < 0.03) return same('good') ? 'פגיעה: יד ישרה, הכדור לפני הכתף.' : 'רגע הפגיעה. השוו לעיגול הירוק.';
-  return 'היד ממשיכה עד הסוף. לא עוצרים אותה בכדור.';
+  if (t < t0 - M.RUN) return L('הכדור יוצא מהמוסר. מסתכלים על הקשת שלו, עדיין לא רצים.', 'The ball leaves the setter. Watch its arc; don’t run yet.');
+  if (t < t0 - 0.42) return L('ריצה: מתחילים לאט ומאיצים. מכוונים להגיע אל מאחורי הכדור, לא מתחתיו.', 'Run-up: start slow and speed up. Aim to arrive behind the ball, not under it.');
+  if (t < t0) return L('שני הצעדים האחרונים מהירים, והידיים עפות מאחור לפנים.', 'The last two steps are quick, and the arms fly from back to front.');
+  if (t < -0.14 + P.ds) return L('באוויר: המרפק גבוה ומאחור, היד השנייה מצביעה על הכדור.', 'In the air: elbow high and back, the other hand points at the ball.');
+  if (t < -0.004) { const up = Math.max(0, Math.round((M.setBall(R.c, P.T, t)[1] - R.c[1]) * 100)); return L(`היד כבר יוצאת, והכדור עוד ${up} ס״מ מעל נקודת הפגיעה.`, `The arm is already on its way, and the ball is still ${up} cm above the contact point.`); }
+  if (t < 0.03) return same('good') ? L('פגיעה: יד ישרה, הכדור לפני הכתף.', 'Contact: arm straight, ball in front of the shoulder.') : L('רגע הפגיעה. השוו לעיגול הירוק.', 'The moment of contact. Compare it with the green ring.');
+  return L('היד ממשיכה עד הסוף. לא עוצרים אותה בכדור.', 'The arm follows all the way through. Don’t stop it at the ball.');
 }
 
 // ---------- frame ----------
@@ -215,7 +217,7 @@ function draw(t) {
   if (!g) { $('#cap').textContent = caption(t); $('#scrub').value = t; }
   renderer.render(scene, cam);
 }
-function play(on) { S.playing = on; $('#play').textContent = on ? 'עצירה' : 'ניגון'; $('#play').setAttribute('aria-label', on ? 'עצירה' : 'ניגון'); }
+function play(on) { S.playing = on; const s = on ? L('עצירה', 'Pause') : L('ניגון', 'Play'); $('#play').textContent = s; $('#play').setAttribute('aria-label', s); }
 let last = performance.now();
 function frame(now) {
   requestAnimationFrame(frame); const d = Math.min(0.05, (now - last) / 1000); last = now;
@@ -235,19 +237,19 @@ const log = [];
 function startGame() {
   setView('back'); Object.assign(P, { off: M.BEST_OFF, dt: 0, ds: 0 }); rebuild();
   const T = 1.55 + Math.random() * 0.5; S.game = { T, press: null, dt: 0, miss: false, rate: +$('#grate').value, wait: 0.5 + Math.random() * 0.8 };
-  S.t = -T - S.game.wait * S.game.rate; S.hold = 0; play(true); $('#play').textContent = 'חזרה למעבדה'; document.body.classList.add('gaming'); $('#lab').scrollIntoView({ block: 'start' });
-  $('#cap').textContent = `עקבו אחרי הכדור. ${PHONE ? 'געו במסך' : 'לחצו על רווח או על ההדמיה'} ברגע שצריך להתחיל לרוץ.`; $('#go').textContent = 'עכשיו!'; $('#gres').textContent = '';
+  S.t = -T - S.game.wait * S.game.rate; S.hold = 0; play(true); $('#play').textContent = L('חזרה למעבדה', 'Back to the lab'); document.body.classList.add('gaming'); $('#lab').scrollIntoView({ block: 'start' });
+  $('#cap').textContent = L(`עקבו אחרי הכדור. ${PHONE ? 'געו במסך' : 'לחצו על רווח או על ההדמיה'} ברגע שצריך להתחיל לרוץ.`, `Follow the ball. ${PHONE ? 'Tap the scene' : 'Press space or click the scene'} when it’s time to start running.`); $('#go').textContent = L('עכשיו!', 'Now!'); $('#gres').textContent = '';
 }
 const idealStart = () => M.takeoff({ ...P, dt: 0 }) - M.RUN;
 function press() {
   const g = S.game; if (!g || g.press !== null || S.t < -g.T) return;
   g.press = S.t; g.dt = idealStart() - S.t; g.miss = Math.abs(g.dt) > 0.22; P.dt = g.miss ? 0 : g.dt; rebuild(); const e = g.dt, abs = Math.abs(e);
-  log.push(e); g.text = (abs <= 0.05 ? 'מושלם.' : abs <= 0.12 ? 'טוב.' : g.miss ? 'פספוס.' : 'נגיעה, אבל נמוכה.') + (abs <= 0.05 ? '' : ` ${e > 0 ? 'מוקדם' : 'מאוחר'} ב־${abs.toFixed(2)} שניות.`);
+  log.push(e); g.text = (abs <= 0.05 ? L('מושלם.', 'Perfect.') : abs <= 0.12 ? L('טוב.', 'Good.') : g.miss ? L('פספוס.', 'Missed.') : L('נגיעה, אבל נמוכה.', 'You touched it, but low.')) + (abs <= 0.05 ? '' : L(` ${e > 0 ? 'מוקדם' : 'מאוחר'} ב־${abs.toFixed(2)} שניות.`, ` ${abs.toFixed(2)} seconds ${e > 0 ? 'early' : 'late'}.`));
 }
-function tickGame() { const g = S.game; if (g.press === null && S.t > 0.02) { g.miss = true; g.press = 9; g.dt = -1; g.text = 'לא הייתה לחיצה בזמן, הכדור כבר נפל.'; } if (g.press === 9) g.dt = -9; if (g.text && S.t > 0.05 && !g.shown) { g.shown = true; $('#gres').textContent = g.text + trend(); $('#cap').textContent = g.text + trend() + (PHONE ? ' געו לעוד כדור.' : ' רווח או לחיצה: עוד כדור.'); $('#go').textContent = 'עוד כדור'; } }
-function trend() { const l = log.slice(-6); if (l.length < 3) return ''; const m = l.reduce((a, b) => a + b, 0) / l.length; return Math.abs(m) < 0.04 ? ' בממוצע אתם בול בזמן.' : ` בממוצע אתם ${m > 0 ? 'מקדימים' : 'מאחרים'} ב־${Math.abs(m).toFixed(2)} שניות.`; }
+function tickGame() { const g = S.game; if (g.press === null && S.t > 0.02) { g.miss = true; g.press = 9; g.dt = -1; g.text = L('לא הייתה לחיצה בזמן, הכדור כבר נפל.', 'No press in time; the ball has already dropped.'); } if (g.press === 9) g.dt = -9; if (g.text && S.t > 0.05 && !g.shown) { g.shown = true; $('#gres').textContent = g.text + trend(); $('#cap').textContent = g.text + trend() + (PHONE ? L(' געו לעוד כדור.', ' Tap for another ball.') : L(' רווח או לחיצה: עוד כדור.', ' Space or click for another ball.')); $('#go').textContent = L('עוד כדור', 'Another ball'); } }
+function trend() { const l = log.slice(-6); if (l.length < 3) return ''; const m = l.reduce((a, b) => a + b, 0) / l.length; return Math.abs(m) < 0.04 ? L(' בממוצע אתם בול בזמן.', ' On average you are right on time.') : L(` בממוצע אתם ${m > 0 ? 'מקדימים' : 'מאחרים'} ב־${Math.abs(m).toFixed(2)} שניות.`, ` On average you are ${Math.abs(m).toFixed(2)} seconds ${m > 0 ? 'early' : 'late'}.`); }
 function endGame() { S.playing = false; S.t = T1; }
-function stopGame() { if (!S.game) return; S.game = null; P.dt = 0; document.body.classList.remove('gaming'); $('#go').textContent = 'התחל'; rebuild(); S.t = T0; play(true); }
+function stopGame() { if (!S.game) return; S.game = null; P.dt = 0; document.body.classList.remove('gaming'); $('#go').textContent = L('התחל', 'Start'); rebuild(); S.t = T0; play(true); }
 const act = () => { if (S.game && S.game.press === null && S.t < 0) press(); else startGame(); };
 
 // ---------- ui ----------
@@ -267,6 +269,7 @@ $('#go').onclick = act; $('#quit').onclick = stopGame;
 canvas.addEventListener('pointerdown', () => { if (S.game && (S.game.press === null || S.game.shown)) act(); });
 addEventListener('keydown', e => { if (e.code !== 'Space' || /INPUT|SELECT|BUTTON|A/.test(e.target.tagName) && !S.game) return; e.preventDefault(); if (e.repeat) return; if (S.game) act(); else play(!S.playing); });
 addEventListener('keyup', e => { if (e.code === 'Space' && S.game) e.preventDefault(); });
+I18N.onchange = () => { stopGame(); $('#gres').textContent = ''; $('#go').textContent = L('התחל', 'Start'); rebuild(); play(S.playing); $('#cap').textContent = caption(S.t); };
 rebuild(); setView('side'); play(!matchMedia('(prefers-reduced-motion: reduce)').matches); if (!S.playing) S.t = 0;
 window.__spike = { S, P, setView, preset, play, startGame, press, idealStart, draw, get R() { return R; } };
 requestAnimationFrame(frame);
